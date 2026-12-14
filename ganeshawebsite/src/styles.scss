@@ -276,7 +276,6 @@
         flex-direction: row;
         flex-grow: 1;
         padding: var(--ux-space-3) 0 var(--ux-space-1);
-
         // Plus de cercle géant : l'icône seule, à taille contenue.
         .circle-header {
             display: flex;
@@ -388,7 +387,7 @@
             align-self: center;
         }
     }
-
+    
     // Cartes partout : plus légères (pas d'ombre lourde, rayon doux).
     .middle-content .card {
         border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
@@ -396,23 +395,22 @@
         box-shadow: var(--ux-shadow-none);
         overflow: hidden;
     }
-
+    
     // Bouton unique du site (« Visiter », « En savoir plus »…) :
     // pastille bleu Magritte, texte blanc, hauteur contenue, hover doux.
     .btn-outline-light {
         display: inline-flex;
         align-items: center;
         gap: var(--ux-space-1);
-        padding: var(--ux-space-1) var(--ux-space-4);
+        padding: var(--ux-space-1) var(--ux-space-5);
         border: 0;
         border-radius: var(--ux-radius-pill);
         background: var(--ux-color-action);
         color: var(--ux-color-white);
-        font-size: var(--ux-font-size-sm);
+        font-size: var(--ux-font-size-md);
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
         transition: background-color var(--ux-motion-fast), box-shadow var(--ux-motion-fast), transform var(--ux-motion-fast);
-
         &:hover,
         &:focus-visible {
             background: var(--ux-color-action-hover);
@@ -420,13 +418,12 @@
             box-shadow: var(--ux-shadow-soft);
             transform: translateY(calc(var(--ux-space-1) * -0.25));
         }
-
         &:focus-visible {
             outline: none;
             box-shadow: var(--ux-shadow-focus);
         }
     }
-
+    
     // Boutons de cartes centrés (plus alignés à droite).
     .card-body .btn-outline-light {
         margin-inline: auto;
