@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
-export type AppButtonVariant = 'primary' | 'outline' | 'ghost';
+export type AppButtonVariant = 'primary' | 'outline' | 'ghost' | 'link';
 export type AppButtonType = 'button' | 'submit' | 'reset';
 
 @Component({

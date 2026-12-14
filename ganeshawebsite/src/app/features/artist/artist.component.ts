@@ -68,7 +68,7 @@ export class ArtistComponent {
 
   loadFigures() {
     setTimeout(() => { // Simule un chargement
-      for (let i = 0; i < 50; i++) {
+      for (let i = 0; i < 18; i++) {
         this.figures.push(this.generateFigure());
       }
       this.figuresLoaded = true; // Indique que le chargement est terminé
@@ -77,7 +77,7 @@ export class ArtistComponent {
 
   generateFigure() {
     // Taille aléatoire entre 30px et 70px
-    const size = Math.random() * (150 - 50) + 50;
+    const size = Math.random() * (70 - 30) + 30;
     // Position aléatoire sur l'axe X entre 0% et 100%
     const left = Math.random() * (100 - (size / window.innerWidth * 100));
     // Vitesse de la chute (animation) entre 10s et 20s

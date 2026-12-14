@@ -389,6 +389,34 @@
             align-self: flex-start;
         }
     }
+
+    // Cartes partout : plus légères (pas d'ombre lourde, rayon doux).
+    .middle-content .card {
+        border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+        border-radius: var(--ux-radius-md);
+        box-shadow: var(--ux-shadow-none);
+        overflow: hidden;
+    }
+
+    // Boutons de cartes (« Visiter », « En savoir plus »…) :
+    // lien coloré sans cadre — cliquable, mais pas massif.
+    .btn-outline-light {
+        padding: var(--ux-space-1) 0;
+        border: 0;
+        background: transparent;
+        color: var(--ux-color-link-on-dark);
+        font-size: var(--ux-font-size-sm);
+        font-weight: var(--ux-font-weight-semibold);
+        text-underline-offset: var(--ux-space-1);
+
+        &:hover,
+        &:focus-visible {
+            background: transparent;
+            color: var(--ux-color-white);
+            text-decoration: underline;
+            text-decoration-thickness: var(--ux-border-width-thin);
+        }
+    }
     
     b .text-unamur {
         color: #4eb848;

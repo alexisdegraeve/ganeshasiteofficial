@@ -1,47 +1,62 @@
         .navbar {
-            padding-left: 1rem;
-            padding-right: 1rem;
+            padding: var(--ux-space-1) var(--ux-space-4);
             z-index: 200;
             .nav-link {
-                font-family: 'Segoe UI', sans-serif;
-                font-size: 1rem;
-                margin-left: 2rem;
+                font-family: var(--ux-font-sans);
+                font-size: var(--ux-font-size-sm);
+                font-weight: var(--ux-font-weight-medium);
+                margin-left: var(--ux-space-5);
                 text-wrap-mode: nowrap;
             }
         }
 
-        .logo {
-            height: 2.25rem;
-            width: auto;
-            margin-right: var(--ux-space-2);
+        // Logo : aucun cadre, aucun fond — juste le visuel, avec respiration.
+        .navbar-brand {
+            display: inline-flex;
+            align-items: center;
+            padding: 0;
+            margin-right: var(--ux-space-4);
             border: 0;
             background: transparent;
+        }
+
+        .logo {
+            display: block;
+            height: var(--ux-space-6);
+            width: auto;
+            border: 0;
+            background: transparent;
+        }
+
+        .lang-toggle {
+            padding: var(--ux-space-1) var(--ux-space-2);
+            border: 0;
+            background: transparent;
+            color: var(--ux-color-white);
+            font-size: var(--ux-font-size-sm);
+            font-weight: var(--ux-font-weight-semibold);
+
+            &:hover,
+            &:focus-visible {
+                background: transparent;
+                color: var(--ux-color-link-on-dark);
+                box-shadow: none;
+            }
         }
 
         .theme-toggle {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            width: var(--ux-space-7);
-            height: var(--ux-space-7);
+            width: var(--ux-space-6);
+            height: var(--ux-space-6);
             padding: var(--ux-space-0);
+            background: transparent;
         }
 
         .theme-toggle-icon {
-            font-size: var(--ux-font-size-lg);
+            font-size: var(--ux-font-size-md);
             line-height: 1;
-        }
-
-        .navbar-brand {
-            font-family: 'Manrope', sans-serif;
-            font-weight: 700;
-            font-size: 1.5rem;
-            padding: 0rem 0.75rem;
-        }
-
-        .icon-menu {
-            font-size: 32px;
-            margin-right: 1rem;
         }
 
         nav {
@@ -50,8 +65,16 @@
 
         .navbar-toggler {
             margin-left: auto !important;
-            margin-right: 1rem !important;
+            padding: var(--ux-space-1) var(--ux-space-2);
             border: unset;
+
+            // Icône du menu (mobile) : réduite, pas de roue géante.
+            .navbar-toggler-icon {
+                width: var(--ux-space-5);
+                height: var(--ux-space-5);
+                opacity: 0.85;
+            }
+
             &:focus {
                 box-shadow: unset;
             }
@@ -59,8 +82,8 @@
 
         @media screen and (max-width: 700px) {
             .navbar {
-                padding-left: 0;
-                padding-right: 0;
+                padding-left: var(--ux-space-3);
+                padding-right: var(--ux-space-3);
             }
             .navbar-toggler {
                 margin-right: 0 !important;

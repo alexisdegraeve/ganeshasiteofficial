@@ -42,22 +42,18 @@
       @for (card of cardsData; track card) {
         <div class="col-lg-4 col-md-6 mb-4">
           <div class="card h-100">
-            <div class="card-header d-flex align-items-center">
-              <div class="card-header-icon">
+            <div class="card-header">
                 @if (translationsLoaded) {
-                  <div class="circle-header">
                     @if (card.icon) {
-                      <i [class]="card.icon" class="circle-icon"></i>
+                      <i [class]="card.icon" class="card-icon" aria-hidden="true"></i>
                     }
                     @if (card.image) {
-                      <img [src]="card.image" alt="Illustration" class="img-fluid mb-3">
+                      <img [src]="card.image" alt="" class="card-icon-img">
                     }
-                  </div>
                 }
                 @if (!translationsLoaded) {
                   <div class="skeleton skeleton-image"></div>
                 }
-              </div>
             </div>
             <div class="card-body artist-body">
               @if (translationsLoaded) {
@@ -74,8 +70,8 @@
               @if (translationsLoaded) {
                 <div class="card-actions">
                   @if (card.url) {
-                    <a [routerLink]="card.url" class="btn btn-outline-light btn-sm">
-                      <span>{{ 'ARTIST.btn-know-more' | translate }}</span> <i class="bi bi-chevron-right ms-2"></i>
+                    <a [routerLink]="card.url" class="artist-link">
+                      <span>{{ 'ARTIST.btn-know-more' | translate }}</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>
                     </a>
                   }
                 </div>

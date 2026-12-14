@@ -1,30 +1,35 @@
 @use '../../../../styles/tokens' as *;
+
 .page-header {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    margin-top: 1rem;
-    margin-bottom: 2rem;
-    .title-text .bi-chevron-left {
-        font-size: 1.25rem;
-    }
+    gap: var(--ux-space-2);
+    margin: var(--ux-space-3) 0 var(--ux-space-4);
+    font-size: var(--ux-font-size-h3);
+    font-weight: var(--ux-font-weight-semibold);
+    line-height: var(--ux-line-height-tight);
+
     a {
-        color: rgba(255, 255, 255, 0.55);
+        display: inline-flex;
+        align-items: center;
+        color: color-mix(in srgb, var(--ux-color-white) 60%, transparent);
+        font-size: var(--ux-font-size-lg);
         text-decoration: none;
-        &:hover {
-            color: $color-3;
-        }
-        &.bi-chevron-left {
-            font-size: 1.25rem;
+        transition: color var(--ux-motion-fast);
+
+        &:hover,
+        &:focus-visible {
+            color: var(--ux-color-link-on-dark);
+            outline: none;
         }
     }
+
     @media (max-width: 768px) {
-        a.bi-chevron-left {
-            font-size: 1rem;
-            padding: 0.5rem;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
+        font-size: var(--ux-font-size-lg);
+        margin-bottom: var(--ux-space-3);
+
+        a {
+            font-size: var(--ux-font-size-md);
         }
     }
 }

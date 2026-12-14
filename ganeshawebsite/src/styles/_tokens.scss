@@ -34,7 +34,12 @@ $ux-color-muted: #4a5b6a !default;
 $ux-color-transparent: transparent !default;
 $ux-color-on-primary: $color-ink !default;
 $ux-color-surface: $color-white !default;
+$ux-color-surface-dark: #1c3049 !default; // carte opaque sur fond animé (Artiste)
+$ux-color-surface-soft: #eef4fa !default; // fond doux boutons secondaires / chips
+$ux-color-link: $color-blue-deep !default;
+$ux-color-link-on-dark: $color-blue-sky !default;
 $ux-color-border: #c6dded !default;
+$ux-color-border-soft: color-mix(in srgb, #c6dded 55%, transparent) !default;
 $ux-color-focus: $color-blue-sky !default;
 
 // Typographie
@@ -77,7 +82,7 @@ $ux-radius-pill: 999px !default;
 $ux-border-width-thin: 1px !default;
 $ux-control-height-md: 2.75rem !default;
 
-// Mouvement et ombres leg�res
+// Mouvement et ombres legères
 $ux-motion-fast: 160ms ease-in-out !default;
 $ux-shadow-none: none !default;
 $ux-shadow-soft: 0 2px 8px rgba(16, 24, 32, 0.08) !default;
@@ -96,7 +101,12 @@ $ux-opacity-disabled: 0.55 !default;
   --ux-color-transparent: #{$ux-color-transparent};
   --ux-color-on-primary: #{$ux-color-on-primary};
   --ux-color-surface: var(--color-surface, var(--ux-color-white));
+  --ux-color-surface-dark: #{$ux-color-surface-dark};
+  --ux-color-surface-soft: #{$ux-color-surface-soft};
+  --ux-color-link: #{$ux-color-link};
+  --ux-color-link-on-dark: #{$ux-color-link-on-dark};
   --ux-color-border: var(--color-border, var(--ux-color-sky-soft));
+  --ux-color-border-soft: #{$ux-color-border-soft};
   --ux-color-focus: var(--color-focus, var(--ux-color-sky));
 
   --ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;

@@ -1,7 +1,7 @@
 ﻿@use '../../../styles.scss';
 
 .man {
-    height: 20rem;
+    height: 11rem;
 }
 
 .falling-container {
@@ -9,6 +9,7 @@
     z-index: 100;
     position: relative;
     width: 100%;
+    height: 11rem;
     overflow: hidden;
     background-color: var(--ux-color-sky);
 }
@@ -27,7 +28,7 @@
     top: -10%;
     opacity: 1;
     animation: fall linear infinite, fadeOut 2s;
-    height: 9.5rem;
+    height: 5.5rem;
 }
 
 .gradient-mask {
@@ -68,7 +69,7 @@
 
 .man-mask {
     height: 100%;
-    width: 15rem;
+    width: 9rem;
     overflow: hidden;
     mask: url('/assets/businessman-alone.png') no-repeat center;
     -webkit-mask: url('/assets/businessman-alone.png') no-repeat center;
@@ -89,50 +90,48 @@
 }
 
 .title-quote {
-    margin-bottom: var(--ux-space-5);
+    margin-bottom: var(--ux-space-4);
 }
 
 .middle-content {
     margin-bottom: var(--ux-space-7);
 
+    // Carte opaque et légère : le fond animé ne scintille plus à travers.
     .card {
-        border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+        border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+        border-radius: var(--ux-radius-md);
         box-shadow: var(--ux-shadow-none);
-        background: color-mix(in srgb, var(--ux-color-black) 28%, transparent);
+        background: var(--ux-color-surface-dark);
+        overflow: hidden;
     }
 
     .card-header {
-        background: transparent;
-        border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 8%, transparent);
         padding: var(--ux-space-4) var(--ux-space-4) 0;
+        background: transparent;
+        border-bottom: 0;
     }
 
-    .card-header-icon {
-        height: auto;
-        min-height: calc(var(--ux-space-8) + var(--ux-space-5));
-        padding: var(--ux-space-3) 0 var(--ux-space-2);
+    // Icône seule, sans cercle.
+    .card-icon {
+        font-size: var(--ux-font-size-h3);
+        line-height: 1;
+        color: var(--ux-color-link-on-dark);
+    }
 
-        .circle-header {
-            width: calc(var(--ux-space-8) + var(--ux-space-3));
-            height: calc(var(--ux-space-8) + var(--ux-space-3));
-            box-shadow: none;
-        }
-
-        .circle-icon {
-            font-size: var(--ux-font-size-h2);
-            line-height: 1;
-        }
+    .card-icon-img {
+        height: var(--ux-space-6);
+        width: auto;
     }
 
     .artist-body {
-        padding: var(--ux-space-5);
+        padding: var(--ux-space-4);
         gap: var(--ux-space-3);
     }
 
     .card-title {
         margin: 0;
         font-family: var(--ux-font-display);
-        font-size: var(--ux-font-size-lg);
+        font-size: var(--ux-font-size-md);
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
         color: var(--ux-color-white);
@@ -141,12 +140,43 @@
     .card-text {
         margin: 0;
         font-size: var(--ux-font-size-sm);
-        line-height: var(--ux-line-height-relaxed);
-        color: color-mix(in srgb, var(--ux-color-white) 86%, transparent);
+        line-height: var(--ux-line-height-normal);
+        color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
 
     .card-actions {
         margin-top: var(--ux-space-2);
+    }
+
+    // « En savoir plus » : lien coloré, sans cadre ni fond.
+    .artist-link {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--ux-space-1);
+        padding: var(--ux-space-1) 0;
+        color: var(--ux-color-link-on-dark);
+        font-size: var(--ux-font-size-sm);
+        font-weight: var(--ux-font-weight-semibold);
+        text-decoration: none;
+        text-underline-offset: var(--ux-space-1);
+        transition: color var(--ux-motion-fast);
+
+        i {
+            font-size: var(--ux-font-size-xs);
+            transition: transform var(--ux-motion-fast);
+        }
+
+        &:hover,
+        &:focus-visible {
+            color: var(--ux-color-white);
+            text-decoration: underline;
+            text-decoration-thickness: var(--ux-border-width-thin);
+            outline: none;
+
+            i {
+                transform: translateX(var(--ux-space-1));
+            }
+        }
     }
 }
 
@@ -161,27 +191,10 @@
 
     .man-mask {
         height: 100%;
-        width: 10rem;
+        width: 7rem;
     }
 
     .middle-content {
         margin-bottom: var(--ux-space-6);
-
-        .card-header-icon {
-            min-height: var(--ux-space-8);
-
-            .circle-header {
-                width: var(--ux-space-8);
-                height: var(--ux-space-8);
-            }
-
-            .circle-icon {
-                font-size: var(--ux-font-size-h3);
-            }
-        }
-
-        .artist-body {
-            padding: var(--ux-space-4);
-        }
     }
 }
