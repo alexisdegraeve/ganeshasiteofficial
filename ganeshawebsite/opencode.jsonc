@@ -1,0 +1,18 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-free",
+  "permissons": [
+    {"action": "shell",
+    "resource": "*", "effect": "ask" },
+    {"action": "edit",
+    "resource": "*", "effect": "ask" }
+  ],
+  "agent": {
+    "ux": {
+      "description": "UX/UI Designer & Architecte Design System (Univers Magritte)",
+      "mode": "subagent",
+      "permission": {
+        "edit": "ask" // Te demande validation avant d'écraser ton design existant
+      }
+    }
+  }
+}
