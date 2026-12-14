@@ -41,8 +41,8 @@
         </div>
 
         <!-- Bouton pour switcher entre Dark/Light mode -->
-        <button type="button" class="btn btn-lg border-0" (click)="switchTheme()">
-          <i class="fa-solid" [ngClass]="darkTheme ? 'fa-sun' : 'fa-moon'"></i>
+        <button type="button" class="btn theme-toggle border-0" (click)="switchTheme()" aria-label="Toggle theme">
+          <i class="fa-solid theme-toggle-icon" [ngClass]="darkTheme ? 'fa-sun' : 'fa-moon'"></i>
         </button>
       </div>
     </div>

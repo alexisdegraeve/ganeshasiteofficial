@@ -61,7 +61,7 @@
             </div>
             <div class="card-body artist-body">
               @if (translationsLoaded) {
-                <h5 class="card-title" [innerHTML]="card.title | translate"></h5>
+                <h3 class="card-title" [innerHTML]="card.title | translate"></h3>
               }
               @if (!translationsLoaded) {
                 <div class="skeleton skeleton-title"></div>
@@ -72,9 +72,9 @@
                 </div>
               }
               @if (translationsLoaded) {
-                <div>
+                <div class="card-actions">
                   @if (card.url) {
-                    <a [routerLink]="card.url" class="btn btn-outline-light mt-3 mb-4">
+                    <a [routerLink]="card.url" class="btn btn-outline-light btn-sm">
                       <span>{{ 'ARTIST.btn-know-more' | translate }}</span> <i class="bi bi-chevron-right ms-2"></i>
                     </a>
                   }

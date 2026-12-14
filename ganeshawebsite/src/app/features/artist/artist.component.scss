@@ -1,120 +1,7 @@
 ﻿@use '../../../styles.scss';
 
-.card-info {
-    background: color-mix(in srgb, var(--ux-color-black) 40%, transparent);
-    color: var(--ux-color-white);
-    border-radius: var(--ux-radius-lg);
-    box-shadow: var(--ux-shadow-soft);
-    margin-top: var(--ux-space-7);
-}
-
-.sun-container {
-    display: flex;
-    justify-content: center;
-}
-
-.sun {
-    width: 12.5rem;
-    height: 6.25rem;
-    background-color: rgb(255, 252, 234);
-    border-top-left-radius: 110px;
-    border-top-right-radius: 110px;
-    border: 0.625rem solid gray;
-    border-bottom: 0;
-    outline: none;
-    border-color: #fffdee;
-    animation: mymove 3s infinite;
-}
-
-@keyframes mymove {
-    0% {
-        box-shadow: 0 0 6.25rem 6.25rem rgba(255, 236, 201, 0.2)
-    }
-    50% {
-        box-shadow: 0 0 7rem 12.5rem rgba(255, 236, 201, 0.4)
-    }
-    100% {
-        box-shadow: 0 0 6.25rem 6.25rem rgba(255, 236, 201, 0.2)
-    }
-}
-
-.christmas-tree {
-    font-size: 8rem;
-    /* Augmenter la taille pour une meilleure visibilitǸ */
-    color: #228B22;
-    /* Couleur du sapin vert */
-    text-align: center;
-    /* Ajouter une ombre plus prononcǸe pour un effet de glow visible sur fond clair */
-    text-shadow: 0 0 3px rgba(34, 139, 34, 0.8);
-    animation: mymove2 13s infinite;
-}
-
-@keyframes mymove2 {
-    0% {
-        text-shadow: 0 0 23px color-mix(in srgb, var(--ux-color-white) 90%, transparent);
-    }
-    50% {
-        text-shadow: 0 0 125px var(--ux-color-white);
-    }
-    100% {
-        text-shadow: 0 0 23px color-mix(in srgb, var(--ux-color-white) 90%, transparent);
-    }
-}
-
-h1 {
-    font-family: 'Galantis';
-    margin: 0;
-    color: var(--title-ganesha);
-    text-align: center;
-    font-size: 3rem;
-    margin-top: var(--ux-space-4);
-}
-
-.subtitle {
-    font-size: 1rem;
-    text-align: center;
-    color: color-mix(in srgb, var(--ux-color-white) 93%, transparent);
-    margin-top: var(--ux-space-6);
-}
-
-.sep {
-    width: 100%;
-    height: 0.25rem;
-    background: color-mix(in srgb, var(--ux-color-white) 20%, transparent);
-}
-
-.info {
-    font-size: 16px;
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
-    svg {
-        opacity: 0.8;
-    }
-}
-
-@media screen and (max-width: 700px) {
-    h1 {
-        font-size: 2.25rem;
-    }
-    .subtitle {
-        font-size: 0.875rem;
-    }
-}
-
-.icon-info {
-    padding-right: 0.5rem;
-    padding-left: 0.5rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: var(--ux-color-white);
-    font-size: 1.5rem;
-    .fa {
-        color: #ccc;
-    }
+.man {
+    height: 20rem;
 }
 
 .falling-container {
@@ -122,16 +9,13 @@ h1 {
     z-index: 100;
     position: relative;
     width: 100%;
-    /* Occupe toute la largeur */
-    /* Occupe toute la hauteur de l'Ǹcran */
     overflow: hidden;
-    /* Masque tout ce qui dǸpasse */
-    background-color: rgb(106 187 249);
-    /* Optionnel : arri��re-plan ciel */
+    background-color: var(--ux-color-sky);
 }
 
 .falling-container-mask {
     @extend .falling-container;
+
     .man-mask {
         margin-left: auto;
         margin-right: auto;
@@ -141,20 +25,15 @@ h1 {
 .falling-figure {
     position: absolute;
     top: -10%;
-    /* Commence juste au-dessus de l'Ǹcran */
     opacity: 1;
     animation: fall linear infinite, fadeOut 2s;
-    /* Ajuste selon la taille souhaitǸe */
-    height: 150px;
+    height: 9.5rem;
 }
 
 .gradient-mask {
     width: 100%;
     height: 100%;
-    /* Applique un dǸgradǸ */
-    background: linear-gradient(to bottom, var(--ux-color-black), #444);
-    /* Rouge ��' Bleu */
-    /* Utilise l�?Timage PNG comme masque pour garder la transparence */
+    background: linear-gradient(to bottom, var(--ux-color-black), color-mix(in srgb, var(--ux-color-ink) 70%, var(--ux-color-muted)));
     -webkit-mask-image: url('/assets/businessman-alone.png');
     -webkit-mask-size: contain;
     -webkit-mask-repeat: no-repeat;
@@ -165,46 +44,26 @@ h1 {
     mask-position: center;
 }
 
-
-/* Animation pour faire tomber les bonhommes */
-
 @keyframes fall {
     0% {
         top: -10%;
-        /* Commence en haut */
         opacity: 1;
     }
+
     100% {
         top: 100%;
-        /* Finit en bas */
         opacity: 0;
     }
 }
-
-
-/* Animation pour le fade out (disparition) */
 
 @keyframes fadeOut {
     0% {
         opacity: 1;
     }
+
     100% {
         opacity: 0;
     }
-}
-
-.homefacade {
-    // background-image: url('/assets/homefacade2.png');
-    // background-repeat: repeat-x;
-    // background-size: contain;
-    // background-position-y: bottom;
-    z-index: 100;
-    display: block;
-    position: relative;
-}
-
-.man {
-    height: 20rem;
 }
 
 .man-mask {
@@ -215,22 +74,13 @@ h1 {
     -webkit-mask: url('/assets/businessman-alone.png') no-repeat center;
     mask-size: cover;
     -webkit-mask-size: cover;
-    background: linear-gradient(to bottom, var(--ux-color-white), #59728b);
+    background: linear-gradient(to bottom, var(--ux-color-white), color-mix(in srgb, var(--ux-color-sky-deep) 55%, var(--ux-color-white)));
 }
 
 .skeleton-mask {
-    background: linear-gradient(90deg, #e0e0e0 25%, #f5f5f5 50%, #e0e0e0 75%);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-sky-soft)) 25%, color-mix(in srgb, var(--ux-color-white) 94%, var(--ux-color-sky-soft)) 50%, color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-sky-soft)) 75%);
     background-size: 200% 100%;
     animation: loadingSkeleton 1.5s infinite;
-}
-
-@keyframes loadingSkeleton {
-    0% {
-        background-position: 200% 0;
-    }
-    100% {
-        background-position: -200% 0;
-    }
 }
 
 .man-container {
@@ -238,15 +88,100 @@ h1 {
     justify-content: center;
 }
 
+.title-quote {
+    margin-bottom: var(--ux-space-5);
+}
+
+.middle-content {
+    margin-bottom: var(--ux-space-7);
+
+    .card {
+        border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+        box-shadow: var(--ux-shadow-none);
+        background: color-mix(in srgb, var(--ux-color-black) 28%, transparent);
+    }
+
+    .card-header {
+        background: transparent;
+        border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 8%, transparent);
+        padding: var(--ux-space-4) var(--ux-space-4) 0;
+    }
+
+    .card-header-icon {
+        height: auto;
+        min-height: calc(var(--ux-space-8) + var(--ux-space-5));
+        padding: var(--ux-space-3) 0 var(--ux-space-2);
+
+        .circle-header {
+            width: calc(var(--ux-space-8) + var(--ux-space-3));
+            height: calc(var(--ux-space-8) + var(--ux-space-3));
+            box-shadow: none;
+        }
+
+        .circle-icon {
+            font-size: var(--ux-font-size-h2);
+            line-height: 1;
+        }
+    }
+
+    .artist-body {
+        padding: var(--ux-space-5);
+        gap: var(--ux-space-3);
+    }
+
+    .card-title {
+        margin: 0;
+        font-family: var(--ux-font-display);
+        font-size: var(--ux-font-size-lg);
+        font-weight: var(--ux-font-weight-semibold);
+        line-height: var(--ux-line-height-tight);
+        color: var(--ux-color-white);
+    }
+
+    .card-text {
+        margin: 0;
+        font-size: var(--ux-font-size-sm);
+        line-height: var(--ux-line-height-relaxed);
+        color: color-mix(in srgb, var(--ux-color-white) 86%, transparent);
+    }
+
+    .card-actions {
+        margin-top: var(--ux-space-2);
+    }
+}
+
 @media (max-width: 768px) {
     .falling-container {
         width: auto;
     }
+
     .man {
         height: auto;
     }
+
     .man-mask {
         height: 100%;
         width: 10rem;
+    }
+
+    .middle-content {
+        margin-bottom: var(--ux-space-6);
+
+        .card-header-icon {
+            min-height: var(--ux-space-8);
+
+            .circle-header {
+                width: var(--ux-space-8);
+                height: var(--ux-space-8);
+            }
+
+            .circle-icon {
+                font-size: var(--ux-font-size-h3);
+            }
+        }
+
+        .artist-body {
+            padding: var(--ux-space-4);
+        }
     }
 }

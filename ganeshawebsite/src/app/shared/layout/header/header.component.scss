@@ -11,9 +11,25 @@
         }
 
         .logo {
-            height: 2.625rem;
+            height: 2.25rem;
             width: auto;
-            margin-right: 0.5rem;
+            margin-right: var(--ux-space-2);
+            border: 0;
+            background: transparent;
+        }
+
+        .theme-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: var(--ux-space-7);
+            height: var(--ux-space-7);
+            padding: var(--ux-space-0);
+        }
+
+        .theme-toggle-icon {
+            font-size: var(--ux-font-size-lg);
+            line-height: 1;
         }
 
         .navbar-brand {

@@ -1,149 +1,167 @@
-﻿            @use '../../../styles/tokens' as *;
-            .card img {
-                max-height: 200px;
-                object-fit: cover;
-            }
+﻿@use '../../../styles/tokens' as *;
 
-            .modal-body img {
-                transition: transform 0.3s ease;
-                cursor: pointer;
-            }
+.card img {
+    max-height: 12.5rem;
+    object-fit: cover;
+}
 
-            .modal-body img:hover {
-                transform: scale(1.05);
-            }
+.card {
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+    box-shadow: var(--ux-shadow-none);
+    background: color-mix(in srgb, var(--ux-color-black) 28%, transparent);
+}
 
-            .card-text {
-                font-size: 0.9rem;
-                color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
-                height: 100%;
-                margin-bottom: auto;
-            }
+.modal-body img {
+    transition: transform var(--ux-motion-fast);
+    cursor: pointer;
+}
 
-            .card-body {
-                min-height: 13rem;
-            }
+.modal-body img:hover {
+    transform: scale(1.02);
+}
 
-            .card-img-top {
-                height: 200px;
-                object-fit: cover;
-            }
+.card-text {
+    font-size: var(--ux-font-size-sm);
+    line-height: var(--ux-line-height-relaxed);
+    color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    height: 100%;
+    margin-bottom: auto;
+}
 
-            .placeholder {
-                height: 200px;
-                width: 100%;
-            }
+.card-body {
+    min-height: 13rem;
+    padding: var(--ux-space-5);
+}
 
-            .logo {
-                object-fit: contain !important;
-            }
+.card-title {
+    font-size: var(--ux-font-size-lg);
+    line-height: var(--ux-line-height-tight);
+    font-weight: var(--ux-font-weight-semibold);
+    margin-bottom: var(--ux-space-3);
+}
 
-            .logo-adobe {
-                object-position: 0 -12rem;
-            }
+.card-img-top {
+    height: 12.5rem;
+    object-fit: cover;
+}
 
-            .logo-digital {
-                object-position: 0 -8rem;
-            }
+.placeholder {
+    height: 12.5rem;
+    width: 100%;
+}
 
-            .draw {
-                object-fit: contain !important;
-                padding: 0rem;
-                background: var(--ux-color-white);
-            }
+.logo {
+    object-fit: contain !important;
+}
 
-            .figma {
-                object-fit: cover !important;
-                object-position: top;
-                padding: 0;
-                background: var(--ux-color-black);
-            }
+.logo-adobe {
+    object-position: 0 -12rem;
+}
 
-            .threed {
-                object-fit: cover !important;
-                padding: 0;
-                background: var(--ux-color-black);
-            }
+.logo-digital {
+    object-position: 0 -8rem;
+}
 
-            .guidelines {
-                object-fit: contain !important;
-                padding: 2rem;
-                background: $color-8;
-            }
+.draw {
+    object-fit: contain !important;
+    padding: 0;
+    background: var(--ux-color-white);
+}
 
-            .gallery {
-                max-width: 30rem;
-            }
+.figma {
+    object-fit: cover !important;
+    object-position: top;
+    padding: 0;
+    background: var(--ux-color-black);
+}
 
-            .moon {
-                background: #f3f3e2;
-                height: 15rem;
-                width: 15rem;
-                border-radius: 50%;
-                // clip-path: circle(15rem at 8rem 8rem);
-                // animation: circle 10s infinite;
-                // transition: clip-path 1s;
-                box-shadow: 0 0 30px 15px rgba(255, 236, 127, 0.8), 0 0 50px 30px rgba(255, 200, 100, 0.6), 0 0 80px 50px rgba(255, 140, 50, 0.4);
-                overflow: hidden;
-                position: relative;
-            }
+.threed {
+    object-fit: cover !important;
+    padding: 0;
+    background: var(--ux-color-black);
+}
 
-            .eclipse {
-                height: 15rem;
-                width: 15rem;
-                background: var(--ux-color-black);
-                border-radius: 50%;
-                position: absolute;
-                top: 0;
-                left: 100%;
-                opacity: 0;
-                /* Commence invisible */
-                /* Commence en dehors du soleil */
-                filter: drop-shadow(0 0 20px color-mix(in srgb, var(--ux-color-black) 80%, transparent));
-                /* Ajoute un effet d'ombre plus doux */
-                animation: eclipsemove 15s ease-in-out infinite;
-            }
+.guidelines {
+    object-fit: contain !important;
+    padding: var(--ux-space-5);
+    background: $color-8;
+}
 
-            @keyframes eclipsemove {
-                0% {
-                    transform: translateX(-100%);
-                    /* Position initiale */
-                    opacity: 0;
-                    /* Eclipse invisible au dÃ©part */
-                }
-                45% {
-                    transform: translateX(-200%);
-                    opacity: 0.5;
-                    /* Eclipse commence Ã  devenir visible */
-                }
-                55% {
-                    transform: translateX(-250%);
-                    opacity: 1;
-                    /* Eclipse totalement visible (au moment de l'Ã©clipse) */
-                }
-                100% {
-                    transform: translateX(-300%);
-                    opacity: 1;
-                    /* Eclipse continue aprÃ¨s l'Ã©clipse totale */
-                }
-            }
+.gallery {
+    max-width: 30rem;
+}
 
-            @keyframes circle {
-                0% {
-                    clip-path: circle(15rem at 8rem center);
-                }
-                50% {
-                    clip-path: circle(15rem at 0rem center);
-                }
-                100% {
-                    clip-path: circle(15rem at -15rem center);
-                }
-            }
+.moon {
+    background: color-mix(in srgb, var(--ux-color-white) 92%, var(--ux-color-sky-soft));
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    box-shadow: 0 0 var(--ux-space-6) color-mix(in srgb, var(--ux-color-white) 35%, transparent);
+    overflow: hidden;
+    position: relative;
+}
 
-            .img-container {
-                height: 200px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                background-color: var(--ux-color-black);
-            }
+.eclipse {
+    height: 15rem;
+    width: 15rem;
+    background: var(--ux-color-black);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    opacity: 0;
+    filter: drop-shadow(0 0 var(--ux-space-4) color-mix(in srgb, var(--ux-color-black) 60%, transparent));
+    animation: eclipsemove 15s ease-in-out infinite;
+}
+
+@keyframes eclipsemove {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    45% {
+        transform: translateX(-200%);
+        opacity: 0.5;
+    }
+
+    55% {
+        transform: translateX(-250%);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(-300%);
+        opacity: 1;
+    }
+}
+
+.img-container {
+    height: 12.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: color-mix(in srgb, var(--ux-color-black) 90%, transparent);
+    border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 8%, transparent);
+}
+
+.portfolio-body {
+    gap: var(--ux-space-3);
+}
+
+.middle-content {
+    margin-bottom: var(--ux-space-7);
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: var(--ux-space-4);
+        min-height: auto;
+    }
+
+    .moon,
+    .eclipse {
+        width: 12rem;
+        height: 12rem;
+    }
+}

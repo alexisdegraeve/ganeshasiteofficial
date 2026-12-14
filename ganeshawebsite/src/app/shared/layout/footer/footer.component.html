@@ -1,50 +1,31 @@
 <!-- Footer -->
-<footer class="bg-footer text-center text-white py-4">
-    <div class="skyline"></div>
+<footer class="bg-footer text-center">
+    <div class="skyline" aria-hidden="true"></div>
 
-    <!-- Grid container -->
-    <div class="container">
-        <!-- Section: Social media -->
-        <section class="social-media-container">
-            <!-- Facebook -->
-            <a class="btn btn-outline-light btn-floating m-1" target="_blank" href="https://www.facebook.com/alexis.degraeve" role="button">
-                <i class="fa-brands fa-facebook-f"></i>
+    <div class="container footer-inner">
+        <nav class="social-media-container" aria-label="Social media">
+            <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/alexis.degraeve" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
             </a>
+            <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/alexisdegraeve/" aria-label="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/degraevealexis/" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+            </a>
+            <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://github.com/alexisdegraeve" aria-label="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@ganeshamusicme657" aria-label="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+        </nav>
 
-            <!-- Instagram -->
-            <a class="btn btn-outline-light btn-floating m-1" target="_blank" href="https://www.instagram.com/alexisdegraeve/" role="button">
-                <i class="fa-brands fa-instagram"></i>
-            </a>
-
-            <!-- LinkedIn -->
-            <a class="btn btn-outline-light btn-floating m-1" target="_blank" href="https://www.linkedin.com/in/degraevealexis/" role="button">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-
-            <!-- GitHub -->
-            <a class="btn btn-outline-light btn-floating m-1" target="_blank" href="https://github.com/alexisdegraeve" role="button">
-                <i class="fa-brands fa-github"></i>
-            </a>
-
-            <!-- YouTube -->
-            <a class="btn btn-outline-light btn-floating m-1" target="_blank" href="https://www.youtube.com/@ganeshamusicme657" role="button">
-                <i class="fa-brands fa-youtube"></i>
-            </a>
-        </section>
-        <!-- Section: Social media -->
+        <div class="copyright-txt d-flex flex-column flex-md-row justify-content-center align-items-center">
+            <div [innerHTML]="'FOOTER.copyright' | translate"></div>
+            <span class="footer-sep d-none d-md-inline" aria-hidden="true">·</span>
+            <a routerLink="/credits" class="footer-legal-link text-decoration-none" [innerHTML]="'FOOTER.footer-legal-link' | translate"></a>
+        </div>
     </div>
-    <!-- Grid container -->
-
-    <!-- Copyright -->
-
-    <div class="text-center copyright-txt d-flex flex-column flex-md-row justify-content-center align-items-center">
-        <div [innerHTML]="'FOOTER.copyright' | translate"></div>
-
-        <!-- Le séparateur visible uniquement à partir de md (tablette) -->
-        <span class="mx-2 d-none d-md-inline">|</span>
-
-        <a routerLink="/credits" class="link-warning text-decoration-none mt-md-0" [innerHTML]="'FOOTER.footer-legal-link' | translate"></a>
-    </div>
-    <!-- Copyright -->
 </footer>
 <!-- Footer -->

@@ -1,11 +1,21 @@
 .card-header {
     text-align: center;
-    padding: 2rem 1rem;
+    padding: var(--ux-space-6) var(--ux-space-4);
+}
+
+.card {
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+    box-shadow: var(--ux-shadow-none);
 }
 
 .card-title {
-    font-size: 1.15rem;
-    font-weight: bold;
+    font-size: var(--ux-font-size-lg);
+    font-weight: var(--ux-font-weight-semibold);
+    line-height: var(--ux-line-height-tight);
+}
+
+.card-body {
+    padding: var(--ux-space-6);
 }
 
 textarea.form-control {
@@ -13,20 +23,19 @@ textarea.form-control {
 }
 
 .portrait-contact {
-    height: 200px;
+    height: 12.5rem;
     width: 100%;
     object-fit: cover;
-    object-position: 0rem 42%;
+    object-position: 0 42%;
 }
 
 .apple-container {
-    background: rgb(143 191 215);
-    //background: linear-gradient(0deg, rgba(33, 95, 132, 1) 0%, rgba(100, 157, 187, 1) 50%, rgba(91, 150, 182, 1) 100%);
+    background: color-mix(in srgb, var(--ux-color-sky) 45%, var(--ux-color-white));
     position: relative;
     z-index: 100;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-    height: 20rem;
+    padding-top: var(--ux-space-6);
+    padding-bottom: var(--ux-space-6);
+    min-height: 20rem;
 }
 
 .apple-mask {
@@ -35,47 +44,22 @@ textarea.form-control {
     mask: url('/assets/apple.svg') no-repeat center;
     -webkit-mask: url('/assets/apple.svg') no-repeat center;
     display: block;
-    background: linear-gradient(90deg, #03a9f4, #f441a5, #ffeb3b, #03a9f4);
+    background: linear-gradient(90deg, var(--ux-color-sky), color-mix(in srgb, var(--ux-color-sky-deep) 60%, var(--ux-color-white)), var(--ux-color-sky-soft), var(--ux-color-sky));
     background-size: 100%;
-    -webkit-animation: Animation 5s ease infinite;
-    -moz-animation: Animation 5s ease infinite;
     animation: Animation 5s ease infinite;
-    /* Ajouter un trou en forme de cercle */
-}
-
-@-webkit-keyframes Animation {
-    0% {
-        background-position: 10% 0%
-    }
-    50% {
-        background-position: 91% 100%
-    }
-    100% {
-        background-position: 10% 0%
-    }
-}
-
-@-moz-keyframes Animation {
-    0% {
-        background-position: 10% 0%
-    }
-    50% {
-        background-position: 91% 100%
-    }
-    100% {
-        background-position: 10% 0%
-    }
 }
 
 @keyframes Animation {
     0% {
-        background-position: 10% 0%
+        background-position: 10% 0%;
     }
+
     50% {
-        background-position: 91% 100%
+        background-position: 91% 100%;
     }
+
     100% {
-        background-position: 10% 0%
+        background-position: 10% 0%;
     }
 }
 
@@ -83,17 +67,23 @@ textarea.form-control {
     z-index: 100;
     position: relative;
     border-radius: 50%;
-    width: 15rem;
-    height: 15rem;
+    width: calc(var(--ux-space-8) * 2 + var(--ux-space-7));
+    height: calc(var(--ux-space-8) * 2 + var(--ux-space-7));
     object-fit: cover;
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 18%, transparent);
 }
 
 @media (max-width: 768px) {
     .title-quote {
         flex-direction: column;
+        gap: var(--ux-space-4);
+    }
+
+    .card-body {
+        padding: var(--ux-space-4);
     }
 }
+
 :host ::ng-deep app-button.contact-submit .app-button {
     width: 100%;
 }
-
