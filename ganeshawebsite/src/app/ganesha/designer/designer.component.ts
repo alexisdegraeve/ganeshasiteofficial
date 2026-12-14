@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
@@ -8,6 +8,7 @@ import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.comp
   selector: 'app-designer',
   imports: [TranslateModule, PageHeaderComponent],
   templateUrl: './designer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './designer.component.scss'
 })
 export class DesignerComponent {

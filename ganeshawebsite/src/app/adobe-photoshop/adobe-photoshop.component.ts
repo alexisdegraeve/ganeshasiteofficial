@@ -1,5 +1,5 @@
 
-import { ChangeDetectorRef, Component, TemplateRef, ViewChild } from '@angular/core';
+import { ChangeDetectorRef, Component, TemplateRef, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
 import { CarouselModule } from 'ngx-bootstrap/carousel';
@@ -10,6 +10,7 @@ import { PageHeaderComponent } from '../shared/page-header/page-header.component
   selector: 'app-adobe-photoshop',
   imports: [TranslateModule, CarouselModule, ModalModule, PageHeaderComponent],
   templateUrl: './adobe-photoshop.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './adobe-photoshop.component.scss'
 })
 export class AdobePhotoshopComponent  {

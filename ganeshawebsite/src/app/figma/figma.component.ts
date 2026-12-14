@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 
@@ -9,6 +9,7 @@ declare var bootstrap: any; // Pour utiliser Bootstrap JS
   selector: 'app-figma',
   templateUrl: './figma.component.html',
   styleUrls: ['./figma.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [TranslateModule, PageHeaderComponent]
 })
 export class FigmaComponent {

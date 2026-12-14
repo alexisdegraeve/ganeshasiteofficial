@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 import { TranslateModule } from '@ngx-translate/core';
 
@@ -9,6 +9,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   selector: 'app-adobe-illustrator',
   templateUrl: './adobe-illustrator.component.html',
   styleUrl: './adobe-illustrator.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [CommonModule, PageHeaderComponent, TranslateModule]
 })
 export class AdobeIllustratorComponent {

@@ -1,3 +1,5 @@
+@use 'sass:math';
+@use 'sass:string';
 .content {
     flex-grow: 1;
 }
@@ -8,16 +10,16 @@
 }
 
 //Change colors for multi-colors star groups
-@function generate-random-stars ($screen-width, $color, $density) {
-    $h-shadow: random($screen-width);
-    $v-shadow: random($screen-width);
+@function generate-random-stars($screen-width, $color, $density) {
+    $h-shadow: math.random($screen-width);
+    $v-shadow: math.random($screen-width);
     $stars: '#{$h-shadow}px #{$v-shadow}px #{$color}';
     @for $i from 2 through $density {
-        $h-shadow: random($screen-width);
-        $v-shadow: random($screen-width);
+        $h-shadow: math.random($screen-width);
+        $v-shadow: math.random($screen-width);
         $stars: '#{$stars}, #{$h-shadow}px #{$v-shadow}px #{$color}';
     }
-    @return unquote($stars);
+    @return string.unquote($stars);
 }
 
 @mixin stars-content($screen-width, $color, $density, $speed, $delay) {
@@ -231,10 +233,10 @@ span:nth-child(10) {
 // Générer des flocons aléatoires
 @for $i from 1 through 50 {
     .snowflakes .snowflake:nth-child(#{$i}) {
-        left: calc(random(100) * 1%);
-        animation-duration: random(10) + 5 + s; // 5-15 secondes
-        animation-delay: random(20) + s; // Jusqu'à 20 secondes de délai
-        font-size: (random(7) * 0.2 + 0.3) * 1rem;
+        left: calc(math.random(100) * 1%);
+        animation-duration: math.random(10) + 5 + s; // 5-15 secondes
+        animation-delay: math.random(20) + s; // Jusqu'à 20 secondes de délai
+        font-size: (math.random(7) * 0.2 + 0.3) * 1rem;
     }
 }
 

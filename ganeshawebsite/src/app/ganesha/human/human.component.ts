@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
@@ -8,6 +8,7 @@ import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.comp
   selector: 'app-human',
   imports: [TranslateModule, PageHeaderComponent],
   templateUrl: './human.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './human.component.scss'
 })
 export class HumanComponent {

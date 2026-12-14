@@ -17,6 +17,9 @@
                 "build": {
                     "builder": "@angular/build:application",
                     "options": {
+                        "allowedCommonJsDependencies": [
+                            "rellax"
+                        ],
                         "outputPath": {
                           "base": "dist/ganeshawebsite"
                         },

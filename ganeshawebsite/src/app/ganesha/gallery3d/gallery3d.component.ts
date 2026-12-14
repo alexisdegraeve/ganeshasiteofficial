@@ -1,5 +1,5 @@
 
-import { Component, OnInit, AfterViewInit } from '@angular/core';
+import { Component, OnInit, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 import { fromEvent, from } from 'rxjs';
 import { switchMap } from 'rxjs/operators';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
@@ -10,6 +10,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   selector: 'app-gallery3d',
   templateUrl: './gallery3d.component.html',
   styleUrl: './gallery3d.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [PageHeaderComponent]
 })
 export class Gallery3dComponent {

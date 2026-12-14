@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { HeaderComponent } from '../shared/header/header.component';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 import { RouterModule } from '@angular/router';
@@ -18,6 +18,7 @@ interface UxCaseItem {
   selector: 'app-ux-cases',
   imports: [RouterModule, TranslateModule, PageHeaderComponent],
   templateUrl: './ux-cases.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './ux-cases.component.scss'
 })
 export class UxCasesComponent {

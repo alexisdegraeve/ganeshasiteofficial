@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
@@ -9,6 +9,7 @@ import { PageHeaderComponent } from '../../shared/page-header/page-header.compon
   selector: 'app-music',
   imports: [TranslateModule, RouterModule, PageHeaderComponent],
   templateUrl: './music.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './music.component.scss'
 })
 export class MusicComponent {

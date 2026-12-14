@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, ElementRef, OnInit } from '@angular/core';
+import { Component, ElementRef, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import Rellax from 'rellax';
@@ -9,6 +9,7 @@ import { LanguageService } from 'src/app/shared/language.service';
   selector: 'app-welcome',
   templateUrl: './welcome.component.html',
   imports: [CommonModule, TranslateModule, RouterModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './welcome.component.scss'
 })
 export class WelcomeComponent implements OnInit {

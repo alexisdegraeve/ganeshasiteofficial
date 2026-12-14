@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 
@@ -9,6 +9,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   selector: 'app-adobe-in-design',
   templateUrl: './adobe-in-design.component.html',
   styleUrl: './adobe-in-design.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [TranslateModule, PageHeaderComponent]
 })
 export class AdobeInDesignComponent {

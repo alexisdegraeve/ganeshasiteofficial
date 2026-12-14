@@ -1,4 +1,4 @@
-import { Component, OnInit, AfterViewInit } from '@angular/core';
+import { Component, OnInit, AfterViewInit, ChangeDetectionStrategy } from '@angular/core';
 
 import { fromEvent, from } from 'rxjs';
 import { switchMap } from 'rxjs/operators';
@@ -10,6 +10,7 @@ declare var bootstrap: any; // Déclarez Bootstrap JS pour utilisation
   selector: 'app-gallery-arch',
   templateUrl: './gallery-arch.component.html',
   styleUrls: ['./gallery-arch.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [PageHeaderComponent]
 })
 export class GalleryArchComponent implements OnInit, AfterViewInit {

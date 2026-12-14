@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
 
 declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstrap JS
@@ -8,6 +8,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   selector: 'app-gallery-logo',
   templateUrl: './gallery-logo.component.html',
   styleUrls: ['./gallery-logo.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [PageHeaderComponent]
 })
 export class GalleryLogoComponent {

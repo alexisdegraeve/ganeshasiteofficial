@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
@@ -13,6 +13,7 @@ interface TimelineItem {
   selector: 'app-ux-case-ganesha-battlefield',
   imports: [RouterModule, TranslateModule],
   templateUrl: './ux-case-ganesha-battlefield.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./ux-case-ganesha-battlefield.component.scss']
 })
 export class UxCaseGaneshaBattlefieldComponent {

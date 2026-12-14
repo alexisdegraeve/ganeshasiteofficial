@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
 
@@ -6,6 +6,7 @@ import { LanguageService } from 'src/app/shared/language.service';
   selector: 'app-artist',
   standalone: false,
   templateUrl: './artist.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./artist.component.scss'],
 })
 export class ArtistComponent {

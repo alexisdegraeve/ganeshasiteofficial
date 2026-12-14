@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 
@@ -6,6 +6,7 @@ import { PageHeaderComponent } from '../shared/page-header/page-header.component
   selector: 'app-brand-guidelines',
   imports: [TranslateModule, PageHeaderComponent],
   templateUrl: './brand-guidelines.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './brand-guidelines.component.scss'
 })
 export class BrandGuidelinesComponent {

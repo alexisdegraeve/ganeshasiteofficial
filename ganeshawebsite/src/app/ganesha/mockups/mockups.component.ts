@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
 
@@ -9,6 +9,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   selector: 'app-mockups',
   templateUrl: './mockups.component.html',
   styleUrls: ['./mockups.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [PageHeaderComponent, TranslateModule]
 })
 export class MockupsComponent {

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from '../language.service';
 import { Router, RouterModule } from '@angular/router';
@@ -8,6 +8,7 @@ import { Router, RouterModule } from '@angular/router';
   selector: 'app-footer',
   templateUrl: './footer.component.html',
   imports: [TranslateModule, RouterModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./footer.component.scss']
 })
 export class FooterComponent {

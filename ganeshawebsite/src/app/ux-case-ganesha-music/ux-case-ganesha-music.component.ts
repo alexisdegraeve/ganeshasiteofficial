@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 interface Persona {
   id: number;
   name: string;
@@ -14,6 +14,7 @@ interface Persona {
   selector: 'app-ux-case-ganesha-music',
   imports: [CommonModule],
   templateUrl: './ux-case-ganesha-music.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './ux-case-ganesha-music.component.scss'
 })
 export class UxCaseGaneshaMusicComponent {

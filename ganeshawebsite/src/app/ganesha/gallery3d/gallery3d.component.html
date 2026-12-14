@@ -60,12 +60,12 @@
   <div class="modal-dialog modal-lg">
     <div class="modal-content">
       <div class="modal-header">
-        <h6 class="modal-title" id="galleryModalLabel" [innerHTML]="selectedImage?.alt "></h6>
+        <h6 class="modal-title" id="galleryModalLabel" [innerHTML]="$safeNavigationMigration(selectedImage?.alt) "></h6>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
         @if (selectedImage?.url) {
-          <a [href]="selectedImage?.url" class="btn btn-danger d-flex align-items-center justify-content-center rounded-bottom-0" target="_blank">
+          <a [href]="$safeNavigationMigration(selectedImage?.url)" class="btn btn-danger d-flex align-items-center justify-content-center rounded-bottom-0" target="_blank">
             <span class="me-2">360° Panoramic View</span>
             <i class="bi bi-eye fs-5"></i>
           </a>
