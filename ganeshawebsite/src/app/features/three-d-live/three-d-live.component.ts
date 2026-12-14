@@ -20,8 +20,8 @@ export class ThreeDLiveComponent implements OnDestroy {
   @ViewChild('viewer', { static: true }) viewer!: ElementRef<HTMLDivElement>;
 
   readonly models: LiveModel[] = [
-    { name: 'Duck', url: 'assets/img/3d/meshes/Duck.gltf' },
-    { name: 'Damaged Helmet', url: 'assets/img/3d/meshes/DamagedHelmet.gltf' },
+    { name: 'Duck', url: 'assets/img/3d/meshes/Duck.glb' },
+    { name: 'Damaged Helmet', url: 'assets/img/3d/meshes/DamagedHelmet.glb' },
     { name: 'Robot Expressive', url: 'assets/img/3d/meshes/RobotExpressive.glb' },
   ];
 
