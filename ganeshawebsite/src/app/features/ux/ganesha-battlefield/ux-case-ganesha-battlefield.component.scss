@@ -1,81 +1,76 @@
-/* ===== Timeline Simplified ===== */
+﻿/* ===============================
+   Ganesha Sudoku �?" UX Case Study
+   =============================== */
 
-.timeline-simplified .timeline-title {
-    font-size: 1.75rem;
-    font-weight: 700;
-    color: #f8f9fa;
-    margin-bottom: 0.5rem;
-}
-
-.timeline-simplified .timeline-desc {
-    font-size: 1rem;
-    color: #e9ecef;
-    line-height: 1.6;
+.ux-case-sudoku {
+    color: var(--ux-color-cloud);
 }
 
 
-/* ===== Mockups Section ===== */
+/* Texte plus lisible sur fond foncǸ */
 
-.mockups-section {
-    margin-top: 3rem;
-    color: #f8f9fa;
+.ux-case-sudoku p {
+    color: var(--ux-color-cloud);
 }
 
-.mockups-title {
-    font-size: 1.75rem;
-    font-weight: 700;
-    margin-bottom: 0.5rem;
+.ux-case-sudoku .card-body,
+.ux-case-sudoku .card-text,
+.ux-case-sudoku li,
+.ux-case-sudoku dt,
+.ux-case-sudoku dd {
+    color: var(--ux-color-cloud);
 }
 
-.mockups-desc {
-    font-size: 1rem;
-    margin-bottom: 1.5rem;
+.ux-case-sudoku .text-muted {
+    color: color-mix(in srgb, var(--ux-color-cloud) 80%, transparent) !important;
 }
 
-.mockups-section .card {
-    border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-    transition: box-shadow 0.25s ease;
-    background-color: #23384e;
+.ux-case-sudoku .small {
+    font-size: 0.95rem;
 }
 
-.mockups-section .card:hover {
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
-}
 
-.mockups-section .card-body {
-    padding: 0.75rem 1rem 1rem;
-}
+/* ----- Images dans les cards ----- */
 
-.mockups-section .card-title {
-    font-weight: 700;
-    color: #fffdee;
-}
-
-.mockups-section img.card-img-top {
-    border-top-left-radius: 12px;
-    border-top-right-radius: 12px;
-    object-fit: contain;
+.ux-case-sudoku .card-img-top {
+    height: auto;
     width: 100%;
-    max-height: 50rem;
-    background-color: #000;
+    object-fit: contain;
+    box-shadow: var(--ux-shadow-soft);
+    transition: box-shadow 0.25s ease;
+    background-color: var(--ux-color-sky-deep);
+}
+
+.ux-case-sudoku .card-img-top:hover {
+    box-shadow: 0 14px 36px color-mix(in srgb, var(--ux-color-black) 35%, transparent);
+}
+
+.ux-case-sudoku .card {
+    overflow: hidden;
+    border-radius: var(--ux-radius-lg);
+}
+
+.ux-case-sudoku .card-title {
+    color: var(--ux-color-cloud);
+}
+
+.ux-case-sudoku .card-text {
+    color: color-mix(in srgb, var(--ux-color-white) 75%, transparent);
+}
+
+.figma-embed .figma-iframe {
+    width: 100%;
+    min-height: 600px;
+    border: 0;
+    border-radius: var(--ux-radius-lg);
+    background-color: var(--ux-color-black);
 }
 
 
-/* Bouton Open Game */
+/* ----- Responsive ----- */
 
-.open-game-btn {
-    margin-top: 1.75rem;
-    margin-bottom: 2.5rem;
-    font-size: 1.1rem;
-    font-weight: 600;
-}
-
-
-/* Responsive tweaks */
-
-@media (max-width: 576px) {
-    .mockups-section .col-12 {
-        margin-bottom: 1rem;
+@media (max-width: 768px) {
+    .ux-case-sudoku .display-5 {
+        font-size: 2rem;
     }
 }

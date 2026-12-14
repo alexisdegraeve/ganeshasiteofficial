@@ -1,10 +1,11 @@
-@use '../../../styles.scss';
+﻿@use '../../../styles.scss';
+
 .card-info {
-    background: rgba(0, 0, 0, 0.4);
-    color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    margin-top: 3rem;
+    background: color-mix(in srgb, var(--ux-color-black) 40%, transparent);
+    color: var(--ux-color-white);
+    border-radius: var(--ux-radius-lg);
+    box-shadow: var(--ux-shadow-soft);
+    margin-top: var(--ux-space-7);
 }
 
 .sun-container {
@@ -39,24 +40,24 @@
 
 .christmas-tree {
     font-size: 8rem;
-    /* Augmenter la taille pour une meilleure visibilité */
+    /* Augmenter la taille pour une meilleure visibilitǸ */
     color: #228B22;
     /* Couleur du sapin vert */
     text-align: center;
-    /* Ajouter une ombre plus prononcée pour un effet de glow visible sur fond clair */
+    /* Ajouter une ombre plus prononcǸe pour un effet de glow visible sur fond clair */
     text-shadow: 0 0 3px rgba(34, 139, 34, 0.8);
     animation: mymove2 13s infinite;
 }
 
 @keyframes mymove2 {
     0% {
-        text-shadow: 0 0 23px rgba(255, 255, 255, 0.9);
+        text-shadow: 0 0 23px color-mix(in srgb, var(--ux-color-white) 90%, transparent);
     }
     50% {
-        text-shadow: 0 0 125px rgb(255, 255, 255);
+        text-shadow: 0 0 125px var(--ux-color-white);
     }
     100% {
-        text-shadow: 0 0 23px rgba(255, 255, 255, 0.9);
+        text-shadow: 0 0 23px color-mix(in srgb, var(--ux-color-white) 90%, transparent);
     }
 }
 
@@ -66,20 +67,20 @@ h1 {
     color: var(--title-ganesha);
     text-align: center;
     font-size: 3rem;
-    margin-top: 1rem;
+    margin-top: var(--ux-space-4);
 }
 
 .subtitle {
     font-size: 1rem;
     text-align: center;
-    color: #eee;
-    margin-top: 2rem;
+    color: color-mix(in srgb, var(--ux-color-white) 93%, transparent);
+    margin-top: var(--ux-space-6);
 }
 
 .sep {
     width: 100%;
     height: 0.25rem;
-    background: rgba(255, 255, 255, 0.2);
+    background: color-mix(in srgb, var(--ux-color-white) 20%, transparent);
 }
 
 .info {
@@ -109,7 +110,7 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: white;
+    color: var(--ux-color-white);
     font-size: 1.5rem;
     .fa {
         color: #ccc;
@@ -122,11 +123,11 @@ h1 {
     position: relative;
     width: 100%;
     /* Occupe toute la largeur */
-    /* Occupe toute la hauteur de l'écran */
+    /* Occupe toute la hauteur de l'Ǹcran */
     overflow: hidden;
-    /* Masque tout ce qui dépasse */
+    /* Masque tout ce qui dǸpasse */
     background-color: rgb(106 187 249);
-    /* Optionnel : arrière-plan ciel */
+    /* Optionnel : arri��re-plan ciel */
 }
 
 .falling-container-mask {
@@ -140,20 +141,20 @@ h1 {
 .falling-figure {
     position: absolute;
     top: -10%;
-    /* Commence juste au-dessus de l'écran */
+    /* Commence juste au-dessus de l'Ǹcran */
     opacity: 1;
     animation: fall linear infinite, fadeOut 2s;
-    /* Ajuste selon la taille souhaitée */
+    /* Ajuste selon la taille souhaitǸe */
     height: 150px;
 }
 
 .gradient-mask {
     width: 100%;
     height: 100%;
-    /* Applique un dégradé */
-    background: linear-gradient(to bottom, #000, #444);
-    /* Rouge → Bleu */
-    /* Utilise l’image PNG comme masque pour garder la transparence */
+    /* Applique un dǸgradǸ */
+    background: linear-gradient(to bottom, var(--ux-color-black), #444);
+    /* Rouge ��' Bleu */
+    /* Utilise l�?Timage PNG comme masque pour garder la transparence */
     -webkit-mask-image: url('/assets/businessman-alone.png');
     -webkit-mask-size: contain;
     -webkit-mask-repeat: no-repeat;
@@ -214,7 +215,7 @@ h1 {
     -webkit-mask: url('/assets/businessman-alone.png') no-repeat center;
     mask-size: cover;
     -webkit-mask-size: cover;
-    background: linear-gradient(to bottom, #fff, #59728b);
+    background: linear-gradient(to bottom, var(--ux-color-white), #59728b);
 }
 
 .skeleton-mask {

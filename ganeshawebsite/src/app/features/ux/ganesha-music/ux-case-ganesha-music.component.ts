@@ -1,4 +1,5 @@
-import { CommonModule } from '@angular/common';
+﻿import { CommonModule } from '@angular/common';
+import { CardComponent } from 'src/app/shared/ui/card/card.component';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 interface Persona {
   id: number;

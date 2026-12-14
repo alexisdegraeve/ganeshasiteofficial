@@ -36,7 +36,9 @@
                 <i class="bi bi-check-circle-fill me-2 "></i>
                 <div [innerHTML]="( 'CONTACT.msgOK' | translate) "></div>
               </div>
-              <button class="btn btn-primary mt-3 " (click)="resetForm() " [innerHTML]="( 'CONTACT.newmessage' | translate) "></button>
+              <app-button variant="primary" class="mt-3" (click)="resetForm()">
+                <span [innerHTML]="('CONTACT.newmessage' | translate)"></span>
+              </app-button>
             </div>
           }
           <!-- Si le formulaire n'est pas encore soumis -->
@@ -88,7 +90,9 @@
                 </div>
                 <!-- Bouton envoyer -->
                 <div class="mt-4 text-center ">
-                  <button type="submit " class="btn btn-primary w-100 " [disabled]="contactForm.invalid " [innerHTML]="( 'CONTACT.invalidfeedback' | translate) ">send</button>
+                  <app-button type="submit" variant="primary" class="contact-submit" [disabled]="contactForm.invalid">
+                    <span [innerHTML]="('CONTACT.invalidfeedback' | translate)">send</span>
+                  </app-button>
                 </div>
               </form>
             </div>

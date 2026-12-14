@@ -1,13 +1,10 @@
-/* Container pour centrer la page, aligner vers le haut et ajouter un fond moderne */
+﻿/* Container pour centrer la page, aligner vers le haut et ajouter un fond moderne */
 
 .container {
-    background-color: #6c757d;
-    /* Fond rouge */
-    color: #fff;
-    /* Texte blanc pour contraster avec le fond rouge */
+    background-color: var(--ux-color-muted);
+    color: var(--ux-color-white);
     position: relative;
-    box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.1);
-    /* Ombre interne pour profondeur */
+    box-shadow: inset 0 0 60px color-mix(in srgb, var(--ux-color-black) 10%, transparent);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -16,40 +13,36 @@
     text-align: center;
 }
 
-
 /* Texte 404 avec style simple */
 
 h1 {
     font-size: 6rem;
     font-weight: 700;
-    margin-bottom: 1rem;
+    margin-bottom: var(--ux-space-4);
 }
 
-
-/* Icône */
+/* Ic��ne */
 
 .bi-search-heart {
-    color: #fff;
+    color: var(--ux-color-white);
 }
 
-
-/* Bouton outline pour un design plus léger */
+/* Bouton outline pour un design plus lǸger */
 
 .btn-outline-light {
-    border-color: #fff;
-    color: #fff;
-    padding: 0.75rem 1.5rem;
+    border-color: var(--ux-color-white);
+    color: var(--ux-color-white);
+    padding: var(--ux-space-3) var(--ux-space-5);
     font-size: 1.1rem;
-    border-radius: 50px;
+    border-radius: var(--ux-radius-pill);
     transition: all 0.3s ease-in-out;
 }
 
 .btn-outline-light:hover {
-    background-color: #fff;
-    color: #dc3545;
-    border-color: #dc3545;
+    background-color: var(--ux-color-white);
+    color: var(--ux-color-sky-deep);
+    border-color: var(--ux-color-sky-deep);
 }
-
 
 /* Position du contenu, alignement vers le haut */
 
@@ -64,12 +57,11 @@ h1 {
     text-align: center;
 }
 
-
 /* Mobile responsiveness */
 
 @media (max-width: 768px) {
     h1 {
         font-size: 4rem;
-        /* Réduire la taille du texte 404 sur les petits écrans */
+        /* RǸduire la taille du texte 404 sur les petits Ǹcrans */
     }
 }

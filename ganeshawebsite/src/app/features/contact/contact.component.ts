@@ -1,4 +1,4 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+﻿import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http'; // Importez HttpClient
 
@@ -6,13 +6,14 @@ import emailjs  from '@emailjs/browser';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/core/services/language.service';
 import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.component';
+import { ButtonComponent } from 'src/app/shared/ui/button/button.component';
 
 @Component({
   selector: 'app-contact',
   templateUrl: './contact.component.html',
   styleUrls: ['./contact.component.scss'],
   changeDetection: ChangeDetectionStrategy.Eager,
-  imports: [ReactiveFormsModule, TranslateModule, PageHeaderComponent]
+  imports: [ReactiveFormsModule, TranslateModule, PageHeaderComponent, ButtonComponent]
 })
 export class ContactComponent {
   contactForm: FormGroup;
@@ -34,7 +35,7 @@ export class ContactComponent {
     this.languageService.currentLang$.subscribe((lang) => {
       this.currentLang = lang;
       this.translationsLoaded = false;
-      this.translate.use(lang); // Mettre à jour la langue dans ngx-translate
+      this.translate.use(lang); // Mettre Ã  jour la langue dans ngx-translate
     });
 
     this.translate.get('MENU.contact').subscribe(() => {
@@ -54,10 +55,10 @@ export class ContactComponent {
 
   onSubmit(): void {
     if (this.contactForm.valid) {
-      // Simuler un appel API avec un délai
+      // Simuler un appel API avec un dÃ©lai
       setTimeout(() => {
         this.isSubmitted = true;
-        // Remplacez l'appel par HttpClient.post() pour envoyer les données
+        // Remplacez l'appel par HttpClient.post() pour envoyer les donnÃ©es
         this.sendContactForm();
       }, 1000);
     }
@@ -102,6 +103,6 @@ export class ContactComponent {
   }
 
   onImageLoadAlexis() {
-    this.isLoadingAlexis = false; // L'image est complètement chargée
+    this.isLoadingAlexis = false; // L'image est complÃ¨tement chargÃ©e
   }
 }

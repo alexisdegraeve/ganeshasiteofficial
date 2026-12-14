@@ -1,4 +1,4 @@
-            @use '../../../styles/tokens' as *;
+﻿            @use '../../../styles/tokens' as *;
             .card img {
                 max-height: 200px;
                 object-fit: cover;
@@ -15,7 +15,7 @@
 
             .card-text {
                 font-size: 0.9rem;
-                color: #d2d2d2;
+                color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
                 height: 100%;
                 margin-bottom: auto;
             }
@@ -49,20 +49,20 @@
             .draw {
                 object-fit: contain !important;
                 padding: 0rem;
-                background: #fff;
+                background: var(--ux-color-white);
             }
 
             .figma {
                 object-fit: cover !important;
                 object-position: top;
                 padding: 0;
-                background: #000;
+                background: var(--ux-color-black);
             }
 
             .threed {
                 object-fit: cover !important;
                 padding: 0;
-                background: #000;
+                background: var(--ux-color-black);
             }
 
             .guidelines {
@@ -91,7 +91,7 @@
             .eclipse {
                 height: 15rem;
                 width: 15rem;
-                background: black;
+                background: var(--ux-color-black);
                 border-radius: 50%;
                 position: absolute;
                 top: 0;
@@ -99,7 +99,7 @@
                 opacity: 0;
                 /* Commence invisible */
                 /* Commence en dehors du soleil */
-                filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.8));
+                filter: drop-shadow(0 0 20px color-mix(in srgb, var(--ux-color-black) 80%, transparent));
                 /* Ajoute un effet d'ombre plus doux */
                 animation: eclipsemove 15s ease-in-out infinite;
             }
@@ -109,22 +109,22 @@
                     transform: translateX(-100%);
                     /* Position initiale */
                     opacity: 0;
-                    /* Eclipse invisible au départ */
+                    /* Eclipse invisible au dÃ©part */
                 }
                 45% {
                     transform: translateX(-200%);
                     opacity: 0.5;
-                    /* Eclipse commence à devenir visible */
+                    /* Eclipse commence Ã  devenir visible */
                 }
                 55% {
                     transform: translateX(-250%);
                     opacity: 1;
-                    /* Eclipse totalement visible (au moment de l'éclipse) */
+                    /* Eclipse totalement visible (au moment de l'Ã©clipse) */
                 }
                 100% {
                     transform: translateX(-300%);
                     opacity: 1;
-                    /* Eclipse continue après l'éclipse totale */
+                    /* Eclipse continue aprÃ¨s l'Ã©clipse totale */
                 }
             }
 
@@ -145,5 +145,5 @@
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                background-color: #000;
+                background-color: var(--ux-color-black);
             }

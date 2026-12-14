@@ -1,4 +1,4 @@
-img.battlefield.card-img-top {
+﻿img.battlefield.card-img-top {
     object-fit: contain !important;
     background: linear-gradient(180deg, #018fcf, #027bb3);
 }
@@ -25,7 +25,7 @@ img.ganopolydeal.card-img-top {
 
 .card-text {
     font-size: 0.9rem;
-    color: #d2d2d2;
+    color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
 }
 
 .card-body {

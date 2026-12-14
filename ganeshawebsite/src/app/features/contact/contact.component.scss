@@ -93,3 +93,7 @@ textarea.form-control {
         flex-direction: column;
     }
 }
+:host ::ng-deep app-button.contact-submit .app-button {
+    width: 100%;
+}
+
