@@ -1,33 +1,33 @@
-import { UxCasesComponent } from './ux-cases/ux-cases.component';
-import { ArtistComponent } from './ganesha/artist/artist.component';
+import { UxCasesComponent } from './features/ux/ux-cases/ux-cases.component';
+import { ArtistComponent } from './features/artist/artist.component';
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import { PortfolioComponent } from './ganesha/portfolio/portfolio.component';
-import { AboutComponent } from './ganesha/about/about.component';
-import { ContactComponent } from './ganesha/contact/contact.component';
-import { NotfoundComponent } from './ganesha/notfound/notfound.component';
-import { GalleryArchComponent } from './ganesha/gallery-arch/gallery-arch.component';
-import { GalleryLogoComponent } from './ganesha/gallery-logo/gallery-logo.component';
-import { Gallery3dComponent } from './ganesha/gallery3d/gallery3d.component';
-import { BusinessCardComponent } from './ganesha/business-card/business-card.component';
-import { MockupsComponent } from './ganesha/mockups/mockups.component';
-import { WelcomeComponent } from './ganesha/welcome/welcome.component';
-import { GamesComponent } from './ganesha/games/games.component';
-import { DesignerComponent } from './ganesha/designer/designer.component';
-import { MusicComponent } from './ganesha/music/music.component';
-import { AnimalComponent } from './ganesha/animal/animal.component';
-import { HumanComponent } from './ganesha/human/human.component';
-import { AdobePhotoshopComponent } from './adobe-photoshop/adobe-photoshop.component';
-import { FigmaComponent } from './figma/figma.component';
-import { AdobeIllustratorComponent } from './adobe-illustrator/adobe-illustrator.component';
-import { BrandGuidelinesComponent } from './brand-guidelines/brand-guidelines.component';
-import { CreditsComponent } from './credits/credits.component';
-import { AdobeInDesignComponent } from './adobe-in-design/adobe-in-design.component';
-import { DrawComponent } from './draw/draw.component';
-import { UxCaseGaneshaSudokuComponent } from './ux-case-ganesha-sudoku/ux-case-ganesha-sudoku.component';
-import { UxCaseGaneshaBattlefieldComponent } from './ux-case-ganesha-battlefield/ux-case-ganesha-battlefield.component';
-import { UxCaseGaneshaFitComponent } from './ux-case-ganesha-fit/ux-case-ganesha-fit.component';
-import { UxCaseGaneshaMusicComponent } from './ux-case-ganesha-music/ux-case-ganesha-music.component';
+import { PortfolioComponent } from './features/portfolio/portfolio.component';
+import { AboutComponent } from './features/about/about.component';
+import { ContactComponent } from './features/contact/contact.component';
+import { NotfoundComponent } from './features/notfound/notfound.component';
+import { GalleryArchComponent } from './features/galleries/gallery-arch/gallery-arch.component';
+import { GalleryLogoComponent } from './features/galleries/gallery-logo/gallery-logo.component';
+import { Gallery3dComponent } from './features/galleries/gallery3d/gallery3d.component';
+import { BusinessCardComponent } from './features/galleries/business-card/business-card.component';
+import { MockupsComponent } from './features/galleries/mockups/mockups.component';
+import { WelcomeComponent } from './features/home/welcome.component';
+import { GamesComponent } from './features/games/games.component';
+import { DesignerComponent } from './features/designer/designer.component';
+import { MusicComponent } from './features/music/music.component';
+import { AnimalComponent } from './features/galleries/animal/animal.component';
+import { HumanComponent } from './features/galleries/human/human.component';
+import { AdobePhotoshopComponent } from './features/design-tools/adobe-photoshop/adobe-photoshop.component';
+import { FigmaComponent } from './features/design-tools/figma/figma.component';
+import { AdobeIllustratorComponent } from './features/design-tools/adobe-illustrator/adobe-illustrator.component';
+import { BrandGuidelinesComponent } from './features/brand-guidelines/brand-guidelines.component';
+import { CreditsComponent } from './features/credits/credits.component';
+import { AdobeInDesignComponent } from './features/design-tools/adobe-in-design/adobe-in-design.component';
+import { DrawComponent } from './features/design-tools/draw/draw.component';
+import { UxCaseGaneshaSudokuComponent } from './features/ux/ganesha-sudoku/ux-case-ganesha-sudoku.component';
+import { UxCaseGaneshaBattlefieldComponent } from './features/ux/ganesha-battlefield/ux-case-ganesha-battlefield.component';
+import { UxCaseGaneshaFitComponent } from './features/ux/ganesha-fit/ux-case-ganesha-fit.component';
+import { UxCaseGaneshaMusicComponent } from './features/ux/ganesha-music/ux-case-ganesha-music.component';
 
 const routes: Routes = [
   { path: '', component: WelcomeComponent }, // Redirige vers Welcome par défaut
@@ -54,19 +54,19 @@ const routes: Routes = [
   { path: 'brandguidelines', component: BrandGuidelinesComponent },
   { path: 'ux-cases', component: UxCasesComponent },
   {
-    path: 'ux-cases/ganesha-music',
+    path: 'features/ux-cases/ganesha-music',
     component: UxCaseGaneshaMusicComponent
   },
     {
-    path: 'ux-cases/ganesha-fit',
+    path: 'features/ux-cases/ganesha-fit',
     component: UxCaseGaneshaFitComponent
   },
   {
-    path: 'ux-cases/ganesha-sudoku',
+    path: 'features/ux-cases/ganesha-sudoku',
     component: UxCaseGaneshaSudokuComponent
   },
   {
-    path: 'ux-cases/ganesha-battlefield',
+    path: 'features/ux-cases/ganesha-battlefield',
     component: UxCaseGaneshaBattlefieldComponent
   },
   { path: 'credits', component: CreditsComponent },
