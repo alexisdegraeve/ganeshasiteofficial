@@ -4,7 +4,7 @@
   justify-content: center;
   gap: var(--ux-space-2);
   min-height: auto;
-  padding: var(--ux-space-2) var(--ux-space-4);
+  padding: var(--ux-space-1) var(--ux-space-4);
   border: var(--ux-border-width-thin) solid var(--ux-color-transparent);
   border-radius: var(--ux-radius-pill);
   box-shadow: var(--ux-shadow-none);
@@ -31,15 +31,23 @@
     opacity: var(--ux-opacity-disabled);
   }
 
-  // Primaire : pastille pleine, sobre — pas de cadre épais.
+  // Primaire : pastille bleu Magritte, texte blanc — le bouton unique du site.
   &--primary {
-    border-color: var(--ux-color-sky-deep);
-    background-color: var(--ux-color-sky-deep);
+    border-color: var(--ux-color-action);
+    background-color: var(--ux-color-action);
     color: var(--ux-color-white);
+    transition:
+      background-color var(--ux-motion-fast),
+      border-color var(--ux-motion-fast),
+      color var(--ux-motion-fast),
+      box-shadow var(--ux-motion-fast),
+      transform var(--ux-motion-fast);
 
     &:hover:not(:disabled) {
-      border-color: var(--ux-color-ink);
-      background-color: var(--ux-color-ink);
+      border-color: var(--ux-color-action-hover);
+      background-color: var(--ux-color-action-hover);
+      box-shadow: var(--ux-shadow-soft);
+      transform: translateY(calc(var(--ux-space-1) * -0.25));
     }
   }
 
@@ -65,19 +73,18 @@
     }
   }
 
-  // Lien-bouton (« En savoir plus », « Visiter ») : couleur + soulignement,
-  // aucun cadre — on comprend que c'est cliquable sans l'effet « bouton massif ».
+  // Lien-bouton (« En savoir plus », « Visiter ») : même pastille que le
+  // primaire, pour un bouton strictement identique partout.
   &--link {
-    padding: var(--ux-space-1) 0;
-    border-color: var(--ux-color-transparent);
-    background-color: var(--ux-color-transparent);
-    color: var(--ux-color-link);
-    text-underline-offset: var(--ux-space-1);
+    border-color: var(--ux-color-action);
+    background-color: var(--ux-color-action);
+    color: var(--ux-color-white);
 
     &:hover:not(:disabled) {
-      color: var(--ux-color-sky-deep);
-      text-decoration: underline;
-      text-decoration-thickness: var(--ux-border-width-thin);
+      border-color: var(--ux-color-action-hover);
+      background-color: var(--ux-color-action-hover);
+      box-shadow: var(--ux-shadow-soft);
+      transform: translateY(calc(var(--ux-space-1) * -0.25));
     }
   }
 }

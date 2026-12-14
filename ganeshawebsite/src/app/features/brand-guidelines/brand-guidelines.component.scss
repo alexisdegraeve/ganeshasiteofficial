@@ -1,166 +1,182 @@
-﻿        @use '../../../styles/tokens' as *;
-        $band-height: 150px;
-        $band-width: 8px;
-        section {
-            margin-top: 1rem;
-            margin-bottom: 2rem;
+﻿@use '../../../styles/tokens' as *;
+
+// Brand Guidelines — alignée sur le Design System : tokens, surfaces
+// opaques sobres, logos et cartes de visite à taille contenue.
+
+section {
+    margin: var(--ux-space-4) 0 var(--ux-space-6);
+}
+
+.card-guidelines {
+    position: relative;
+    background: var(--ux-color-surface-dark);
+    border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    border-radius: var(--ux-radius-md);
+    box-shadow: var(--ux-shadow-none);
+    overflow: hidden;
+
+    .visitcard-front,
+    .visitcard-back {
+        height: 10rem;
+        width: auto;
+    }
+
+    .visitcard-front {
+        margin-right: var(--ux-space-4);
+    }
+
+    .logo-v {
+        .row {
+            margin: var(--ux-space-3) 0;
         }
-        
-        .card-guidelines {
-            position: relative;
-            border-radius: unset;
-            .visitcard-front {
-                height: 14rem;
-                width: auto;
-                margin-right: 1rem;
+
+        .logo {
+            height: var(--ux-space-8);
+            width: auto;
+            align-self: flex-start;
+            margin-right: var(--ux-space-4);
+        }
+
+        .logo-favicon {
+            height: var(--ux-space-7);
+            width: auto;
+        }
+    }
+
+    .logo-h {
+        margin-top: var(--ux-space-4);
+
+        .logo {
+            height: var(--ux-space-7);
+            width: auto;
+            align-self: flex-start;
+            margin: var(--ux-space-3) 0;
+        }
+    }
+
+    .typo {
+        font-size: var(--ux-font-size-md);
+        font-family: var(--ux-font-sans);
+    }
+
+    .quote {
+        margin: 0;
+        padding: 0 0 0 var(--ux-space-5);
+        text-align: justify;
+    }
+
+    .card-body {
+        padding: var(--ux-space-5);
+
+        h3 {
+            margin-top: var(--ux-space-5);
+            font-size: var(--ux-font-size-lg);
+            font-weight: var(--ux-font-weight-semibold);
+        }
+    }
+
+    // Bande latérale : aplat bleu profond (fini le dégradé répétitif).
+    .color-band {
+        position: absolute;
+        left: 0;
+        height: 100%;
+        width: var(--ux-space-1);
+        background: var(--ux-color-sky);
+    }
+
+    .rects {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--ux-space-3);
+
+        &.small .rect-color {
+            width: var(--ux-space-7);
+            height: var(--ux-space-7);
+
+            .text-color {
+                font-size: var(--ux-font-size-xs);
             }
-            .visitcard-back {
-                height: 14rem;
-                width: auto;
-            }
-            .logo-v {
-                .row {
-                    margin-top: 1rem;
-                    margin-bottom: 1rem;
-                }
-                .logo {
-                    height: 7rem;
-                    margin-right: 1rem;
-                    align-self: flex-start;
-                    width: auto;
-                }
-                .logo-favicon {
-                    height: 4.75rem;
-                    width: auto;
-                }
-            }
-            .logo-h {
-                margin-top: 1rem;
-                .logo {
-                    height: 5rem;
-                    align-self: flex-start;
-                    width: auto;
-                    margin-top: 1rem;
-                    margin-bottom: 1rem;
-                }
-            }
-            .typo {
-                font-size: 16px;
-                font-family: 'Segoe UI', sans-serif;
-            }
-            .quote {
-                text-align: justify;
-                padding: 0;
-                margin: 0;
-                padding-left: 2rem;
-            }
-            .card-body {
-                padding: 3.125rem 5.625rem;
-                h3 {
-                    margin-top: 32px;
-                }
-            }
-            .color-band {
-                position: absolute;
-                left: 0;
-                height: 100%;
-                width: $band-width;
-                background-image: repeating-linear-gradient( to bottom, $color-1 0, $color-1 $band-height, $color-c1 $band-height, $color-c1 $band-height * 2, $color-c2 $band-height * 2, $color-c2 $band-height * 3, $color-c3 $band-height * 3, $color-c3 $band-height * 4);
-            }
-            .rects {
+        }
+
+        .rect-color {
+            width: 8rem;
+            height: 8rem;
+            border-radius: var(--ux-radius-md);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+
+            .text-color {
+                font-size: var(--ux-font-size-sm);
+                font-weight: var(--ux-font-weight-bold);
+                color: var(--ux-color-black);
+                margin-bottom: var(--ux-space-3);
+                text-transform: uppercase;
                 display: flex;
-                gap: 1rem;
-                &.small {
-                    .rect-color {
-                        width: 6.25rem;
-                        height: 6.25rem;
-                        .text-color {
-                            font-size: 12px;
-                        }
-                    }
+            }
+
+            &.first {
+                background-color: $color-1;
+
+                .text-color {
+                    color: var(--ux-color-white);
                 }
-                .rect-color {
-                    width: 12.5rem;
-                    height: 12.5rem;
-                    border-radius: 0.5rem;
-                    display: flex;
-                    flex-direction: column;
-                    justify-content: flex-end;
-                    align-items: center;
-                    .text-color {
-                        font-size: 16px;
-                        font-weight: bold;
-                        color: var(--ux-color-black);
-                        margin-bottom: 20px;
-                        text-transform: uppercase;
-                        display: flex;
-                    }
-                    &.first {
-                        background-color: $color-1;
-                        .text-color {
-                            color: var(--ux-color-white);
-                        }
-                    }
-                    &.second {
-                        background-color: $color-2;
-                    }
-                    &.third {
-                        background-color: $color-3;
-                    }
-                    &.fourth {
-                        background-color: $color-4;
-                    }
-                    &.fifth {
-                        background-color: $color-5;
-                    }
-                    &.sixth {
-                        background-color: $color-6;
-                    }
-                    &.seventh {
-                        background-color: $color-7;
-                        .text-color {
-                            color: var(--ux-color-white);
-                        }
-                    }
+            }
+
+            &.second {
+                background-color: $color-2;
+            }
+
+            &.third {
+                background-color: $color-3;
+            }
+
+            &.fourth {
+                background-color: $color-4;
+            }
+
+            &.fifth {
+                background-color: $color-5;
+            }
+
+            &.sixth {
+                background-color: $color-6;
+            }
+
+            &.seventh {
+                background-color: $color-7;
+
+                .text-color {
+                    color: var(--ux-color-white);
                 }
             }
         }
-        
-        @media (max-width: 768px) {
-            .card-guidelines {
-                .logo-favicon {
-                    margin-top: 1rem;
-                }
-                .visitcard-front {
-                    height: 11rem;
-                    width: auto;
-                }
-                .visitcard-back {
-                    margin-top: 1rem;
-                    height: 11rem;
-                    width: auto;
-                }
-                .card-body {
-                    padding: 2.125rem;
-                    h3 {
-                        margin-top: 32px;
-                    }
-                }
-                .rects {
-                    &.small {
-                        .rect-color {
-                            width: 5.25rem;
-                            height: 5.25rem;
-                            .text-color {
-                                font-size: 10px;
-                                margin-bottom: 10px;
-                            }
-                        }
-                    }
-                    .rect-color {
-                        width: 6.5rem;
-                        height: 6.5rem;
-                    }
-                }
-            }
+    }
+}
+
+@media (max-width: 768px) {
+    .card-guidelines {
+        .logo-favicon {
+            margin-top: var(--ux-space-3);
         }
+
+        .visitcard-front,
+        .visitcard-back {
+            height: 7.5rem;
+        }
+
+        .visitcard-back {
+            margin-top: var(--ux-space-3);
+        }
+
+        .card-body {
+            padding: var(--ux-space-4);
+        }
+
+        .rects .rect-color {
+            width: 5.5rem;
+            height: 5.5rem;
+        }
+    }
+}

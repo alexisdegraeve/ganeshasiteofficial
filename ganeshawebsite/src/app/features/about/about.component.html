@@ -85,7 +85,7 @@
                                 <p class="mb-2 mb-md-0 me-md-3" [innerHTML]="'CV.contactinfo' | translate"></p>
 
                                 <!-- Bouton à droite -->
-                                <a [routerLink]="['/contact']" type="button" class="btn btn-outline-warning ms-md-auto">
+                                <a [routerLink]="['/contact']" class="btn btn-outline-light ms-md-auto about-cta">
                                     <i class="fa fa-envelope me-2"></i> {{ 'CV.contactButton' | translate }}
                                 </a>
 
@@ -128,7 +128,7 @@
                                             <div *ngIf="isLoading" class="skeleton skeleton-title"></div>
                                             <div *ngIf="!isLoading" class="card-info">
                                                 <p class="card-text" [innerHTML]="card.description | translate"></p>
-                                                <a *ngIf="card.href" [href]="card.href" target="_blank" class="btn btn-outline-light mt-3 mb-4">
+                                                <a *ngIf="card.href" [href]="card.href" target="_blank" class="btn btn-outline-light mt-3">
                                                     <span>{{ 'ARTIST.btn-know-more' | translate }}</span> <i class="bi bi-chevron-right ms-2"></i>
                                                 </a>
                                             </div>
@@ -195,7 +195,7 @@
                                     <div class="skeleton-text "></div>
                                     <!-- Skeleton loader pour le lien -->
                                 </ng-template>
-                                <a *ngIf="!isLoading; else skeletonInstagram " href="https://www.instagram.com/alexisdegraeve " target="_blank " class="btn btn-outline-warning ">
+                                <a *ngIf="!isLoading; else skeletonInstagram " href="https://www.instagram.com/alexisdegraeve " target="_blank " class="btn btn-outline-light ">
                                     <i class="fab fa-instagram me-2 "></i>Instagram
                                 </a>
                                 <ng-template #skeletonInstagram>

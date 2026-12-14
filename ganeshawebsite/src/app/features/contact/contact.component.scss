@@ -1,104 +1,107 @@
-// Page Contact — composition claire : intro courte, carte opaque resserrée,
-// formulaire en grille. Aucun bloc massif, aucune ombre lourde.
+// Contact — carte sombre en deux panneaux, dans le langage du reste du site :
+// à gauche la pomme Magritte en aplat bleu uni (aucun dégradé), portrait et
+// citation ; à droite le formulaire sur fond bleu profond, inputs blancs
+// bien visibles, labels clairs, pastilles de sujet, bouton du DS.
 
-.contact-intro {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--ux-space-5);
+.contact-card {
+    display: grid;
+    grid-template-columns: minmax(16rem, 2fr) 3fr;
     max-width: var(--ux-container-max-width);
-    margin: 0 auto var(--ux-space-5);
-
-    .contact-intro-id {
-        display: flex;
-        align-items: center;
-        gap: var(--ux-space-4);
-    }
+    margin: 0 auto;
+    background: var(--ux-color-surface-dark);
+    border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    border-radius: var(--ux-radius-md);
+    box-shadow: var(--ux-shadow-none);
+    overflow: hidden;
 }
 
-.alexis-portrait {
-    flex-shrink: 0;
-    width: calc(var(--ux-space-8) + var(--ux-space-5));
-    height: calc(var(--ux-space-8) + var(--ux-space-5));
-    object-fit: cover;
-    border-radius: var(--ux-radius-pill);
+// Panneau gauche : pomme + identité
+.contact-aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--ux-space-5);
+    padding: var(--ux-space-6) var(--ux-space-5);
+    border-right: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    text-align: center;
 }
 
-// Pomme Magritte : petit clin d'œil décoratif, plus un bandeau géant.
+// Pomme en aplat bleu Magritte uni — silhouette nette, zéro dégradé.
 .apple-mask {
-    flex-shrink: 0;
-    width: var(--ux-space-7);
-    height: calc(var(--ux-space-7) + var(--ux-space-4));
+    width: calc(var(--ux-space-7) + var(--ux-space-4));
+    height: calc(var(--ux-space-8) + var(--ux-space-5));
     mask: url('/assets/apple.svg') no-repeat center;
     -webkit-mask: url('/assets/apple.svg') no-repeat center;
     mask-size: contain;
     -webkit-mask-size: contain;
-    background: linear-gradient(90deg, var(--ux-color-sky), color-mix(in srgb, var(--ux-color-sky-deep) 60%, var(--ux-color-white)), var(--ux-color-sky-soft), var(--ux-color-sky));
-    background-size: 100%;
-    animation: Animation 5s ease infinite;
+    background: var(--ux-color-sky);
 }
 
-@keyframes Animation {
-    0% {
-        background-position: 10% 0%;
-    }
-
-    50% {
-        background-position: 91% 100%;
-    }
-
-    100% {
-        background-position: 10% 0%;
-    }
+.contact-id {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--ux-space-3);
 }
 
-// Carte formulaire : surface claire opaque sur le fond bleu du site.
-.contact-card {
-    max-width: 44rem;
-    margin: 0 auto;
+.alexis-portrait {
+    width: var(--ux-space-8);
+    height: var(--ux-space-8);
+    object-fit: cover;
+    border-radius: var(--ux-radius-pill);
     border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
-    border-radius: var(--ux-radius-md);
-    box-shadow: var(--ux-shadow-none);
-    background: var(--ux-color-cloud);
-    color: var(--ux-color-ink);
-    overflow: hidden;
+}
 
-    .card-body {
-        padding: var(--ux-space-5);
-    }
+// Panneau droit : formulaire
+.contact-form-panel {
+    padding: var(--ux-space-6) var(--ux-space-5);
+    color: var(--ux-color-white);
 
     .card-title {
         margin: 0 0 var(--ux-space-4);
         font-size: var(--ux-font-size-lg);
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
+        color: var(--ux-color-white);
     }
 
     .form-label {
         font-size: var(--ux-font-size-sm);
         font-weight: var(--ux-font-weight-medium);
-        color: var(--ux-color-ink);
+        color: color-mix(in srgb, var(--ux-color-white) 85%, transparent);
         margin-bottom: var(--ux-space-1);
     }
 
+    // Inputs blancs sur fond sombre : contraste net, rien de blanc sur blanc.
     .form-control {
         border: var(--ux-border-width-thin) solid var(--ux-color-border);
         border-radius: var(--ux-radius-md);
         background: var(--ux-color-white);
+        color: var(--ux-color-ink);
         font-size: var(--ux-font-size-sm);
+
+        &::placeholder {
+            color: var(--ux-color-muted);
+        }
 
         &:focus {
             border-color: var(--ux-color-focus);
             box-shadow: var(--ux-shadow-focus);
+            color: var(--ux-color-ink);
         }
     }
 
     textarea.form-control {
         resize: none;
     }
+
+    .contact-count {
+        color: color-mix(in srgb, var(--ux-color-white) 60%, transparent);
+        font-size: var(--ux-font-size-xs);
+    }
 }
 
-// Sujets en pastilles : sélection lisible sans cadre lourd.
+// Sujets en pastilles : repos au contour doux, sélection bleu action.
 .subject-chips {
     display: flex;
     flex-wrap: wrap;
@@ -119,17 +122,22 @@
         display: inline-block;
         padding: var(--ux-space-1) var(--ux-space-3);
         border-radius: var(--ux-radius-pill);
-        background: var(--ux-color-white);
-        border: var(--ux-border-width-thin) solid var(--ux-color-border);
-        color: var(--ux-color-muted);
+        border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+        background: transparent;
+        color: color-mix(in srgb, var(--ux-color-white) 80%, transparent);
         font-size: var(--ux-font-size-sm);
         font-weight: var(--ux-font-weight-medium);
         transition: background-color var(--ux-motion-fast), color var(--ux-motion-fast), border-color var(--ux-motion-fast);
     }
 
+    &:hover span {
+        border-color: var(--ux-color-sky);
+        color: var(--ux-color-white);
+    }
+
     &:has(input:checked) span {
-        background: var(--ux-color-sky-deep);
-        border-color: var(--ux-color-sky-deep);
+        background: var(--ux-color-action);
+        border-color: var(--ux-color-action);
         color: var(--ux-color-white);
     }
 
@@ -145,13 +153,22 @@
 }
 
 @media (max-width: 768px) {
-    .contact-intro {
-        .apple-mask {
-            display: none;
-        }
+    .contact-card {
+        grid-template-columns: 1fr;
     }
 
-    .contact-card .card-body {
-        padding: var(--ux-space-4);
+    .contact-aside {
+        padding: var(--ux-space-5) var(--ux-space-4);
+        border-right: 0;
+        border-bottom: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    }
+
+    .apple-mask {
+        width: var(--ux-space-7);
+        height: var(--ux-space-8);
+    }
+
+    .contact-form-panel {
+        padding: var(--ux-space-5) var(--ux-space-4);
     }
 }

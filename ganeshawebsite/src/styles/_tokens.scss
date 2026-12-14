@@ -38,6 +38,8 @@ $ux-color-surface-dark: #1c3049 !default; // carte opaque sur fond animé (Artis
 $ux-color-surface-soft: #eef4fa !default; // fond doux boutons secondaires / chips
 $ux-color-link: $color-blue-deep !default;
 $ux-color-link-on-dark: $color-blue-sky !default;
+$ux-color-action: #2f7fc4 !default; // bleu Magritte des boutons : blanc lisible dessus
+$ux-color-action-hover: $color-blue-deep !default;
 $ux-color-border: #c6dded !default;
 $ux-color-border-soft: color-mix(in srgb, #c6dded 55%, transparent) !default;
 $ux-color-focus: $color-blue-sky !default;
@@ -105,6 +107,8 @@ $ux-opacity-disabled: 0.55 !default;
   --ux-color-surface-soft: #{$ux-color-surface-soft};
   --ux-color-link: #{$ux-color-link};
   --ux-color-link-on-dark: #{$ux-color-link-on-dark};
+  --ux-color-action: #{$ux-color-action};
+  --ux-color-action-hover: #{$ux-color-action-hover};
   --ux-color-border: var(--color-border, var(--ux-color-sky-soft));
   --ux-color-border-soft: #{$ux-color-border-soft};
   --ux-color-focus: var(--color-focus, var(--ux-color-sky));

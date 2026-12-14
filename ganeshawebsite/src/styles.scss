@@ -270,23 +270,22 @@
     }
     
     .card-header-icon {
-        height: 12.5rem;
         display: flex;
         align-items: center;
         justify-content: center;
         flex-direction: row;
         flex-grow: 1;
+        padding: var(--ux-space-3) 0 var(--ux-space-1);
+
+        // Plus de cercle géant : l'icône seule, à taille contenue.
         .circle-header {
-            height: 9rem;
-            width: 9rem;
-            border-radius: 50%;
-            background: linear-gradient(180deg, #F6F9FC 0%, #C6DDED 100%);
             display: flex;
             align-items: center;
             justify-content: center;
             .circle-icon {
-                font-size: 64px;
-                color: #23384E;
+                font-size: var(--ux-font-size-h3);
+                line-height: 1;
+                color: var(--ux-color-link-on-dark);
             }
         }
     }
@@ -386,7 +385,7 @@
         min-height: calc(100% - 14rem);
         /* Assure une hauteur uniforme */
         .btn {
-            align-self: flex-start;
+            align-self: center;
         }
     }
 
@@ -398,24 +397,39 @@
         overflow: hidden;
     }
 
-    // Boutons de cartes (« Visiter », « En savoir plus »…) :
-    // lien coloré sans cadre — cliquable, mais pas massif.
+    // Bouton unique du site (« Visiter », « En savoir plus »…) :
+    // pastille bleu Magritte, texte blanc, hauteur contenue, hover doux.
     .btn-outline-light {
-        padding: var(--ux-space-1) 0;
+        display: inline-flex;
+        align-items: center;
+        gap: var(--ux-space-1);
+        padding: var(--ux-space-1) var(--ux-space-4);
         border: 0;
-        background: transparent;
-        color: var(--ux-color-link-on-dark);
+        border-radius: var(--ux-radius-pill);
+        background: var(--ux-color-action);
+        color: var(--ux-color-white);
         font-size: var(--ux-font-size-sm);
         font-weight: var(--ux-font-weight-semibold);
-        text-underline-offset: var(--ux-space-1);
+        line-height: var(--ux-line-height-tight);
+        transition: background-color var(--ux-motion-fast), box-shadow var(--ux-motion-fast), transform var(--ux-motion-fast);
 
         &:hover,
         &:focus-visible {
-            background: transparent;
+            background: var(--ux-color-action-hover);
             color: var(--ux-color-white);
-            text-decoration: underline;
-            text-decoration-thickness: var(--ux-border-width-thin);
+            box-shadow: var(--ux-shadow-soft);
+            transform: translateY(calc(var(--ux-space-1) * -0.25));
         }
+
+        &:focus-visible {
+            outline: none;
+            box-shadow: var(--ux-shadow-focus);
+        }
+    }
+
+    // Boutons de cartes centrés (plus alignés à droite).
+    .card-body .btn-outline-light {
+        margin-inline: auto;
     }
     
     b .text-unamur {

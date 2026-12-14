@@ -1,5 +1,6 @@
 <div class="container py-2">
   <div class="welcome">
+    <h1 class="wordmark">Ganesh<span>a</span></h1>
     <a href="/artist" class="text-decoration-none">
       <!-- Parallax Container avec Skeleton -->
       <div class="parallax-container" [ngClass]="{'loading': !imageLoaded, 'loaded': imageLoaded}">
@@ -34,8 +35,8 @@
           <div class="skeleton skeleton-text"></div>
         }
       </blockquote>
-      <div class="d-flex justify-content-end">
-        <a [routerLink]="['/artist']" class="btn btn-lg btn-dark mt-3 mb-4 visit-btn" [innerHTML]="( 'PORTFOLIO.btn-visit' | translate) "></a>
+      <div class="d-flex justify-content-center">
+        <a [routerLink]="['/artist']" class="btn btn-outline-light mt-3 mb-4 visit-btn" [innerHTML]="( 'PORTFOLIO.btn-visit' | translate) "></a>
       </div>
 
     </a>

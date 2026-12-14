@@ -1,110 +1,59 @@
-﻿/* =========================================================
-   UX CASES �?" SAME DESIGN AS ARTIST
-   ========================================================= */
+﻿// Études de cas UX — même langage que la page Artiste :
+// carte opaque légère, icône seule (sans cercle), bouton du Design System.
 
-
-/* On rǸutilise exactement les styles Artist existants
-   + une ombre lǸg��re supplǸmentaire */
-
-
-/* ----- Card ----- */
+.ux-desc {
+    margin-bottom: var(--ux-space-5);
+    font-size: var(--ux-font-size-md);
+    color: color-mix(in srgb, var(--ux-color-white) 85%, transparent);
+}
 
 .ux-case-card {
-    background: color-mix(in srgb, var(--ux-color-black) 40%, transparent);
-    color: var(--ux-color-white);
-    border-radius: 10px;
-    box-shadow: 0 10px 30px color-mix(in srgb, var(--ux-color-black) 25%, transparent);
-    transition: box-shadow 0.25s ease;
-}
+    background: var(--ux-color-surface-dark);
+    border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    border-radius: var(--ux-radius-md);
+    box-shadow: var(--ux-shadow-none);
+    overflow: hidden;
 
-.ux-case-card:hover {
-    box-shadow: 0 14px 36px color-mix(in srgb, var(--ux-color-black) 35%, transparent);
-}
-
-
-/* ----- Card header (copiǸ de Artist) ----- */
-
-.ux-case-card .card-header {
-    background: transparent;
-    border-bottom: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding-top: 1.75rem;
-    padding-bottom: 1.25rem;
-}
-
-
-/* Cercle ic��ne �?" IDENTIQUE �� Artist */
-
-.circle-header {
-    width: 64px;
-    height: 64px;
-    border-radius: 50%;
-    background: color-mix(in srgb, var(--ux-color-white) 12%, transparent);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.circle-icon {
-    font-size: 1.75rem;
-    color: var(--ux-color-sky);
-}
-
-
-/* ----- Card body (Artist) ----- */
-
-.artist-body {
-    padding: 1.5rem 1.25rem 1.75rem;
-    text-align: center;
-}
-
-
-/* Titre */
-
-.ux-case-card .card-title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--ux-color-cloud);
-    margin-bottom: 0.5rem;
-}
-
-
-/* Description */
-
-.ux-case-card .card-text {
-    font-size: 0.95rem;
-    color: color-mix(in srgb, var(--ux-color-white) 70%, transparent);
-    margin-bottom: 1rem;
-}
-
-
-/* ----- Bouton (IDENTIQUE Artist) ----- */
-
-.ux-case-card .btn {
-    border-radius: 999px;
-    padding: 0.45rem 1.25rem;
-    font-weight: 500;
-}
-
-.ux-case-card .btn i {
-    transition: transform 0.2s ease;
-}
-
-.ux-case-card .btn:hover i {
-    transform: translateX(2px);
-}
-
-
-/* ----- Responsive ----- */
-
-@media (max-width: 768px) {
-    .circle-header {
-        width: 56px;
-        height: 56px;
+    .artist-body {
+        display: flex;
+        flex-direction: column;
+        gap: var(--ux-space-3);
+        padding: var(--ux-space-4);
     }
-    .circle-icon {
-        font-size: 1.5rem;
+
+    .ux-icon {
+        font-size: var(--ux-font-size-h3);
+        line-height: 1;
+        color: var(--ux-color-link-on-dark);
+    }
+
+    .card-title {
+        margin: 0;
+        font-size: var(--ux-font-size-md);
+        font-weight: var(--ux-font-weight-semibold);
+        line-height: var(--ux-line-height-tight);
+        color: var(--ux-color-white);
+    }
+
+    .card-text {
+        flex-grow: 1;
+        margin: 0;
+        font-size: var(--ux-font-size-sm);
+        line-height: var(--ux-line-height-normal);
+        color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    }
+
+    // Bouton du DS, centré comme partout ; la flèche glisse au survol.
+    .ux-link {
+        align-self: center;
+
+        i {
+            font-size: var(--ux-font-size-xs);
+            transition: transform var(--ux-motion-fast);
+        }
+
+        &:hover i {
+            transform: translateX(var(--ux-space-1));
+        }
     }
 }

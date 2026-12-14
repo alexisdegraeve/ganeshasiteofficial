@@ -148,34 +148,16 @@
         margin-top: var(--ux-space-2);
     }
 
-    // « En savoir plus » : lien coloré, sans cadre ni fond.
+    // « En savoir plus » : même bouton que partout (.btn-outline-light du DS) ;
+    // seule la flèche glisse au survol.
     .artist-link {
-        display: inline-flex;
-        align-items: center;
-        gap: var(--ux-space-1);
-        padding: var(--ux-space-1) 0;
-        color: var(--ux-color-link-on-dark);
-        font-size: var(--ux-font-size-sm);
-        font-weight: var(--ux-font-weight-semibold);
-        text-decoration: none;
-        text-underline-offset: var(--ux-space-1);
-        transition: color var(--ux-motion-fast);
-
         i {
             font-size: var(--ux-font-size-xs);
             transition: transform var(--ux-motion-fast);
         }
 
-        &:hover,
-        &:focus-visible {
-            color: var(--ux-color-white);
-            text-decoration: underline;
-            text-decoration-thickness: var(--ux-border-width-thin);
-            outline: none;
-
-            i {
-                transform: translateX(var(--ux-space-1));
-            }
+        &:hover i {
+            transform: translateX(var(--ux-space-1));
         }
     }
 }

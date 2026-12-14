@@ -2,6 +2,21 @@
     z-index: 200;
 }
 
+// Wordmark au-dessus du masque : « Ganesh » blanc, « a » jaune — comme le logo.
+.wordmark {
+    margin: 0 0 var(--ux-space-3);
+    text-align: center;
+    font-size: var(--ux-font-size-h1);
+    font-weight: var(--ux-font-weight-bold);
+    letter-spacing: var(--ux-letter-spacing-wide);
+    line-height: var(--ux-line-height-tight);
+    color: var(--ux-color-white);
+
+    span {
+        color: #ffc600;
+    }
+}
+
 .welcome {
     height: 100%;
     padding-top: 3rem;

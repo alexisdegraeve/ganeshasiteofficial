@@ -1,8 +1,29 @@
 <!-- Footer -->
-<footer class="bg-footer text-center">
-    <div class="skyline" aria-hidden="true"></div>
+<footer class="bg-footer">
+    <svg class="footer-clouds" viewBox="0 0 1200 60" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g fill="currentColor">
+            <g opacity="0.55" transform="translate(60 18)">
+                <ellipse cx="0" cy="14" rx="52" ry="16" /><ellipse cx="-30" cy="20" rx="34" ry="12" /><ellipse cx="32" cy="20" rx="38" ry="12" />
+            </g>
+            <g opacity="0.35" transform="translate(430 8) scale(0.7)">
+                <ellipse cx="0" cy="14" rx="52" ry="16" /><ellipse cx="-30" cy="20" rx="34" ry="12" /><ellipse cx="32" cy="20" rx="38" ry="12" />
+            </g>
+            <g opacity="0.5" transform="translate(780 22) scale(1.15)">
+                <ellipse cx="0" cy="14" rx="52" ry="16" /><ellipse cx="-30" cy="20" rx="34" ry="12" /><ellipse cx="32" cy="20" rx="38" ry="12" />
+            </g>
+            <g opacity="0.3" transform="translate(1080 10) scale(0.8)">
+                <ellipse cx="0" cy="14" rx="52" ry="16" /><ellipse cx="-30" cy="20" rx="34" ry="12" /><ellipse cx="32" cy="20" rx="38" ry="12" />
+            </g>
+        </g>
+    </svg>
 
     <div class="container footer-inner">
+        <div class="copyright-txt d-flex flex-column flex-md-row align-items-center">
+            <div [innerHTML]="'FOOTER.copyright' | translate"></div>
+            <span class="footer-sep d-none d-md-inline" aria-hidden="true">·</span>
+            <a routerLink="/credits" class="footer-legal-link text-decoration-none" [innerHTML]="'FOOTER.footer-legal-link' | translate"></a>
+        </div>
+
         <nav class="social-media-container" aria-label="Social media">
             <a class="footer-social-link" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/alexis.degraeve" aria-label="Facebook">
                 <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
@@ -20,12 +41,6 @@
                 <i class="fa-brands fa-youtube" aria-hidden="true"></i>
             </a>
         </nav>
-
-        <div class="copyright-txt d-flex flex-column flex-md-row justify-content-center align-items-center">
-            <div [innerHTML]="'FOOTER.copyright' | translate"></div>
-            <span class="footer-sep d-none d-md-inline" aria-hidden="true">·</span>
-            <a routerLink="/credits" class="footer-legal-link text-decoration-none" [innerHTML]="'FOOTER.footer-legal-link' | translate"></a>
-        </div>
     </div>
 </footer>
 <!-- Footer -->

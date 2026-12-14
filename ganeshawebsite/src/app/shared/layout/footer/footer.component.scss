@@ -1,8 +1,10 @@
 .copyright-txt {
-    color: var(--txt-grey);
+    // Copyright à gauche, gris clair et discret.
+    color: color-mix(in srgb, var(--ux-color-white) 55%, transparent);
     font-size: var(--ux-font-size-xs);
     line-height: var(--ux-line-height-normal);
     gap: var(--ux-space-1);
+    text-align: center;
 }
 
 .bg-footer {
@@ -62,23 +64,26 @@
     }
 }
 
-// Skyline décorative : bande fine, ne gonfle plus la hauteur du footer.
-.skyline {
+// Nuages vectoriels façon Magritte : légers, dessinés, en surplomb du footer.
+.footer-clouds {
     position: absolute;
-    top: calc(var(--ux-space-6) * -1);
+    bottom: 100%;
     left: 0;
     width: 100%;
     height: var(--ux-space-6);
-    overflow: hidden;
-    background: linear-gradient(to bottom, color-mix(in srgb, var(--ux-color-black) 90%, var(--ux-color-ink)), var(--ux-color-black));
-    mask: url('/assets/skyline.png') no-repeat center;
-    -webkit-mask: url('/assets/skyline.png') no-repeat center;
-    mask-size: 80vh;
-    -webkit-mask-size: 80vh;
-    mask-repeat: repeat-x;
-    -webkit-mask-repeat: repeat-x;
-    z-index: 1;
+    color: color-mix(in srgb, var(--ux-color-white) 22%, transparent);
+    overflow: visible;
     pointer-events: none;
+    animation: footerCloudsDrift 28s ease-in-out infinite alternate;
+}
+
+@keyframes footerCloudsDrift {
+    from {
+        transform: translateX(calc(var(--ux-space-2) * -1));
+    }
+    to {
+        transform: translateX(var(--ux-space-2));
+    }
 }
 
 @media (min-width: 768px) {
