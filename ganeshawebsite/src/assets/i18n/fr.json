@@ -10,11 +10,11 @@
         "artist-description": "Explorez la page de l'artiste",
         "portfolio": "Portfolio",
         "portfolio-description": "Découvrez mes projets incroyables",
+        "3d-live": "3D Live",
         "about": "Qui suis-je ?",
         "about-description": "Apprenez-en plus sur moi",
         "contact": "Contact",
-        "contact-description": "Prenez contact avec moi",
-        "3d-live": "3D Live"
+        "contact-description": "Prenez contact avec moi"
     },
     "FOOTER": {
         "copyright": "© Décembre 2026 — Tous droits réservés · Ganesha · Alexis Degraeve",

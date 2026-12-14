@@ -20,9 +20,9 @@ export class ThreeDLiveComponent implements OnDestroy {
   @ViewChild('viewer', { static: true }) viewer!: ElementRef<HTMLDivElement>;
 
   readonly models: LiveModel[] = [
-    { name: 'Duck', url: 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/models/gltf/Duck/glTF/Duck.gltf' },
-    { name: 'Damaged Helmet', url: 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/models/gltf/DamagedHelmet/gltf/DamagedHelmet.gltf' },
-    { name: 'Robot Expressive', url: 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/models/gltf/RobotExpressive/RobotExpressive.glb' },
+    { name: 'Duck', url: 'assets/img/3d/meshes/Duck.gltf' },
+    { name: 'Damaged Helmet', url: 'assets/img/3d/meshes/DamagedHelmet.gltf' },
+    { name: 'Robot Expressive', url: 'assets/img/3d/meshes/RobotExpressive.glb' },
   ];
 
   readonly index = signal(0);
