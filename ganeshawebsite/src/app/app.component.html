@@ -1,33 +1,42 @@
 <div class="d-flex flex-column h-100">
-    <div *ngIf="isLoading" class="d-flex justify-content-center align-items-center vh-100 overflow-hidden">
-        <div class="spinner-border text-light" role="status">
-            <span class="visually-hidden">Loading...</span>
-        </div>
+  @if (isLoading) {
+    <div class="d-flex justify-content-center align-items-center vh-100 overflow-hidden">
+      <div class="spinner-border text-light" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
     </div>
-    <ng-container *ngIf="!isLoading">
-        <app-header></app-header>
-        <div class="content">
-            <router-outlet></router-outlet>
-        </div>
-        <app-footer></app-footer>
-    </ng-container>
+  }
+  @if (!isLoading) {
+    <app-header></app-header>
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+    <app-footer></app-footer>
+  }
 </div>
 
 <!-- Neige ou étoiles en fonction de la saison -->
-<div *ngIf="isWinterSeason" class="snowflakes">
-    <i class="fas fa-snowflake snowflake" *ngFor="let flake of [].constructor(50)"></i>
-</div>
+@if (isWinterSeason) {
+  <div class="snowflakes">
+    @for (flake of [].constructor(50); track flake) {
+      <i class="fas fa-snowflake snowflake"></i>
+    }
+  </div>
+}
 
-<div class="stars" *ngIf="( darkTheme$  | async) && !isWinterSeason">
+@if (( darkTheme$  | async) && !isWinterSeason) {
+  <div class="stars">
     <div id="stars-group-1"></div>
     <div id="stars-group-2"></div>
     <div id="stars-group-3"></div>
     <div id="stars-group-4"></div>
     <div id="stars-group-5"></div>
     <div id="stars-group-6"></div>
-</div>
+  </div>
+}
 
-<section *ngIf=" (darkTheme$ |async) && !isWinterSeason && false">
+@if ( (darkTheme$ |async) && !isWinterSeason && false) {
+  <section>
     <span></span>
     <span></span>
     <span></span>
@@ -38,4 +47,5 @@
     <span></span>
     <span></span>
     <span></span>
-</section>
+  </section>
+}

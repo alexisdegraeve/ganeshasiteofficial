@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { HeaderComponent } from '../shared/header/header.component';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
 import { RouterModule } from '@angular/router';
-import { CommonModule } from '@angular/common';
+
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
 
@@ -16,7 +16,7 @@ interface UxCaseItem {
 
 @Component({
   selector: 'app-ux-cases',
-  imports: [CommonModule, RouterModule, TranslateModule, PageHeaderComponent],
+  imports: [RouterModule, TranslateModule, PageHeaderComponent],
   templateUrl: './ux-cases.component.html',
   styleUrl: './ux-cases.component.scss'
 })

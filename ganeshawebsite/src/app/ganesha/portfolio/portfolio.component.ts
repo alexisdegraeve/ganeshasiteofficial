@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
@@ -9,7 +9,7 @@ import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.comp
   selector: 'app-portfolio',
   templateUrl: './portfolio.component.html',
   styleUrls: ['./portfolio.component.scss'],
-  imports: [CommonModule, RouterModule, TranslateModule, PageHeaderComponent]
+  imports: [RouterModule, TranslateModule, PageHeaderComponent]
 })
 export class PortfolioComponent {
   categories = [

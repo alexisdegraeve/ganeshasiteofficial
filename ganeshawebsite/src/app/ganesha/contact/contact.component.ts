@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { HttpClient } from '@angular/common/http'; // Importez HttpClient
-import { CommonModule } from '@angular/common';
+
 import emailjs  from '@emailjs/browser';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
@@ -11,7 +11,7 @@ import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.comp
   selector: 'app-contact',
   templateUrl: './contact.component.html',
   styleUrls: ['./contact.component.scss'],
-  imports: [CommonModule, ReactiveFormsModule, TranslateModule, PageHeaderComponent]
+  imports: [ReactiveFormsModule, TranslateModule, PageHeaderComponent]
 })
 export class ContactComponent {
   contactForm: FormGroup;

@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { ChangeDetectorRef, Component, TemplateRef, ViewChild } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/shared/language.service';
@@ -8,7 +8,7 @@ import { PageHeaderComponent } from '../shared/page-header/page-header.component
 
 @Component({
   selector: 'app-adobe-photoshop',
-  imports: [CommonModule, TranslateModule, CarouselModule, ModalModule, PageHeaderComponent ],
+  imports: [TranslateModule, CarouselModule, ModalModule, PageHeaderComponent],
   templateUrl: './adobe-photoshop.component.html',
   styleUrl: './adobe-photoshop.component.scss'
 })

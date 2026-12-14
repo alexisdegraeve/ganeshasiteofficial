@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { Component } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
@@ -9,13 +9,13 @@ declare var bootstrap: any; // Pour utiliser Bootstrap JS
   selector: 'app-figma',
   templateUrl: './figma.component.html',
   styleUrls: ['./figma.component.scss'],
-  imports: [CommonModule, TranslateModule, PageHeaderComponent]
+  imports: [TranslateModule, PageHeaderComponent]
 })
 export class FigmaComponent {
   selectedTab = 0;
   selectedImage: { url: string; alt: string; } | null = null;
 
-  archGallery = [
+ archGallery: { title: string; images: any[] | null }[] = [
     {
       title: 'Logos',
       images: null

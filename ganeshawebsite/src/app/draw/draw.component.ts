@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { Component } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';
@@ -9,7 +9,7 @@ declare var bootstrap: any; // Pour utiliser Bootstrap JS
   selector: 'app-draw',
   templateUrl: './draw.component.html',
   styleUrls: ['./draw.component.scss'],
-  imports: [CommonModule, TranslateModule, PageHeaderComponent]
+  imports: [TranslateModule, PageHeaderComponent]
 })
 export class DrawComponent {
   selectedTab = 0;

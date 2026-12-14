@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { Component } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -7,7 +7,7 @@ import { PageHeaderComponent } from '../../shared/page-header/page-header.compon
 
 @Component({
   selector: 'app-music',
-  imports: [CommonModule, TranslateModule, RouterModule, PageHeaderComponent],
+  imports: [TranslateModule, RouterModule, PageHeaderComponent],
   templateUrl: './music.component.html',
   styleUrl: './music.component.scss'
 })
