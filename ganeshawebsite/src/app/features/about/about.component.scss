@@ -3,7 +3,6 @@
     display: flex;
     flex-direction: column;
     gap: var(--ux-space-3);
-
     p {
         flex-grow: 1;
         margin: 0;
@@ -21,7 +20,6 @@
     justify-content: center;
     align-items: center;
     padding: var(--ux-space-3) var(--ux-space-4);
-
     img {
         height: var(--ux-space-7);
         width: auto;
@@ -36,7 +34,6 @@
     justify-content: center;
     align-items: center;
     padding: var(--ux-space-3) var(--ux-space-4);
-
     img {
         height: var(--ux-space-7);
         width: auto;
@@ -90,13 +87,13 @@
 }
 
 .pipe {
-    height: var(--ux-space-8);
+    height: 15rem;
     mask: url('/assets/pipe.png') no-repeat center;
     -webkit-mask: url('/assets/pipe.png') no-repeat center;
-    mask-size: 10rem;
-    -webkit-mask-size: 10rem;
+    mask-size: 20rem;
+    -webkit-mask-size: 20rem;
     // Aplat bleu profond uni (plus de dégradé arc-en-ciel animé).
-    background: var(--ux-color-sky-deep);
+    background-color: #7C4728;
     z-index: 100;
     transform: scale(-1, 1);
 }
@@ -134,31 +131,26 @@
         opacity: 0.2;
         filter: blur(var(--ux-space-2));
     }
-
     20% {
         transform: translateX(-30%) translateY(calc(var(--ux-space-6) * -1));
         opacity: 0.3;
         filter: blur(calc(var(--ux-space-2) + var(--ux-space-1) * 0.5));
     }
-
     40% {
         transform: translateX(10%) translateY(calc(var(--ux-space-8) * -1));
         opacity: 0.4;
         filter: blur(calc(var(--ux-space-3) + var(--ux-space-1) * 0.5));
     }
-
     60% {
         transform: translateX(30%) translateY(calc((var(--ux-space-8) + var(--ux-space-6)) * -1));
         opacity: 0.5;
         filter: blur(var(--ux-space-4));
     }
-
     80% {
         transform: translateX(50%) translateY(calc((var(--ux-space-8) * 2) * -1));
         opacity: 0.3;
         filter: blur(calc(var(--ux-space-4) + var(--ux-space-1) * 0.5));
     }
-
     100% {
         transform: translateX(60%) translateY(calc((var(--ux-space-8) * 2 + var(--ux-space-6)) * -1));
         opacity: 0;
@@ -212,14 +204,12 @@
     flex-direction: column;
     align-items: start;
     gap: var(--ux-space-2);
-
     h3 {
         margin: 0;
         font-size: var(--ux-font-size-h3);
         line-height: var(--ux-line-height-tight);
         font-weight: var(--ux-font-weight-semibold);
     }
-
     p {
         text-align: left;
         margin: 0;
@@ -250,7 +240,6 @@
 
 .artist-body {
     gap: var(--ux-space-3);
-
     .card-title {
         margin: 0;
         font-size: var(--ux-font-size-md);
@@ -266,26 +255,21 @@
         width: var(--ux-space-1);
         margin-right: auto;
     }
-
     .middle-content {
         .row {
             justify-content: center;
         }
     }
-
     .info-top {
         align-items: center;
-
         p {
             text-align: center;
         }
     }
-
     .unamur,
     .chatbot {
         min-height: calc(var(--ux-space-8) + var(--ux-space-5));
     }
-
     .card-body {
         padding: var(--ux-space-4);
     }
