@@ -54,6 +54,13 @@ export class HeaderComponent {
       title: 'MENU.contact',
       description: 'MENU.contact-description',
       visibleOn: 'both'
+    },
+    {
+      url: '/3d-live',
+      icon: 'bi-box',
+      title: 'MENU.3d-live',
+      description: 'MENU.3d-live',
+      visibleOn: 'both'
     }
   ];
 

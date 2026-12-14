@@ -5,16 +5,10 @@
     <!-- Panneau gauche : pomme Magritte en aplat, portrait et citation -->
     <aside class="contact-aside">
       <div class="apple-mask" aria-hidden="true"></div>
-      <div class="contact-id">
-        @if (isLoadingAlexis) {
-          <div class="avatar-skeleton alexis-portrait"></div>
-        }
-        <img src="assets/img/alexis_magritte.jpg" alt="Alexis Degraeve" class="alexis-portrait" (load)="onImageLoadAlexis()" [class.d-none]="isLoadingAlexis" />
-        <blockquote class="quote mb-0">
-          <p [innerHTML]="('CONTACT.citation' | translate)"></p>
-          <cite>— {{ 'CONTACT.magritte' | translate }}</cite>
-        </blockquote>
-      </div>
+      <blockquote class="quote mb-0">
+        <p [innerHTML]="('CONTACT.citation' | translate)"></p>
+        <cite>— {{ 'CONTACT.magritte' | translate }}</cite>
+      </blockquote>
     </aside>
 
     <!-- Panneau droit : formulaire -->

@@ -13,7 +13,8 @@
         "about": "Wie ben ik?",
         "about-description": "Leer meer over mij",
         "contact": "Contact",
-        "contact-description": "Neem contact met mij op"
+        "contact-description": "Neem contact met mij op",
+        "3d-live": "3D Live"
     },
     "FOOTER": {
         "copyright": "© December 2026 — Alle rechten voorbehouden · Ganesha · Alexis Degraeve",
@@ -128,7 +129,7 @@
         "desc-uxcases": "Bekijk mijn UX case studies – elk project toont de uitdaging, het onderzoek, het ontwerpproces en de UX‑beslissingen die hebben geleid tot gebruiksvriendelijke oplossingen.",
 
         "title-ganeshalearning": "Ganesha Learning",
-        "desc-ganeshalearning": "🎓 Op dit kanaal bieden we uitgebreide tutorials over Angular 19 en andere essentiële frontend-onderwerpen. Beheers HTML, CSS en het krachtige Angular-framework om moderne webapplicaties te bouwen.",
+        "desc-ganeshalearning": "🎓 Tutorials die zin geven om te leren: <span class='tuto-angular'>Angular 22</span> eenvoudig uitgelegd, stap voor stap <span class='tuto-blender'>Blender</span>, ontspannen <span class='tuto-python'>Python</span> en duidelijke, vrolijke <span class='tuto-fr'>Franse lessen</span>. Klaar? Laten we leren!",
 
         "btn-visit": "Bezoeken",
         "btn-explore": "Explore",
@@ -178,6 +179,13 @@
         "invalidfeedback": "Bericht moet minimaal 20 tekens en maximaal 500 tekens bevatten.",
         "send": "Verzenden",
         "charsleft": "tekens over"
+    },
+    "THREE_LIVE": {
+        "desc": "Drie 3D-objecten om te verkennen: sleep om 360° te draaien.",
+        "loading": "Model laden…",
+        "error": "Het model kon niet worden geladen.",
+        "prev": "Vorige",
+        "next": "Volgende"
     },
     "GAMES": {
         "GanopolyDeal": {

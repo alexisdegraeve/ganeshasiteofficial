@@ -64,25 +64,22 @@
     }
 }
 
-// Nuages vectoriels façon Magritte : légers, dessinés, en surplomb du footer.
-.footer-clouds {
+// Nuages en bas de page, en couches superposées (CSS uniquement, aucune
+// animation). Le conteneur en overflow:hidden empêche tout débordement
+// horizontal / scrollbar parasite.
+.footer-cloud-layer {
     position: absolute;
     bottom: 100%;
     left: 0;
     width: 100%;
-    height: var(--ux-space-6);
-    color: color-mix(in srgb, var(--ux-color-white) 22%, transparent);
-    overflow: visible;
+    height: var(--ux-space-7);
+    overflow: hidden;
     pointer-events: none;
-    animation: footerCloudsDrift 28s ease-in-out infinite alternate;
-}
 
-@keyframes footerCloudsDrift {
-    from {
-        transform: translateX(calc(var(--ux-space-2) * -1));
-    }
-    to {
-        transform: translateX(var(--ux-space-2));
+    img {
+        position: absolute;
+        height: auto;
+        max-width: none;
     }
 }
 

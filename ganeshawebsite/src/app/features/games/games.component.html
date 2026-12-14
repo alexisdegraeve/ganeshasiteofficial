@@ -21,7 +21,7 @@
           </div>
           <div class="card-footer d-flex">
             <!-- Lien Play (désactivé si playUrl est vide) -->
-            <a [href]="game.playUrl" class="btn btn-danger" target="_blank" [ngClass]="{ 'disabled': !game.playUrl }" [attr.aria-disabled]="!game.playUrl ? 'true' : null" role="button">
+            <a [href]="game.playUrl" class="btn btn-outline-light games-play" target="_blank" [ngClass]="{ 'disabled': !game.playUrl }" [attr.aria-disabled]="!game.playUrl ? 'true' : null" role="button">
               {{ 'GAMES.play' | translate }}
             </a>
             <!-- Lien GitHub (désactivé si githubUrl est vide) -->

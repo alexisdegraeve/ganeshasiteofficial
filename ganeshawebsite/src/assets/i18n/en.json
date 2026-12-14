@@ -13,7 +13,8 @@
         "about": "Who I Am ?",
         "about-description": "Learn more about me",
         "contact": "Contact",
-        "contact-description": "Get in touch with me"
+        "contact-description": "Get in touch with me",
+        "3d-live": "3D Live"
     },
     "FOOTER": {
         "copyright": "© December 2026 — All rights reserved · Ganesha · Alexis Degraeve",
@@ -127,7 +128,7 @@
         "desc-uxcases": "Explore my UX case studies – each project outlines the challenge, research, design process, and UX decisions that guided the creation of user‑centred solutions.",
 
         "title-ganeshalearning": "Ganesha Learning",
-        "desc-ganeshalearning": "🎓 On this channel, we provide comprehensive tutorials on Angular 19 and other essential frontend topics. Master HTML, CSS, and Angular's powerful framework to build modern web applications.",
+        "desc-ganeshalearning": "🎓 Tutorials that make you want to learn: <span class='tuto-angular'>Angular 22</span> made simple, step-by-step <span class='tuto-blender'>Blender</span>, stress-free <span class='tuto-python'>Python</span> and clear, fun <span class='tuto-fr'>French lessons</span>. Ready? Let's learn!",
 
         "btn-visit": "Visit",
         "btn-explore": "Explore",
@@ -177,6 +178,13 @@
         "invalidfeedback": "Message must be at least 20 characters and up to 500 characters.",
         "send": "Send",
         "charsleft": "characters remaining"
+    },
+    "THREE_LIVE": {
+        "desc": "Three 3D objects to explore: drag to spin them 360°.",
+        "loading": "Loading model…",
+        "error": "The model could not be loaded.",
+        "prev": "Previous",
+        "next": "Next"
     },
     "GAMES": {
         "GanopolyDeal": {

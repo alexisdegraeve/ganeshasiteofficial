@@ -13,7 +13,8 @@
         "about": "Qui suis-je ?",
         "about-description": "Apprenez-en plus sur moi",
         "contact": "Contact",
-        "contact-description": "Prenez contact avec moi"
+        "contact-description": "Prenez contact avec moi",
+        "3d-live": "3D Live"
     },
     "FOOTER": {
         "copyright": "© Décembre 2026 — Tous droits réservés · Ganesha · Alexis Degraeve",
@@ -126,7 +127,7 @@
         "desc-uxcases": "Plongez dans mes études de cas UX – chaque projet présente le défi, l’analyse, le processus de conception et les décisions UX qui m’ont permis de créer des solutions centrées utilisateur.",
 
         "title-ganeshalearning": "Ganesha Learning",
-        "desc-ganeshalearning": "🎓 Sur cette chaîne, nous proposons des tutoriels complets sur Angular 19 et d'autres sujets essentiels du frontend. Maîtrisez HTML, CSS et le puissant framework Angular pour créer des applications web modernes.",
+        "desc-ganeshalearning": "🎓 Des tutos qui donnent envie d'apprendre : <span class='tuto-angular'>Angular 22</span> expliqué simplement, <span class='tuto-blender'>Blender</span> pas à pas, <span class='tuto-python'>Python</span> sans prise de tête et <span class='tuto-fr'>cours de français</span> clairs et joyeux. À vos marques… apprenez !",
 
         "btn-visit": "Visiter",
         "btn-explore": "Explore",
@@ -176,6 +177,13 @@
         "invalidfeedback": "Le message doit contenir entre 20 et 500 caractères.",
         "send": "Envoyer",
         "charsleft": "caractères restants"
+    },
+    "THREE_LIVE": {
+        "desc": "Trois objets 3D à explorer : glissez pour les faire tourner à 360°.",
+        "loading": "Chargement du modèle…",
+        "error": "Le modèle n'a pas pu se charger.",
+        "prev": "Précédent",
+        "next": "Suivant"
     },
     "GAMES": {
         "GanopolyDeal": {

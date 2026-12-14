@@ -26,30 +26,15 @@
     text-align: center;
 }
 
-// Pomme en aplat bleu Magritte uni — silhouette nette, zéro dégradé.
+// Pomme en très grand, aplat vert façon Magritte (« Le Fils de l'homme »).
 .apple-mask {
-    width: calc(var(--ux-space-7) + var(--ux-space-4));
-    height: calc(var(--ux-space-8) + var(--ux-space-5));
+    width: 13rem;
+    height: 15rem;
     mask: url('/assets/apple.svg') no-repeat center;
     -webkit-mask: url('/assets/apple.svg') no-repeat center;
     mask-size: contain;
     -webkit-mask-size: contain;
-    background: var(--ux-color-sky);
-}
-
-.contact-id {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--ux-space-3);
-}
-
-.alexis-portrait {
-    width: var(--ux-space-8);
-    height: var(--ux-space-8);
-    object-fit: cover;
-    border-radius: var(--ux-radius-pill);
-    border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
+    background: #6d9e57;
 }
 
 // Panneau droit : formulaire
@@ -62,7 +47,8 @@
         font-size: var(--ux-font-size-lg);
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
-        color: var(--ux-color-white);
+        // Accent jaune Ganesha, distinct du blanc du formulaire.
+        color: #ffc600;
     }
 
     .form-label {
@@ -164,8 +150,8 @@
     }
 
     .apple-mask {
-        width: var(--ux-space-7);
-        height: var(--ux-space-8);
+        width: 8rem;
+        height: 9.5rem;
     }
 
     .contact-form-panel {

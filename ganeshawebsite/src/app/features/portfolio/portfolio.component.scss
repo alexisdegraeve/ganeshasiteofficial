@@ -45,6 +45,18 @@
     object-fit: cover;
 }
 
+// Boutons des cartes Portfolio : alignés à gauche (pas centrés).
+.portfolio-body .btn {
+    align-self: flex-start;
+    margin-inline: 0;
+}
+
+// Matières YouTube : une couleur par sujet (voir desc-ganeshalearning).
+.tuto-angular { color: #e8695f; font-weight: var(--ux-font-weight-semibold); }
+.tuto-blender { color: #f59a4c; font-weight: var(--ux-font-weight-semibold); }
+.tuto-python { color: #ffd23f; font-weight: var(--ux-font-weight-semibold); }
+.tuto-fr { color: var(--ux-color-link-on-dark); font-weight: var(--ux-font-weight-semibold); }
+
 .placeholder {
     height: 12.5rem;
     width: 100%;

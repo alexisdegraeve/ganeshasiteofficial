@@ -53,6 +53,7 @@ const routes: Routes = [
   { path: 'illustrator', component: AdobeIllustratorComponent },
   { path: 'brandguidelines', component: BrandGuidelinesComponent },
   { path: 'ux-cases', component: UxCasesComponent },
+  { path: '3d-live', loadComponent: () => import('./features/three-d-live/three-d-live.component').then(m => m.ThreeDLiveComponent) },
   {
     path: 'features/ux-cases/ganesha-music',
     component: UxCaseGaneshaMusicComponent

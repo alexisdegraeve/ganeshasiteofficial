@@ -1,0 +1,27 @@
+<div class="container py-4">
+  <app-page-header [title]="'MENU.3d-live'" [back]="'/portfolio'"></app-page-header>
+
+  <p class="live-desc">{{ 'THREE_LIVE.desc' | translate }}</p>
+
+  <div class="live-viewer" #viewer>
+    @if (loading()) {
+      <div class="live-state"><span>{{ 'THREE_LIVE.loading' | translate }}</span></div>
+    }
+    @if (error()) {
+      <div class="live-state live-error"><span>{{ 'THREE_LIVE.error' | translate }}</span></div>
+    }
+  </div>
+
+  <div class="live-controls">
+    <app-button variant="primary" (click)="prev()" [ariaLabel]="'THREE_LIVE.prev' | translate">
+      <i class="bi bi-chevron-left" aria-hidden="true"></i><span>{{ 'THREE_LIVE.prev' | translate }}</span>
+    </app-button>
+    <div class="live-name">
+      <strong>{{ current().name }}</strong>
+      <span>{{ index() + 1 }} / {{ models.length }}</span>
+    </div>
+    <app-button variant="primary" (click)="next()" [ariaLabel]="'THREE_LIVE.next' | translate">
+      <span>{{ 'THREE_LIVE.next' | translate }}</span><i class="bi bi-chevron-right" aria-hidden="true"></i>
+    </app-button>
+  </div>
+</div>
