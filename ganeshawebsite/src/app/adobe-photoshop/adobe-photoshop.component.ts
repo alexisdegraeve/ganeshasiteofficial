@@ -1,7 +1,7 @@
 
 import { ChangeDetectorRef, Component, TemplateRef, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { LanguageService } from 'src/app/shared/language.service';
+import { LanguageService } from 'src/app/core/services/language.service';
 import { CarouselModule } from 'ngx-bootstrap/carousel';
 import { BsModalService, BsModalRef, ModalModule } from 'ngx-bootstrap/modal';
 import { PageHeaderComponent } from '../shared/page-header/page-header.component';

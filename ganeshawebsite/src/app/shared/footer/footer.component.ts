@@ -1,6 +1,6 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { LanguageService } from '../language.service';
+import { LanguageService } from '../../core/services/language.service';
 import { Router, RouterModule } from '@angular/router';
 
 

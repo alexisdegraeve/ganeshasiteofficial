@@ -1,5 +1,5 @@
 import { AfterViewInit, ChangeDetectorRef, Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
-import { ThemeService } from './shared/theme.service';
+import { ThemeService } from './core/services/theme.service';
 import { TranslateService } from '@ngx-translate/core';
 
 @Component({

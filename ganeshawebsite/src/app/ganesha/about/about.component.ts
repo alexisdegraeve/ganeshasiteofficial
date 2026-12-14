@@ -3,7 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { LanguageService } from 'src/app/shared/language.service';
+import { LanguageService } from 'src/app/core/services/language.service';
 import { PageHeaderComponent } from 'src/app/shared/page-header/page-header.component';
 
 @Component({

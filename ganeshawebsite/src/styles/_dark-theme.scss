@@ -1,4 +1,4 @@
-@use './variables.scss' as *;
+@use './variables' as *;
 $primary-color:#252728;
 body.dark-theme {
     color: #fff;

@@ -3,7 +3,7 @@ import { Component, ElementRef, OnInit, ChangeDetectionStrategy } from '@angular
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import Rellax from 'rellax';
-import { LanguageService } from 'src/app/shared/language.service';
+import { LanguageService } from 'src/app/core/services/language.service';
 
 @Component({
   selector: 'app-welcome',

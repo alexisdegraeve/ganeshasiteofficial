@@ -1,9 +1,9 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { ThemeService } from '../theme.service';
+import { ThemeService } from '../../core/services/theme.service';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
-import { LanguageService } from '../language.service';
+import { LanguageService } from '../../core/services/language.service';
 
 @Component({
   selector: 'app-header',
