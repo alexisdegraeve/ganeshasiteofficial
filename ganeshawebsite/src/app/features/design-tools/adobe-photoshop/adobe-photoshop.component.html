@@ -9,27 +9,37 @@
 
     @if (selectedCategory?.images?.length) {
       <div class="carousel-container">
-        <carousel [showIndicators]="true" [itemsPerSlide]="1" [singleSlideOffset]="true" [isAnimated]="true" [interval]="10000">
-          @for (image of selectedCategory.images; track image) {
-            <slide>
-              <div class="image-wrapper">
-                <!-- Skeleton -->
-                <div class="skeleton" [class.hidden]="image.imageLoaded">
-                  <div class="placeholder carousel-middle"></div>
-                </div>
-                <!-- Image -->
-                <div class="caption-image-wrapper" [class.hidden]="!image.imageLoaded">
-                  <div class="caption-image" [class.hidden]="!image.imageLoaded">
-                    <h5>{{ image.alt | translate }}</h5>
-                    <p>{{ image.comment | translate }}</p>
-                  </div>
-                  <img [src]="image.img" [alt]="image.alt" (load)="onImageLoad(image)" class="carousel-image" [class.hidden]="!image.imageLoaded">
-                </div>
+        <app-carousel
+          [items]="selectedCategory.images"
+          [interval]="10000"
+          [showIndicators]="true"
+        >
+          <ng-template #slideTemplate let-image>
+            <div class="image-wrapper">
+              <!-- Skeleton -->
+              <div class="skeleton" [class.hidden]="image.imageLoaded">
+                <div class="placeholder carousel-middle"></div>
               </div>
-            </slide>
-          }
-        </carousel>
+              <!-- Image -->
+              <div class="caption-image-wrapper" [class.hidden]="!image.imageLoaded">
+                <div class="caption-image" [class.hidden]="!image.imageLoaded">
+                  <h5>{{ image.alt | translate }}</h5>
+                  <p>{{ image.comment | translate }}</p>
+                </div>
+                <img [src]="image.img" [alt]="image.alt" (load)="onImageLoad(image)" (click)="openModal(image)" class="carousel-image" [class.hidden]="!image.imageLoaded">
+              </div>
+            </div>
+          </ng-template>
+        </app-carousel>
       </div>
     }
   </div>
+
+  <app-modal [(open)]="isModalOpen">
+    @if (selectedImage) {
+      <img class="modal-image" [src]="selectedImage.img" [alt]="selectedImage.alt | translate">
+      <h5>{{ selectedImage.alt | translate }}</h5>
+      <p>{{ selectedImage.comment | translate }}</p>
+    }
+  </app-modal>
 </div>

@@ -1,14 +1,14 @@
 
-import { ChangeDetectorRef, Component, TemplateRef, ViewChild, ChangeDetectionStrategy } from '@angular/core';
+import { ChangeDetectorRef, Component, signal, ChangeDetectionStrategy } from '@angular/core';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { LanguageService } from 'src/app/core/services/language.service';
-import { CarouselModule } from 'ngx-bootstrap/carousel';
-import { BsModalService, BsModalRef, ModalModule } from 'ngx-bootstrap/modal';
 import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.component';
+import { CarouselComponent } from 'src/app/shared/ui/carousel/carousel.component';
+import { ModalComponent } from 'src/app/shared/ui/modal/modal.component';
 
 @Component({
   selector: 'app-adobe-photoshop',
-  imports: [TranslateModule, CarouselModule, ModalModule, PageHeaderComponent],
+  imports: [TranslateModule, CarouselComponent, ModalComponent, PageHeaderComponent],
   templateUrl: './adobe-photoshop.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './adobe-photoshop.component.scss'
@@ -16,8 +16,7 @@ import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.c
 export class AdobePhotoshopComponent  {
   selectedCategory: any = null;
   selectedImage: any = null;
-  bsModalRef: BsModalRef | null = null;
-  @ViewChild('modalTemplate') modalTemplate!: TemplateRef<any>;
+  readonly isModalOpen = signal(false);
 
   category = {
     title: 'Photoshop: Changement des yeux',
@@ -127,7 +126,7 @@ export class AdobePhotoshopComponent  {
     ]
   };
 
-  constructor(private translate: TranslateService, private languageService: LanguageService, private cdr: ChangeDetectorRef, private modalService: BsModalService) {
+  constructor(private translate: TranslateService, private languageService: LanguageService, private cdr: ChangeDetectorRef) {
     this.languageService.currentLang$.subscribe((lang) => {
       this.translate.use(lang);
     });
@@ -147,16 +146,10 @@ export class AdobePhotoshopComponent  {
   }
 
 
- // Ouvrir le modal avec l'image sélectionnée
- openModal(image: any): void {
-  this.selectedImage = image;
-  // Ouvrir le modal
-  this.bsModalRef = this.modalService.show(this.modalTemplate);
-}
-
-// Fermer le modal
-closeModal(): void {
-  this.bsModalRef?.hide();
-}
+  // Ouvrir le modal avec l'image sélectionnée
+  openModal(image: any): void {
+    this.selectedImage = image;
+    this.isModalOpen.set(true);
+  }
 
 }

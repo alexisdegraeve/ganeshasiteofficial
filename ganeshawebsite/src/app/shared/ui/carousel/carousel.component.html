@@ -1,0 +1,71 @@
+<section
+  class="app-carousel"
+  aria-roledescription="carousel"
+  [attr.aria-label]="ariaLabel()"
+  (mouseenter)="isPaused.set(true)"
+  (mouseleave)="isPaused.set(false)"
+  (focusin)="isPaused.set(true)"
+  (focusout)="isPaused.set(false)"
+  (keydown)="onKeydown($event)"
+>
+  <div class="app-carousel__viewport">
+    <div class="app-carousel__track" [style.transform]="trackTransform()">
+      @for (item of items(); track $index; let i = $index) {
+        <div
+          class="app-carousel__slide"
+          aria-roledescription="slide"
+          [attr.aria-label]="(i + 1) + ' / ' + slideCount()"
+          [attr.aria-hidden]="i !== currentIndex()"
+        >
+          @if (slideTemplate) {
+            <ng-container
+              [ngTemplateOutlet]="slideTemplate"
+              [ngTemplateOutletContext]="{ $implicit: item, index: i }"
+            />
+          } @else {
+            <img
+              class="app-carousel__image"
+              [src]="resolveSrc(item)"
+              [alt]="resolveAlt(item)"
+              loading="lazy"
+            />
+          }
+        </div>
+      }
+    </div>
+  </div>
+
+  @if (slideCount() > 1) {
+    <button
+      type="button"
+      class="app-carousel__control app-carousel__control--prev"
+      aria-label="Previous"
+      (click)="previous()"
+    >
+      &#8249;
+    </button>
+    <button
+      type="button"
+      class="app-carousel__control app-carousel__control--next"
+      aria-label="Next"
+      (click)="next()"
+    >
+      &#8250;
+    </button>
+
+    @if (showIndicators()) {
+      <div class="app-carousel__indicators">
+        @for (item of items(); track $index; let i = $index) {
+          <button
+            type="button"
+            class="app-carousel__indicator"
+            [class.is-active]="i === currentIndex()"
+            [attr.aria-label]="(i + 1) + ' / ' + slideCount()"
+            [attr.aria-current]="i === currentIndex() ? 'true' : null"
+            (click)="goTo(i)"
+          ></button>
+        }
+      </div>
+    }
+  }
+</section>

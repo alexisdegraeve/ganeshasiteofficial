@@ -28,6 +28,7 @@
             opacity: 1;
             transition: opacity 0.3s ease-in;
             z-index: 2;
+            cursor: pointer;
         }
         .hidden {
             display: none;
@@ -86,32 +87,6 @@
             background-color: #e0e0e0;
         }
     }
-    /* Adapter la navigation ngx-bootstrap */
-    
-    .carousel-control-prev-icon,
-    .carousel-control-next-icon {
-        background-color: rgba(0, 0, 0, 0.5);
-        border-radius: 50%;
-        width: 2rem;
-        height: 2rem;
-        background-size: 1.5rem 1.5rem;
-    }
-    
-    .carousel-caption {
-        bottom: 20px;
-        background-color: rgba(0, 0, 0, 0.4);
-        padding: 1rem;
-        border-radius: 0.5rem;
-        color: #fff;
-        max-width: 90%;
-        margin: auto;
-        text-align: center;
-        z-index: 300;
-        h5 {
-            color: #fff;
-        }
-    }
-    
     .carousel-container {
         position: relative;
         background: #252728;
@@ -119,15 +94,6 @@
         border-bottom-left-radius: 0.5rem;
         border-bottom-right-radius: 0.5rem;
         z-index: 2;
-        .carousel {
-            width: 100%;
-        }
-    }
-    
-    .carousel-inner {
-        display: flex;
-        justify-content: center;
-        align-items: center;
     }
     
     .carousel-wrapper {
@@ -156,6 +122,15 @@
         display: flex;
         flex-wrap: nowrap;
         flex-direction: column;
+    }
+
+    .modal-image {
+        display: block;
+        width: 100%;
+        max-height: 70vh;
+        object-fit: contain;
+        border-radius: var(--ux-radius-md);
+        margin-bottom: var(--ux-space-3);
     }
     
     @media (max-width: 768px) {

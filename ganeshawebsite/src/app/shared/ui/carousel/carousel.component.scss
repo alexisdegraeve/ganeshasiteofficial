@@ -1,0 +1,106 @@
+:host {
+  display: block;
+}
+
+.app-carousel {
+  position: relative;
+
+  &__viewport {
+    overflow: hidden;
+    border-radius: var(--ux-radius-md);
+  }
+
+  &__track {
+    display: flex;
+    transition: transform var(--ux-motion-fast);
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  &__control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--ux-control-height-md);
+    height: var(--ux-control-height-md);
+    padding: 0;
+    border: var(--ux-border-width-thin) solid var(--ux-color-transparent);
+    border-radius: var(--ux-radius-pill);
+    background-color: color-mix(in srgb, var(--ux-color-ink) 55%, transparent);
+    color: var(--ux-color-white);
+    font-size: var(--ux-font-size-lg);
+    line-height: var(--ux-line-height-tight);
+    cursor: pointer;
+    transition:
+      background-color var(--ux-motion-fast),
+      color var(--ux-motion-fast);
+
+    &:hover {
+      background-color: var(--ux-color-action);
+    }
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: var(--ux-shadow-focus);
+    }
+
+    &--prev {
+      left: var(--ux-space-3);
+    }
+
+    &--next {
+      right: var(--ux-space-3);
+    }
+  }
+
+  &__indicators {
+    position: absolute;
+    bottom: var(--ux-space-3);
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: var(--ux-space-2);
+  }
+
+  &__indicator {
+    width: var(--ux-space-3);
+    height: var(--ux-space-3);
+    padding: 0;
+    border: none;
+    border-radius: var(--ux-radius-pill);
+    background-color: color-mix(in srgb, var(--ux-color-white) 55%, transparent);
+    cursor: pointer;
+    transition:
+      background-color var(--ux-motion-fast),
+      width var(--ux-motion-fast);
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: var(--ux-shadow-focus);
+    }
+
+    &.is-active {
+      width: var(--ux-space-5);
+      background-color: var(--ux-color-white);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__track {
+      transition: none;
+    }
+  }
+}

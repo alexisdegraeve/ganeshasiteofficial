@@ -1,0 +1,60 @@
+.app-modal {
+  &__backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: grid;
+    place-items: center;
+    padding: var(--ux-space-4);
+    background-color: color-mix(in srgb, var(--ux-color-ink) 60%, transparent);
+  }
+
+  &__panel {
+    position: relative;
+    width: 100%;
+    max-width: calc(var(--ux-container-max-width) * 0.9);
+    max-height: calc(100vh - var(--ux-space-8));
+    overflow-y: auto;
+    padding: var(--ux-space-5);
+    border: var(--ux-border-width-thin) solid var(--ux-color-border);
+    border-radius: var(--ux-radius-lg);
+    background-color: var(--ux-color-surface);
+    color: var(--ux-color-ink);
+    box-shadow: var(--ux-shadow-soft);
+  }
+
+  &__close {
+    position: absolute;
+    top: var(--ux-space-3);
+    right: var(--ux-space-3);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--ux-control-height-md);
+    height: var(--ux-control-height-md);
+    padding: 0;
+    border: var(--ux-border-width-thin) solid var(--ux-color-transparent);
+    border-radius: var(--ux-radius-pill);
+    background-color: var(--ux-color-transparent);
+    color: var(--ux-color-ink);
+    font-size: var(--ux-font-size-lg);
+    line-height: var(--ux-line-height-tight);
+    cursor: pointer;
+    transition: background-color var(--ux-motion-fast);
+
+    &:hover {
+      background-color: var(--ux-color-cloud);
+    }
+
+    &:focus-visible {
+      outline: none;
+      box-shadow: var(--ux-shadow-focus);
+    }
+  }
+
+  &__content {
+    font-family: var(--ux-font-sans);
+    font-size: var(--ux-font-size-md);
+    line-height: var(--ux-line-height-normal);
+  }
+}

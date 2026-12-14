@@ -1,0 +1,22 @@
+@if (open()) {
+  <div class="app-modal__backdrop" (click)="onBackdropClick($event)">
+    <div
+      class="app-modal__panel"
+      role="dialog"
+      aria-modal="true"
+      [attr.aria-label]="ariaLabel()"
+    >
+      <button
+        type="button"
+        class="app-modal__close"
+        [attr.aria-label]="closeLabel()"
+        (click)="close()"
+      >
+        &times;
+      </button>
+      <div class="app-modal__content">
+        <ng-content />
+      </div>
+    </div>
+  </div>
+}
