@@ -1,0 +1,26 @@
+<div
+  class="app-section-title"
+  [class.app-section-title--center]="align() === 'center'"
+>
+  @if (eyebrow(); as eyebrowText) {
+    <p class="app-section-title__eyebrow">{{ eyebrowText }}</p>
+  }
+
+  @switch (level()) {
+    @case (1) {
+      <h1 class="app-section-title__heading app-section-title__heading--h1">
+        <ng-content />
+      </h1>
+    }
+    @case (2) {
+      <h2 class="app-section-title__heading app-section-title__heading--h2">
+        <ng-content />
+      </h2>
+    }
+    @case (3) {
+      <h3 class="app-section-title__heading app-section-title__heading--h3">
+        <ng-content />
+      </h3>
+    }
+  }
+</div>

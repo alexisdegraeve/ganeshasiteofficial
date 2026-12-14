@@ -1,0 +1,11 @@
+<button
+  class="app-button"
+  [class.app-button--primary]="variant() === 'primary'"
+  [class.app-button--outline]="variant() === 'outline'"
+  [class.app-button--ghost]="variant() === 'ghost'"
+  [type]="type()"
+  [disabled]="disabled()"
+  [attr.aria-label]="ariaLabel()"
+>
+  <ng-content />
+</button>

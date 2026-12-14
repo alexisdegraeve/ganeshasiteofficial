@@ -9,3 +9,136 @@ $color-8: #3C658D;
 $color-c1: #1C1942;
 $color-c2: #507F70;
 $color-c3: #BFAF78;
+
+/* ==========================================================================
+   Design tokens UX/UI - Univers Magritte (Ganesha)
+   Compatible avec les @use existants : variables SCSS $... en !default.
+   ========================================================================== */
+
+// Palette : bleu Magritte / blanc nuage / noir encre
+$color-blue-sky: #6abbf9 !default;
+$color-blue-deep: #23384e !default;
+$color-white: #ffffff !default;
+$color-cloud: #f6f9fc !default;
+$color-black: #000000 !default;
+$color-ink: #101820 !default;
+
+$ux-color-sky: $color-blue-sky !default;
+$ux-color-sky-deep: $color-blue-deep !default;
+$ux-color-sky-soft: #c6dded !default;
+$ux-color-white: $color-white !default;
+$ux-color-cloud: $color-cloud !default;
+$ux-color-black: $color-black !default;
+$ux-color-ink: $color-ink !default;
+$ux-color-muted: #4a5b6a !default;
+$ux-color-transparent: transparent !default;
+$ux-color-on-primary: $color-ink !default;
+$ux-color-surface: $color-white !default;
+$ux-color-border: #c6dded !default;
+$ux-color-focus: $color-blue-sky !default;
+
+// Typographie
+$ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif !default;
+$ux-font-display: $ux-font-sans !default;
+$ux-font-size-xs: 0.75rem !default;
+$ux-font-size-sm: 0.875rem !default;
+$ux-font-size-md: 1rem !default;
+$ux-font-size-lg: 1.25rem !default;
+$ux-font-size-h3: 1.5rem !default;
+$ux-font-size-h2: 2rem !default;
+$ux-font-size-h1: clamp(2rem, 4vw, 3.25rem) !default;
+$ux-font-weight-regular: 400 !default;
+$ux-font-weight-medium: 500 !default;
+$ux-font-weight-semibold: 600 !default;
+$ux-font-weight-bold: 700 !default;
+$ux-line-height-tight: 1.2 !default;
+$ux-line-height-normal: 1.5 !default;
+$ux-line-height-relaxed: 1.7 !default;
+$ux-letter-spacing-wide: 0.08em !default;
+
+// Espacements et grille
+$ux-space-0: 0 !default;
+$ux-space-1: 0.25rem !default;
+$ux-space-2: 0.5rem !default;
+$ux-space-3: 0.75rem !default;
+$ux-space-4: 1rem !default;
+$ux-space-5: 1.5rem !default;
+$ux-space-6: 2rem !default;
+$ux-space-7: 3rem !default;
+$ux-space-8: 4rem !default;
+$ux-gutter: $ux-space-5 !default;
+$ux-container-max-width: 75rem !default;
+
+// Rayons, bordures, controles
+$ux-radius-sm: 0.25rem !default;
+$ux-radius-md: 0.5rem !default;
+$ux-radius-lg: 0.75rem !default;
+$ux-radius-pill: 999px !default;
+$ux-border-width-thin: 1px !default;
+$ux-control-height-md: 2.75rem !default;
+
+// Mouvement et ombres legères
+$ux-motion-fast: 160ms ease-in-out !default;
+$ux-shadow-none: none !default;
+$ux-shadow-soft: 0 2px 8px rgba(16, 24, 32, 0.08) !default;
+$ux-shadow-focus: 0 0 0 3px rgba(106, 187, 249, 0.35) !default;
+$ux-opacity-disabled: 0.55 !default;
+
+:root {
+  --ux-color-sky: var(--color-blue-sky, #{$color-blue-sky});
+  --ux-color-sky-deep: var(--color-blue-deep, #{$color-blue-deep});
+  --ux-color-sky-soft: #{$ux-color-sky-soft};
+  --ux-color-white: var(--color-white, #{$color-white});
+  --ux-color-cloud: var(--color-cloud, #{$color-cloud});
+  --ux-color-black: var(--color-black, #{$color-black});
+  --ux-color-ink: var(--color-ink, #{$color-ink});
+  --ux-color-muted: #{$ux-color-muted};
+  --ux-color-transparent: #{$ux-color-transparent};
+  --ux-color-on-primary: #{$ux-color-on-primary};
+  --ux-color-surface: var(--color-surface, var(--ux-color-white));
+  --ux-color-border: var(--color-border, var(--ux-color-sky-soft));
+  --ux-color-focus: var(--color-focus, var(--ux-color-sky));
+
+  --ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --ux-font-display: var(--ux-font-sans);
+  --ux-font-size-xs: #{$ux-font-size-xs};
+  --ux-font-size-sm: #{$ux-font-size-sm};
+  --ux-font-size-md: #{$ux-font-size-md};
+  --ux-font-size-lg: #{$ux-font-size-lg};
+  --ux-font-size-h3: #{$ux-font-size-h3};
+  --ux-font-size-h2: #{$ux-font-size-h2};
+  --ux-font-size-h1: #{$ux-font-size-h1};
+  --ux-font-weight-regular: #{$ux-font-weight-regular};
+  --ux-font-weight-medium: #{$ux-font-weight-medium};
+  --ux-font-weight-semibold: #{$ux-font-weight-semibold};
+  --ux-font-weight-bold: #{$ux-font-weight-bold};
+  --ux-line-height-tight: #{$ux-line-height-tight};
+  --ux-line-height-normal: #{$ux-line-height-normal};
+  --ux-line-height-relaxed: #{$ux-line-height-relaxed};
+  --ux-letter-spacing-wide: #{$ux-letter-spacing-wide};
+
+  --ux-space-0: #{$ux-space-0};
+  --ux-space-1: #{$ux-space-1};
+  --ux-space-2: #{$ux-space-2};
+  --ux-space-3: #{$ux-space-3};
+  --ux-space-4: #{$ux-space-4};
+  --ux-space-5: #{$ux-space-5};
+  --ux-space-6: #{$ux-space-6};
+  --ux-space-7: #{$ux-space-7};
+  --ux-space-8: #{$ux-space-8};
+  --ux-gutter: var(--gutter, #{$ux-gutter});
+  --ux-container-max-width: var(--container-max-width, #{$ux-container-max-width});
+
+  --ux-radius-sm: #{$ux-radius-sm};
+  --ux-radius-md: #{$ux-radius-md};
+  --ux-radius-lg: #{$ux-radius-lg};
+  --ux-radius-pill: #{$ux-radius-pill};
+  --ux-border-width-thin: #{$ux-border-width-thin};
+  --ux-control-height-md: #{$ux-control-height-md};
+
+  --ux-motion-fast: #{$ux-motion-fast};
+  --ux-shadow-none: #{$ux-shadow-none};
+  --ux-shadow-soft: #{$ux-shadow-soft};
+  --ux-shadow-focus: #{$ux-shadow-focus};
+  --ux-opacity-disabled: #{$ux-opacity-disabled};
+}

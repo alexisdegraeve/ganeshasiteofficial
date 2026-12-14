@@ -1,0 +1,8 @@
+<article
+  class="app-card"
+  [class.app-card--elevated]="elevated()"
+  [class.app-card--flat]="!elevated()"
+  [class.app-card--padded]="padded()"
+>
+  <ng-content />
+</article>
