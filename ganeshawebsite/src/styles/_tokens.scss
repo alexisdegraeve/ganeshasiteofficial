@@ -44,6 +44,7 @@ $ux-color-border: #c6dded !default;
 $ux-color-border-soft: color-mix(in srgb, #c6dded 55%, transparent) !default;
 $ux-color-focus: $color-blue-sky !default;
 $ux-color-pipe: #7c4728 !default; // brun de la pipe Magritte (citation « une pipe »)
+$ux-color-footer-bg: #3b638b !default; // fond bleu du footer uniquement
 
 // Typographie
 $ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif !default;
@@ -114,6 +115,7 @@ $ux-opacity-disabled: 0.55 !default;
   --ux-color-border-soft: #{$ux-color-border-soft};
   --ux-color-focus: var(--color-focus, var(--ux-color-sky));
   --ux-color-pipe: #{$ux-color-pipe};
+  --ux-color-footer-bg: #{$ux-color-footer-bg};
 
   --ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
   --ux-font-display: var(--ux-font-sans);

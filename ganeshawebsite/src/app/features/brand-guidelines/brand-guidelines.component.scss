@@ -72,6 +72,7 @@ section {
             margin: 0 0 var(--ux-space-2);
             font-size: var(--ux-font-size-h2);
             font-weight: var(--ux-font-weight-bold);
+            margin-bottom: var(--ux-space-4);
             letter-spacing: var(--ux-letter-spacing-wide);
             color: var(--ux-color-white);
         }
@@ -98,7 +99,8 @@ section {
     .rects {
         display: flex;
         flex-wrap: wrap;
-        gap: var(--ux-space-3);
+        gap: var(--ux-space-5);
+        margin-bottom: var(--ux-space-5);
 
         &.small .rect-color {
             width: var(--ux-space-7);

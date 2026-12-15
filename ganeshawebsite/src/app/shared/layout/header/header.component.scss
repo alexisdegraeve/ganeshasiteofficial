@@ -70,7 +70,7 @@
                 z-index: -1;
                 background-color: var(--bg-header);
                 // Rectangle, coin inferieur gauche descendu (touche artistique).
-                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-4)), 22% calc(100% - var(--ux-space-4)), 0 100%);
+                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-6)), 0 100%);
             }
         }
 

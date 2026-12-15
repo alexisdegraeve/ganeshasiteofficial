@@ -10,6 +10,7 @@
     line-height: var(--ux-line-height-tight);
     // Surchargeable par page (ex. fond clair uniforme) sans casser les autres.
     color: var(--page-heading-color, var(--title-ganesha));
+    text-shadow: var(--page-heading-shadow, none);
 
     a {
         display: inline-flex;
