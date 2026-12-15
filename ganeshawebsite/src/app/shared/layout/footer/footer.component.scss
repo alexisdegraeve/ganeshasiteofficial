@@ -1,6 +1,6 @@
 .copyright-txt {
-    // Copyright à gauche, gris clair et discret.
-    color: color-mix(in srgb, var(--ux-color-white) 55%, transparent);
+    // Copyright à gauche, bleu Magritte (le footer est passé en blanc).
+    color: color-mix(in srgb, var(--ux-color-sky-deep) 82%, transparent);
     font-size: var(--ux-font-size-xs);
     line-height: var(--ux-line-height-normal);
     gap: var(--ux-space-1);
@@ -8,7 +8,9 @@
 }
 
 .bg-footer {
-    background-color: var(--bg-footer);
+    // Footer blanc, texte bleu de la charte (--ux-color-sky-deep).
+    background-color: var(--ux-color-white);
+    border-top: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
     z-index: 10;
     position: relative;
     padding: var(--ux-space-3) 0 var(--ux-space-2);
@@ -34,7 +36,7 @@
     justify-content: center;
     width: var(--ux-space-6);
     height: var(--ux-space-6);
-    color: color-mix(in srgb, var(--ux-color-white) 75%, transparent);
+    color: var(--ux-color-sky-deep);
     font-size: var(--ux-font-size-sm);
     border-radius: var(--ux-radius-pill);
     text-decoration: none;
@@ -42,7 +44,7 @@
     &:hover,
     &:focus-visible {
         color: var(--ux-color-white);
-        background-color: color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+        background-color: var(--ux-color-action);
         outline: none;
     }
 }
@@ -53,11 +55,11 @@
 }
 
 .footer-legal-link {
-    color: color-mix(in srgb, var(--ux-color-white) 75%, transparent);
+    color: var(--ux-color-sky-deep);
     transition: color var(--ux-motion-fast);
     &:hover,
     &:focus-visible {
-        color: var(--ux-color-white);
+        color: var(--ux-color-action);
         outline: none;
     }
 }

@@ -1,0 +1,64 @@
+<div class="container py-4">
+  <app-page-header [title]="'MENU.youtube'" [back]="'/welcome'"></app-page-header>
+
+  <p class="channel-intro">{{ 'CHANNEL.intro' | translate }}</p>
+
+  <!-- Onglets : Français / Blender / Python / Angular -->
+  <div class="channel-tabs" role="tablist" aria-label="YouTube">
+    @for (tab of tabs; track tab.id; let i = $index) {
+      <button
+        type="button"
+        role="tab"
+        class="channel-tab"
+        [class.is-active]="selectedTab() === i"
+        [attr.aria-selected]="selectedTab() === i"
+        (click)="selectTab(i)"
+      >
+        <i class="bi {{ tab.icon }}" aria-hidden="true"></i>
+        {{ tab.label }}
+      </button>
+    }
+  </div>
+
+  @for (tab of tabs; track tab.id; let i = $index) {
+    @if (selectedTab() === i) {
+      <div class="channel-grid" role="tabpanel">
+        @for (video of tab.videos; track video.title) {
+          <article class="channel-card">
+            <div class="channel-thumb">
+              @if (video.youtubeId) {
+                <iframe
+                  [src]="embedUrl(video)"
+                  [title]="video.title"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              } @else {
+                <div class="channel-thumb-placeholder" aria-hidden="true">
+                  <i class="bi bi-play-circle"></i>
+                  <span>{{ 'CHANNEL.soon' | translate }}</span>
+                </div>
+              }
+            </div>
+            <div class="channel-card-body">
+              <h3>{{ video.title }}</h3>
+              <p>{{ video.description }}</p>
+              <a class="channel-watch" [href]="watchUrl(video)" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-youtube" aria-hidden="true"></i>
+                {{ 'CHANNEL.watch' | translate }}
+              </a>
+            </div>
+          </article>
+        }
+      </div>
+    }
+  }
+
+  <div class="channel-footer">
+    <a class="channel-link" [href]="channelUrl" target="_blank" rel="noopener noreferrer">
+      <i class="bi bi-youtube" aria-hidden="true"></i>
+      {{ 'CHANNEL.channel-link' | translate }}
+    </a>
+  </div>
+</div>

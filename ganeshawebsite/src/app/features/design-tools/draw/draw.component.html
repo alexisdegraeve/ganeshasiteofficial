@@ -9,41 +9,20 @@
     </blockquote>
   </div>
 
-  <!-- Galerie d'images -->
-  <div class="row g-4">
-    @for (image of archGallery[selectedTab].images; track image) {
-      <div class="col-sm-6 col-md-4">
-        <div class="card shadow-sm image-card" (click)="openImageInModal(image)">
-          <!-- SPINNER -->
-          @if (!image.loaded) {
-            <div class="spinner-overlay">
-              <div class="spinner-border text-light" role="status"></div>
-            </div>
-          }
-          <!-- IMAGE -->
-          <img [attr.loading]="'lazy'" [src]="image.url" [alt]="image.alt" class="card-img-top rounded draw fade-img" (load)="image.loaded = true" [class.loaded]="image.loaded">
-        </div>
-      </div>
-    }
-
-  </div>
+  <!-- Carousel (shared/ui) : une image à la fois, flèches + clavier ; clic = plein écran -->
+  <app-carousel class="draw-carousel" [items]="images" [interval]="8000" [showIndicators]="false">
+    <ng-template #slideTemplate let-image>
+      <figure class="draw-slide" (click)="openModal(image)">
+        <img [src]="image.img" [alt]="image.alt" class="draw-image" loading="lazy" decoding="async" />
+        <figcaption class="draw-caption">{{ image.alt }}</figcaption>
+      </figure>
+    </ng-template>
+  </app-carousel>
 </div>
 
-<!-- Modal Bootstrap pour afficher l'image -->
-<div class="modal fade" id="galleryModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content bg-dark text-white">
-      @if (selectedImage) {
-        <div class="modal-header border-0">
-          <h5 class="modal-title">{{ selectedImage.alt | translate }}</h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-      }
-      @if (selectedImage) {
-        <div class="modal-body text-center">
-          <img [src]="selectedImage.url" [alt]="selectedImage.alt" class="img-fluid rounded">
-        </div>
-      }
-    </div>
-  </div>
-</div>
+<app-modal [(open)]="isModalOpen">
+  @if (selectedImage) {
+    <img class="draw-modal-image" [src]="selectedImage.img" [alt]="selectedImage.alt" />
+    <h5 class="draw-modal-title">{{ selectedImage.alt }}</h5>
+  }
+</app-modal>

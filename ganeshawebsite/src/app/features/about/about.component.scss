@@ -86,29 +86,34 @@
     display: block;
 }
 
-.pipe {
+// Pipe centrée : la scène fait la largeur de la pipe (20rem), centrée dans la page.
+.pipe-scene {
+    position: relative;
+    width: min(20rem, 90%);
+    margin-inline: auto;
     height: 15rem;
+}
+
+.pipe {
+    height: 100%;
     mask: url('/assets/pipe.png') no-repeat center;
     -webkit-mask: url('/assets/pipe.png') no-repeat center;
     mask-size: 20rem;
     -webkit-mask-size: 20rem;
-    // Aplat bleu profond uni (plus de dégradé arc-en-ciel animé).
-    background-color: #7C4728;
-    z-index: 100;
+    background-color: var(--ux-color-pipe);
     transform: scale(-1, 1);
 }
 
+// La fumée part du foyer de la pipe : après le flip scale(-1, 1), le foyer
+// (à droite sur l'image source) se retrouve à ~19 % depuis la gauche, et son
+// ouverture à ~26 % depuis le haut de la scène (image centrée dans les 15rem).
 .smoke-container {
-    transform: translateX(-50%);
+    position: absolute;
+    left: 19%;
+    top: 26%;
+    width: 0;
+    height: 0;
     z-index: 2;
-    margin-top: calc(var(--ux-space-8) * -1);
-    margin-left: 43%;
-}
-
-@media (max-width: 768px) {
-    .smoke-container {
-        margin-left: 30%;
-    }
 }
 
 .smoke {
@@ -176,6 +181,11 @@
 
 .quote {
     margin-top: var(--ux-space-5);
+}
+
+// « une pipe » dans la citation : même brun que la pipe ci-dessus (token partagé).
+.pipe-word {
+    color: var(--ux-color-pipe);
 }
 
 .avatar-alexis {

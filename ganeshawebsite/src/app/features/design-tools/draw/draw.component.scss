@@ -1,35 +1,51 @@
-.draw {
-    height: 35.5rem;
+:host {
+    display: block;
+}
+
+// Hauteur fixe pour le carousel : les dessins (hauteurs variables) sont
+// contenus sans déformer la scène, sur fond clair.
+.draw-slide {
+    margin: 0;
+    cursor: zoom-in;
+}
+
+.draw-image {
+    display: block;
+    width: 100%;
+    height: min(32rem, 70vh);
     object-fit: contain;
-    background: #fff;
+    background: var(--ux-color-white);
+    border-radius: var(--ux-radius-md);
 }
 
-.image-card {
-    position: relative;
-    overflow: hidden;
+.draw-caption {
+    margin-top: var(--ux-space-3);
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--ux-color-link-on-dark);
+    font-size: var(--ux-font-size-sm);
 }
 
-
-/* spinner plein centre */
-
-.spinner-overlay {
-    position: absolute;
-    inset: 0;
-    background: transparent;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 2;
+// Les indicateurs du carousel sont désactivés (26 dessins) : les flèches
+// du composant partagé restent visibles par-dessus l'image.
+.draw-carousel {
+    display: block;
+    max-width: 48rem;
+    margin-inline: auto;
 }
 
-
-/* image fade-in */
-
-.fade-img {
-    opacity: 0;
-    transition: opacity .4s ease;
+.draw-modal-image {
+    display: block;
+    max-width: 100%;
+    max-height: 78vh;
+    width: auto;
+    height: auto;
+    margin-inline: auto;
+    object-fit: contain;
 }
 
-.fade-img.loaded {
-    opacity: 1;
+.draw-modal-title {
+    margin-top: var(--ux-space-3);
+    text-align: center;
+    text-transform: capitalize;
 }

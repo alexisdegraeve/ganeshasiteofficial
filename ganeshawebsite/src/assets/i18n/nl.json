@@ -11,10 +11,18 @@
         "portfolio": "Portfolio",
         "portfolio-description": "Bekijk mijn geweldige projecten",
         "3d-live": "3D Live",
+        "youtube": "Mijn kanaal",
+        "youtube-description": "Mijn YouTube-video's: Blender, Python, Angular en meer",
         "about": "Wie ben ik?",
         "about-description": "Leer meer over mij",
         "contact": "Contact",
         "contact-description": "Neem contact met mij op"
+    },
+    "CHANNEL": {
+        "intro": "Videotutorials en experimenten: Blender, Python, Angular… en enkele verrassingen in het Frans.",
+        "watch": "Bekijken",
+        "soon": "Binnenkort",
+        "channel-link": "Bekijk het YouTube-kanaal"
     },
     "FOOTER": {
         "copyright": "© December 2026 — Alle rechten voorbehouden · Ganesha · Alexis Degraeve",
@@ -140,7 +148,7 @@
     "ABOUT": {
         "university": "Universiteit van Namen",
         "my-journey": "Mijn parcours",
-        "citation": "Dit is geen pijp!",
+        "citation": "Dit is geen <span class=\"pipe-word\">pijp</span>!",
         "magritte": "Geïnspireerd door het universum van Magritte",
         "titre": "Designer | Frontend Software Engineer",
         "master": "Master in de Informatica (met Onderscheiding) &#64;UNAMUR (Université de Namur)",

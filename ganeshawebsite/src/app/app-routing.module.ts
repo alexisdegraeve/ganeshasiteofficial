@@ -24,6 +24,7 @@ import { BrandGuidelinesComponent } from './features/brand-guidelines/brand-guid
 import { CreditsComponent } from './features/credits/credits.component';
 import { AdobeInDesignComponent } from './features/design-tools/adobe-in-design/adobe-in-design.component';
 import { DrawComponent } from './features/design-tools/draw/draw.component';
+import { YoutubeComponent } from './features/youtube/youtube.component';
 import { UxCaseGaneshaSudokuComponent } from './features/ux/ganesha-sudoku/ux-case-ganesha-sudoku.component';
 import { UxCaseGaneshaBattlefieldComponent } from './features/ux/ganesha-battlefield/ux-case-ganesha-battlefield.component';
 import { UxCaseGaneshaFitComponent } from './features/ux/ganesha-fit/ux-case-ganesha-fit.component';
@@ -50,6 +51,7 @@ const routes: Routes = [
   { path: 'indesign', component: AdobeInDesignComponent },
   { path: 'figma', component: FigmaComponent },
   { path: 'draw', component: DrawComponent },
+  { path: 'ma-chaine', component: YoutubeComponent },
   { path: 'illustrator', component: AdobeIllustratorComponent },
   { path: 'brandguidelines', component: BrandGuidelinesComponent },
   { path: 'ux-cases', component: UxCasesComponent },

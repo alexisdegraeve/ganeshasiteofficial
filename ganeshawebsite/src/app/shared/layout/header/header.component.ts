@@ -56,6 +56,13 @@ export class HeaderComponent {
       visibleOn: 'both'
     },
     {
+      url: '/ma-chaine',  // Chemin vers la page ma chaîne (YouTube)
+      icon: 'bi-youtube',
+      title: 'MENU.youtube',
+      description: 'MENU.youtube-description',
+      visibleOn: 'both'
+    },
+    {
       url: '/3d-live',
       icon: 'bi-box',
       title: 'MENU.3d-live',
