@@ -15,7 +15,7 @@
       <div class="navbar-nav">
         @if (translationsLoaded) {
           @for (item of menuItems; track item) {
-            <a class="nav-link" [routerLink]="item.url" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+            <a class="nav-link" [routerLink]="item.url" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMobileMenu()">
               {{ item.title | translate }}
             </a>
           }

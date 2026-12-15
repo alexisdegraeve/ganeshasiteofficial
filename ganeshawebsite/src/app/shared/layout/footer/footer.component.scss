@@ -42,7 +42,7 @@
     transition: color var(--ux-motion-fast), background-color var(--ux-motion-fast);
     &:hover,
     &:focus-visible {
-        color: var(--ux-color-sun);
+        color: var(--ux-color-white);
         background-color: var(--ux-color-muted);
         outline: none;
     }
@@ -58,7 +58,7 @@
     transition: color var(--ux-motion-fast);
     &:hover,
     &:focus-visible {
-        color: var(--ux-color-sun);
+        color: var(--ux-color-white);
         outline: none;
     }
 }

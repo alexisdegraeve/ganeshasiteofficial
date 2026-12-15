@@ -112,18 +112,9 @@
             }
         }
 
-        // Mobile (< lg) : toggler en haut a gauche, menu plein ecran centre,
-        // liens en cascade animee.
+        // Mobile uniquement (< lg) : menu plein ecran.
         @media (max-width: 991.98px) {
             .navbar-toggler {
-                order: -1;
-                margin-left: 0 !important;
-                margin-right: var(--ux-space-3);
-                position: relative;
-                z-index: 3;
-            }
-
-            .navbar-brand {
                 position: relative;
                 z-index: 3;
             }
@@ -132,45 +123,15 @@
                 position: fixed;
                 inset: 0;
                 z-index: 2;
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                padding: var(--ux-space-8) var(--ux-space-5);
+                padding: var(--ux-space-8) var(--ux-space-4);
                 background: var(--bg-header);
                 overflow-y: auto;
 
-                .navbar-nav {
-                    flex-direction: column;
-                    align-items: flex-start;
-                    gap: var(--ux-space-2);
-                }
-
                 .nav-link {
                     margin-left: 0;
-                    padding: var(--ux-space-2) 0;
-                    font-size: var(--ux-font-size-h2);
-                    animation: nav-link-in 450ms ease both;
-                }
-
-                @for $i from 1 through 7 {
-                    .nav-link:nth-child(#{$i}) { animation-delay: #{$i * 60}ms; }
-                }
-
-                .ms-auto {
-                    margin-top: var(--ux-space-6);
-                    margin-left: 0 !important;
+                    font-size: var(--ux-font-size-lg);
                 }
             }
-        }
-
-        @keyframes nav-link-in {
-            from { opacity: 0; transform: translateY(var(--ux-space-3)); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .navbar-collapse.show .nav-link { animation: none; }
-            .toggler-bar { transition: none; }
         }
 
         @media screen and (max-width: 700px) {

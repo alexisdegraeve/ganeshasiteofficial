@@ -99,6 +99,13 @@ export class HeaderComponent {
 
   }
 
+  // Mobile uniquement : referme le menu apres le clic sur un lien.
+  closeMobileMenu() {
+    if (window.innerWidth >= 992) return;
+    document.getElementById('navbarNav')?.classList.remove('show');
+    document.querySelector('.navbar-toggler')?.setAttribute('aria-expanded', 'false');
+  }
+
   // Changer de langue
   switchLanguage(lang: string) {
     this.languageService.setLanguage(lang);
