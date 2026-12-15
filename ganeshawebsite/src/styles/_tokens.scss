@@ -45,6 +45,7 @@ $ux-color-border-soft: color-mix(in srgb, #c6dded 55%, transparent) !default;
 $ux-color-focus: $color-blue-sky !default;
 $ux-color-pipe: #7c4728 !default; // brun de la pipe Magritte (citation « une pipe »)
 $ux-color-footer-bg: #3b638b !default; // fond bleu du footer uniquement
+$ux-color-sun: $color-3 !default; // jaune du « a » de Ganesha (hover footer)
 
 // Typographie
 $ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif !default;
@@ -116,6 +117,7 @@ $ux-opacity-disabled: 0.55 !default;
   --ux-color-focus: var(--color-focus, var(--ux-color-sky));
   --ux-color-pipe: #{$ux-color-pipe};
   --ux-color-footer-bg: #{$ux-color-footer-bg};
+  --ux-color-sun: #{$ux-color-sun};
 
   --ux-font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
   --ux-font-display: var(--ux-font-sans);

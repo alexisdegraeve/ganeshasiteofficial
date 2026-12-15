@@ -66,11 +66,13 @@
             &::before {
                 content: '';
                 position: absolute;
-                inset: 0;
+                // Hauteur complete conservee partout ; le fond descend
+                // legerement plus bas a gauche (effet casse), le reste
+                // du bas aligne sur le bas du header.
+                inset: 0 0 calc(var(--ux-space-4) * -1) 0;
                 z-index: -1;
                 background-color: var(--bg-header);
-                // Rectangle, coin inferieur gauche descendu (touche artistique).
-                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-6)), 0 100%);
+                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-4)), 0 100%);
             }
         }
 
@@ -79,16 +81,96 @@
             padding: var(--ux-space-1) var(--ux-space-2);
             border: unset;
 
-            // Icône du menu (mobile) : réduite, pas de roue géante.
-            .navbar-toggler-icon {
+            // Menu mobile : 2 barres fines (style leger), qui deviennent
+            // une croix quand le menu plein ecran est ouvert.
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: var(--ux-space-1);
+
+            .toggler-bar {
+                display: block;
                 width: var(--ux-space-5);
-                height: var(--ux-space-5);
-                opacity: 0.85;
+                height: calc(var(--ux-border-width-thin) * 2);
+                border-radius: var(--ux-radius-pill);
+                background: var(--ux-color-white);
+                transition: transform var(--ux-motion-fast), opacity var(--ux-motion-fast);
+            }
+
+            &[aria-expanded='true'] {
+                .toggler-bar:first-child {
+                    transform: translateY(calc(var(--ux-space-1) / 2 + var(--ux-border-width-thin))) rotate(45deg);
+                }
+                .toggler-bar:last-child {
+                    transform: translateY(calc((var(--ux-space-1) / 2 + var(--ux-border-width-thin)) * -1)) rotate(-45deg);
+                }
             }
 
             &:focus {
                 box-shadow: unset;
             }
+        }
+
+        // Mobile (< lg) : toggler en haut a gauche, menu plein ecran centre,
+        // liens en cascade animee.
+        @media (max-width: 991.98px) {
+            .navbar-toggler {
+                order: -1;
+                margin-left: 0 !important;
+                margin-right: var(--ux-space-3);
+                position: relative;
+                z-index: 3;
+            }
+
+            .navbar-brand {
+                position: relative;
+                z-index: 3;
+            }
+
+            .navbar-collapse.show {
+                position: fixed;
+                inset: 0;
+                z-index: 2;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding: var(--ux-space-8) var(--ux-space-5);
+                background: var(--bg-header);
+                overflow-y: auto;
+
+                .navbar-nav {
+                    flex-direction: column;
+                    align-items: flex-start;
+                    gap: var(--ux-space-2);
+                }
+
+                .nav-link {
+                    margin-left: 0;
+                    padding: var(--ux-space-2) 0;
+                    font-size: var(--ux-font-size-h2);
+                    animation: nav-link-in 450ms ease both;
+                }
+
+                @for $i from 1 through 7 {
+                    .nav-link:nth-child(#{$i}) { animation-delay: #{$i * 60}ms; }
+                }
+
+                .ms-auto {
+                    margin-top: var(--ux-space-6);
+                    margin-left: 0 !important;
+                }
+            }
+        }
+
+        @keyframes nav-link-in {
+            from { opacity: 0; transform: translateY(var(--ux-space-3)); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .navbar-collapse.show .nav-link { animation: none; }
+            .toggler-bar { transition: none; }
         }
 
         @media screen and (max-width: 700px) {
