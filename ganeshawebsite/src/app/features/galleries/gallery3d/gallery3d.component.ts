@@ -3,6 +3,7 @@ import { Component, OnInit, AfterViewInit, ChangeDetectionStrategy } from '@angu
 import { fromEvent, from } from 'rxjs';
 import { switchMap } from 'rxjs/operators';
 import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.component';
+import { CarouselComponent } from 'src/app/shared/ui/carousel/carousel.component';
 
 declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstrap JS
 
@@ -11,7 +12,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   templateUrl: './gallery3d.component.html',
   styleUrl: './gallery3d.component.scss',
   changeDetection: ChangeDetectionStrategy.Eager,
-  imports: [PageHeaderComponent]
+  imports: [PageHeaderComponent, CarouselComponent]
 })
 export class Gallery3dComponent {
   selectedTab = 0;

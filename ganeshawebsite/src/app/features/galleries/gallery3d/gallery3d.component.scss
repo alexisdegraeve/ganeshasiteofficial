@@ -56,3 +56,31 @@ p {
 .img-container {
     object-fit: contain;
 }
+
+// Carousel 3D : hauteur fixe, image contenue, legende detaillee dessous.
+.g3d-carousel {
+    display: block;
+    max-width: 56rem;
+    margin-inline: auto;
+}
+
+.g3d-slide {
+    margin: 0;
+    cursor: zoom-in;
+}
+
+.g3d-image {
+    display: block;
+    width: 100%;
+    height: min(32rem, 70vh);
+    object-fit: contain;
+    background: var(--ux-color-surface-dark);
+    border-radius: var(--ux-radius-md);
+}
+
+.g3d-caption {
+    margin-top: var(--ux-space-3);
+    color: color-mix(in srgb, var(--ux-color-white) 85%, transparent);
+    font-size: var(--ux-font-size-sm);
+    text-align: start;
+}

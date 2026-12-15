@@ -60,7 +60,18 @@
         }
 
         nav {
-            background-color: var(--bg-header);
+            background-color: transparent;
+            // Fond sur un pseudo-element clipe : le menu deroulant (hors
+            // du rectangle) n'est jamais rogne par le clip-path.
+            &::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                z-index: -1;
+                background-color: var(--bg-header);
+                // Rectangle, coin inferieur gauche descendu (touche artistique).
+                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-4)), 22% calc(100% - var(--ux-space-4)), 0 100%);
+            }
         }
 
         .navbar-toggler {

@@ -33,26 +33,15 @@
     }
   </ul>
 
-  <!-- Galerie d'images -->
-  <div class="row g-4">
-    @for (image of archGallery[selectedTab].images; track image) {
-      <div class="col-sm-6 col-md-6">
-        <div class="card shadow-sm position-relative" (click)="openImageInModal(image)">
-          @if (!imageLoaded) {
-            <div class="placeholder-glow">
-              <div class="placeholder rounded-bottom-0" style="width: 100%; height: 200px;"></div>
-            </div>
-          }
-          <img [hidden]="!imageLoaded" [src]="image.img" [alt]="image.alt" class="card-img-top  rounded-bottom-0 img-container" (load)="onImageLoad()">
-          <div class="overlay"></div>
-          <!-- Overlay pour l'effet hover -->
-          <div class="card-body p-2">
-            <p class="card-text" [innerHTML]="image.alt"></p>
-          </div>
-        </div>
-      </div>
-    }
-  </div>
+  <!-- Carousel partage (shared/ui) par onglet ; clic = plein ecran -->
+  <app-carousel class="g3d-carousel" [items]="archGallery[selectedTab].images" [interval]="6000">
+    <ng-template #slideTemplate let-image>
+      <figure class="g3d-slide" (click)="openImageInModal(image)">
+        <img [src]="image.img" alt="" class="g3d-image" loading="lazy" decoding="async" (load)="onImageLoad()" />
+        <figcaption class="g3d-caption" [innerHTML]="image.alt"></figcaption>
+      </figure>
+    </ng-template>
+  </app-carousel>
 </div>
 
 <!-- Modal for displaying large images -->

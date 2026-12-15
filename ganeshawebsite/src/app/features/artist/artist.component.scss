@@ -1,5 +1,19 @@
 ﻿@use '../../../styles.scss';
 
+// Fond bleu ciel uniforme sur toute la page (la baniere animee s'y fond) ;
+// textes directs en bleu profond pour rester lisibles sur le clair.
+:host {
+    display: block;
+    background: var(--ux-color-sky);
+    --page-heading-color: var(--ux-color-sky-deep);
+    padding-bottom: var(--ux-border-width-thin);
+}
+
+.quote {
+    color: var(--ux-color-sky-deep);
+    cite { color: var(--ux-color-muted); }
+}
+
 .man {
     height: 11rem;
 }

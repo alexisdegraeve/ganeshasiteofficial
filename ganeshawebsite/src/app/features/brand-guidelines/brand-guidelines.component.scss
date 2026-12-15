@@ -66,7 +66,15 @@ section {
     }
 
     .card-body {
-        padding: var(--ux-space-5);
+        padding: var(--ux-space-6) var(--ux-space-5) var(--ux-space-5);
+
+        h2 {
+            margin: 0 0 var(--ux-space-2);
+            font-size: var(--ux-font-size-h2);
+            font-weight: var(--ux-font-weight-bold);
+            letter-spacing: var(--ux-letter-spacing-wide);
+            color: var(--ux-color-white);
+        }
 
         h3 {
             margin-top: var(--ux-space-5);
@@ -76,12 +84,15 @@ section {
     }
 
     // Bande latérale : aplat bleu profond (fini le dégradé répétitif).
+    // Frange haute en dents triangulaires vers le bas (defenses d'elephant).
     .color-band {
         position: absolute;
+        top: 0;
         left: 0;
-        height: 100%;
-        width: var(--ux-space-1);
+        width: 100%;
+        height: var(--ux-space-3);
         background: var(--ux-color-sky);
+        clip-path: polygon(0 0, 100% 0, 100% 50%, 95% 100%, 90% 50%, 85% 100%, 80% 50%, 75% 100%, 70% 50%, 65% 100%, 60% 50%, 55% 100%, 50% 50%, 45% 100%, 40% 50%, 35% 100%, 30% 50%, 25% 100%, 20% 50%, 15% 100%, 10% 50%, 5% 100%, 0 50%);
     }
 
     .rects {
@@ -92,6 +103,7 @@ section {
         &.small .rect-color {
             width: var(--ux-space-7);
             height: var(--ux-space-7);
+            &::before { bottom: var(--ux-space-4); }
 
             .text-color {
                 font-size: var(--ux-font-size-xs);
@@ -99,25 +111,39 @@ section {
         }
 
         .rect-color {
+            position: relative;
             width: 8rem;
             height: 8rem;
-            border-radius: var(--ux-radius-md);
             display: flex;
             flex-direction: column;
             justify-content: flex-end;
             align-items: center;
+            transition: transform var(--ux-motion-fast);
+
+            // Défense vers le bas ; le code hexa s'affiche dessous.
+            &::before {
+                content: '';
+                position: absolute;
+                inset: 0 0 var(--ux-space-6) 0;
+                background: var(--tusk, var(--ux-color-sky));
+                clip-path: polygon(0 0, 100% 0, 50% 100%);
+            }
+
+            &:hover { transform: translateY(calc(var(--ux-space-1) * -1)); }
 
             .text-color {
                 font-size: var(--ux-font-size-sm);
                 font-weight: var(--ux-font-weight-bold);
-                color: var(--ux-color-black);
-                margin-bottom: var(--ux-space-3);
+                position: relative;
+                z-index: 1;
+                color: var(--ux-color-white);
+                margin-bottom: var(--ux-space-1);
                 text-transform: uppercase;
                 display: flex;
             }
 
             &.first {
-                background-color: $color-1;
+                --tusk: #{$color-1};
 
                 .text-color {
                     color: var(--ux-color-white);
@@ -125,27 +151,27 @@ section {
             }
 
             &.second {
-                background-color: $color-2;
+                --tusk: #{$color-2};
             }
 
             &.third {
-                background-color: $color-3;
+                --tusk: #{$color-3};
             }
 
             &.fourth {
-                background-color: $color-4;
+                --tusk: #{$color-4};
             }
 
             &.fifth {
-                background-color: $color-5;
+                --tusk: #{$color-5};
             }
 
             &.sixth {
-                background-color: $color-6;
+                --tusk: #{$color-6};
             }
 
             &.seventh {
-                background-color: $color-7;
+                --tusk: #{$color-7};
 
                 .text-color {
                     color: var(--ux-color-white);

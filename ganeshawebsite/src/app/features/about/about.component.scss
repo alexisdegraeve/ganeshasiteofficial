@@ -284,3 +284,23 @@
         padding: var(--ux-space-4);
     }
 }
+
+// Fond bleu ciel uniforme sur toute la page (la banniere pipe s'y fond) ;
+// textes directs en encre/bleu profond, cartes sombres inchangees.
+:host {
+    display: block;
+    background: var(--ux-color-sky);
+    --page-heading-color: var(--ux-color-sky-deep);
+    padding-bottom: var(--ux-border-width-thin);
+}
+
+.quote {
+    color: var(--ux-color-sky-deep);
+    cite { color: var(--ux-color-muted); }
+}
+
+.info-top {
+    h3 { color: var(--ux-color-sky-deep); }
+    p { color: color-mix(in srgb, var(--ux-color-ink) 82%, transparent); }
+    a { color: var(--ux-color-sky-deep); }
+}

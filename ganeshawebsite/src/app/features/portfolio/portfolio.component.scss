@@ -1,5 +1,19 @@
 ﻿@use '../../../styles/tokens' as *;
 
+// Fond bleu ciel uniforme sur toute la page (la banniere lune s'y fond) ;
+// cartes opaques sombres : texte blanc toujours lisible.
+:host {
+    display: block;
+    background: var(--ux-color-sky);
+    --page-heading-color: var(--ux-color-sky-deep);
+    padding-bottom: var(--ux-border-width-thin);
+}
+
+.quote {
+    color: var(--ux-color-sky-deep);
+    cite { color: var(--ux-color-muted); }
+}
+
 .card img {
     max-height: 12.5rem;
     object-fit: cover;
@@ -8,7 +22,7 @@
 .card {
     border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
     box-shadow: var(--ux-shadow-none);
-    background: color-mix(in srgb, var(--ux-color-black) 28%, transparent);
+    background: var(--ux-color-surface-dark);
 }
 
 .modal-body img {

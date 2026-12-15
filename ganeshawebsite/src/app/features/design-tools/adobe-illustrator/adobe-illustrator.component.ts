@@ -1,6 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.component';
+import { CarouselComponent } from 'src/app/shared/ui/carousel/carousel.component';
 import { TranslateModule } from '@ngx-translate/core';
 
 declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstrap JS
@@ -10,7 +11,7 @@ declare var bootstrap: any; // Ajoutez cette déclaration pour utiliser Bootstra
   templateUrl: './adobe-illustrator.component.html',
   styleUrl: './adobe-illustrator.component.scss',
   changeDetection: ChangeDetectionStrategy.Eager,
-  imports: [CommonModule, PageHeaderComponent, TranslateModule]
+  imports: [CommonModule, PageHeaderComponent, TranslateModule, CarouselComponent]
 })
 export class AdobeIllustratorComponent {
   selectedTab = 0;

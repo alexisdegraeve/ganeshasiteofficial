@@ -8,6 +8,8 @@
     font-size: var(--ux-font-size-h3);
     font-weight: var(--ux-font-weight-semibold);
     line-height: var(--ux-line-height-tight);
+    // Surchargeable par page (ex. fond clair uniforme) sans casser les autres.
+    color: var(--page-heading-color, var(--title-ganesha));
 
     a {
         display: inline-flex;
