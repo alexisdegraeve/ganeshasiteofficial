@@ -105,7 +105,7 @@ section {
         &.small .rect-color {
             width: var(--ux-space-7);
             height: var(--ux-space-7);
-            &::before { bottom: var(--ux-space-4); }
+            &::before { bottom: var(--ux-space-6); }
 
             .text-color {
                 font-size: var(--ux-font-size-xs);
@@ -126,7 +126,7 @@ section {
             &::before {
                 content: '';
                 position: absolute;
-                inset: 0 0 var(--ux-space-6) 0;
+                inset: 0 0 var(--ux-space-7) 0;
                 background: var(--tusk, var(--ux-color-sky));
                 clip-path: polygon(0 0, 100% 0, 50% 100%);
             }
@@ -134,7 +134,7 @@ section {
             &:hover { transform: translateY(calc(var(--ux-space-1) * -1)); }
 
             .text-color {
-                font-size: var(--ux-font-size-sm);
+                font-size: var(--ux-font-size-lg);
                 font-weight: var(--ux-font-weight-bold);
                 position: relative;
                 z-index: 1;

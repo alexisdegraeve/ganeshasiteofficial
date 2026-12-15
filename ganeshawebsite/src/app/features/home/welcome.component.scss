@@ -1,5 +1,5 @@
 .visit-btn {
-    z-index: 200;
+    z-index: 35;
 }
 
 // Wordmark au-dessus du masque : « Ganesh » blanc, « a » jaune — comme le logo.
@@ -11,7 +11,6 @@
     letter-spacing: var(--ux-letter-spacing-wide);
     line-height: var(--ux-line-height-tight);
     color: var(--ux-color-white);
-
     span {
         color: #ffc600;
     }
