@@ -114,13 +114,13 @@ export class PortfolioComponent {
       download: 'assets/pdf/portfolio_adg.pdf', // Lien pour télécharger le PDF
       imageLoaded: false
     },
-    {
-      title: 'PORTFOLIO.title-ganeshalearning',
-      description: 'PORTFOLIO.desc-ganeshalearning',
-      image: 'assets/img/portfolio/preview/ganesha_learning.png',
-      link: 'https://www.youtube.com/@alexisdegraeve5',
-      imageLoaded: false
-    },
+    // {
+    //   title: 'PORTFOLIO.title-ganeshalearning',
+    //   description: 'PORTFOLIO.desc-ganeshalearning',
+    //   image: 'assets/img/portfolio/preview/ganesha_learning.png',
+    //   link: 'https://www.youtube.com/@alexisdegraeve5',
+    //   imageLoaded: false
+    // },
   ];
 
   selectedCategory: any = null;
