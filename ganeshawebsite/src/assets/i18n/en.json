@@ -78,7 +78,12 @@
         "human-6": "Our planet also needs our attention. 🌍<br />Simple actions can make a real difference:<ul><li>Respect nature and never leave waste behind.</li><li>Reduce water and energy consumption.</li><li>Limit food waste.</li></ul>Acting with kindness toward others, animals, and the environment helps build a more balanced future.<br /><br />❤️ Thank you for these small gestures which, together, can change the world.",
 
         "human-7": "To learn more about feline overpopulation and GAIA’s initiatives: <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' class='text-warning text-decoration-none'><strong>GAIA Campaign</strong></a>",
-
+        "human-title-humans": "People",
+        "human-title-animals": "Animals",
+        "human-title-planet": "Planet",
+        "human-block-humans": "Empathy begins with simple, concrete gestures: listening attentively, being present, helping when we can. Organisations such as <a href='https://act.unicef.be/' target='_blank' rel='noopener noreferrer'>UNICEF</a>, <a href='https://www.sos-villages-enfants.be/' target='_blank' rel='noopener noreferrer'>SOS Children’s Villages</a> and <a href='https://www.croix-rouge.be/' target='_blank' rel='noopener noreferrer'>the Red Cross</a> turn those gestures into lasting support.",
+        "human-block-animals": "Animals also feel fear and pain, and they deserve our respect: sterilising stray cats and choosing motorised alternatives to tourist rides both help. Batman and Lisa, my two adopted cats, and the film <i>Flow</i> — a wordless portrait of our bond with living beings — remind me of this every day; <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' rel='noopener noreferrer'>GAIA</a> campaigns for animal protection.",
+        "human-block-planet": "Respecting nature means taking our rubbish home and leaving nothing behind. It also means using less water and energy in everyday life, and wasting less food.",
         "citation-human": "This is not a human!",
         "resume-contact": "Feel free to reach out for collaborations or questions. Let’s create something amazing together!"
     },

@@ -78,8 +78,13 @@
         "human-6": "Notre planète aussi a besoin d’attention. 🌍<br />De simples gestes peuvent faire une réelle différence :<ul><li>Respecter la nature et ne pas y laisser de déchets.</li><li>Limiter le gaspillage d’eau et d’énergie.</li><li>Réduire le gaspillage alimentaire.</li></ul>Agir avec bienveillance envers les autres, les animaux et l’environnement, c’est participer à un avenir plus équilibré.<br /><br />❤️ Merci pour ces petits gestes qui, mis bout à bout, peuvent changer le monde.",
 
         "human-7": "Pour en savoir plus sur la surpopulation féline et les actions menées par GAIA : <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' class='text-warning text-decoration-none'><strong>Campagne GAIA</strong></a>",
-
-        "citation-human": "Ceci n'est pas un humain !",
+        "human-title-humans": "Humains",
+        "human-title-animals": "Animaux",
+        "human-title-planet": "Planète",
+        "human-block-humans": "L’empathie commence par des gestes simples et concrets\u202f: écouter attentivement, être présent, aider quand c’est possible. Des associations comme <a href='https://act.unicef.be/' target='_blank' rel='noopener noreferrer'>UNICEF</a>, <a href='https://www.sos-villages-enfants.be/' target='_blank' rel='noopener noreferrer'>SOS Villages d’Enfants</a> et <a href='https://www.croix-rouge.be/' target='_blank' rel='noopener noreferrer'>la Croix-Rouge</a> transforment ces gestes en aide durable.",
+        "human-block-animals": "Les animaux aussi ressentent la peur et la douleur et méritent notre respect\u202f: la stérilisation des chats errants et les alternatives motorisées aux balades touristiques y contribuent. Batman et Lisa, mes deux chats adoptés, et le film <i>Flow</i> — un portrait sans paroles de notre lien au vivant — me le rappellent chaque jour\u202f; la <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' rel='noopener noreferrer'>campagne GAIA</a> agit dans ce sens.",
+        "human-block-planet": "Respecter la nature, c’est ne rien laisser derrière soi et ramener ses déchets. C’est aussi utiliser moins d’eau et d’énergie au quotidien et éviter le gaspillage alimentaire.",
+        "citation-human": "Ceci n’est pas un humain\u202f!",
         "resume-contact": "N'hésitez pas à me contacter pour collaborer ou poser vos questions. Créons quelque chose d’incroyable ensemble !"
     },
     "PORTFOLIO": {

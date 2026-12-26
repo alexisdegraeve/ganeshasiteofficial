@@ -1,99 +1,59 @@
-<div class="general-container">
-  <div class="human">
-    <div class="human-mask">
-      @if (translationsLoaded) {
-        <div class="animated-bg"></div>
-      }
-      @if (!translationsLoaded) {
-        <div class="skeleton skeleton-image"></div>
-      }
+<!-- Silhouette unique remplie d'un ciel nuageux qui dérive lentement
+     (masque CSS, hommage à Magritte) — seule animation de la page. -->
+<div class="sky-hero" aria-hidden="true">
+  @if (translationsLoaded) {
+    <div class="sky-silhouette">
+      <div class="sky-drift"></div>
     </div>
-  </div>
+  }
+  @if (!translationsLoaded) {
+    <div class="skeleton skeleton-circle"></div>
+  }
 </div>
+
 <div class="container py-4">
+  <div class="empathy-content">
+    <div class="title-quote">
+      <app-page-header [title]="'ARTIST.title-human'" [back]="'/artist'"></app-page-header>
+      <blockquote class="quote" [class.quote-fr]="currentLang === 'fr'">
+        @if (translationsLoaded) {
+          <p>{{ 'ARTIST.citation-human' | translate }}</p>
+        }
+        @if (!translationsLoaded) {
+          <div class="skeleton skeleton-text"></div>
+        }
+        @if (translationsLoaded) {
+          <cite>— {{ ('ARTIST.MAGRITTE' | translate) }}</cite>
+        }
+        @if (!translationsLoaded) {
+          <div class="skeleton skeleton-text"></div>
+        }
+      </blockquote>
+    </div>
 
-  <div class="title-quote">
-    <app-page-header [title]="'ARTIST.title-human'" [back]="'/artist'"></app-page-header>
-    <blockquote class="quote">
-      @if (translationsLoaded) {
-        <p>{{ 'ARTIST.citation-human' | translate }}</p>
-      }
-      @if (!translationsLoaded) {
-        <div class="skeleton skeleton-text"></div>
-      }
-      @if (translationsLoaded) {
-        <cite>— {{ ('ARTIST.MAGRITTE' | translate) }}</cite>
-      }
-      @if (!translationsLoaded) {
-        <div class="skeleton skeleton-text"></div>
-      }
-    </blockquote>
-  </div>
-
-  <div class="middle-content mt-0">
     @if (!translationsLoaded) {
       <div class="skeleton skeleton-title"></div>
-    }
-    @if (translationsLoaded) {
-      <p class="mt-4" [innerHTML]="('ARTIST.human-1' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
       <div class="skeleton skeleton-text mt-4"></div>
-    }
-
-    @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-2' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
       <div class="skeleton skeleton-text"></div>
-    }
-
-    @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-3' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
-      <div class="skeleton skeleton-text"></div>
-    }
-    <div>
-      <div class="cat">
-        <div class="cat-mask">
-          @if (translationsLoaded) {
-            <div class="animated-bg"></div>
-          }
-          @if (!translationsLoaded) {
-            <div class="skeleton skeleton-image"></div>
-          }
-        </div>
-      </div>
-    </div>
-
-
-
-    @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-4' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
-      <div class="skeleton skeleton-text"></div>
-    }
-
-
-    @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-5' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
       <div class="skeleton skeleton-text"></div>
     }
     @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-6' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
-      <div class="skeleton skeleton-text"></div>
-    }
-    @if (translationsLoaded) {
-      <p [innerHTML]="('ARTIST.human-7' | translate)"></p>
-    }
-    @if (!translationsLoaded) {
-      <div class="skeleton skeleton-text"></div>
+      <section class="empathy-block">
+        <h2><i class="bi bi-people-fill" aria-hidden="true"></i>{{ 'ARTIST.human-title-humans' | translate }}</h2>
+        <p [innerHTML]="('ARTIST.human-block-humans' | translate)"></p>
+      </section>
+
+      <section class="empathy-block">
+        <!-- Chat : illustration fixe et discrète, sans animation -->
+        <div class="cat-illustration" aria-hidden="true"></div>
+        <h2><i class="bi bi-heart-fill" aria-hidden="true"></i>{{ 'ARTIST.human-title-animals' | translate }}</h2>
+        <p [innerHTML]="('ARTIST.human-block-animals' | translate)"></p>
+      </section>
+
+      <section class="empathy-block">
+        <h2><i class="bi bi-globe2" aria-hidden="true"></i>{{ 'ARTIST.human-title-planet' | translate }}</h2>
+        <p [innerHTML]="('ARTIST.human-block-planet' | translate)"></p>
+      </section>
     }
   </div>
 </div>
