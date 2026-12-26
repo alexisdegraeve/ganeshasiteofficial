@@ -4,10 +4,12 @@ import { TranslateModule } from '@ngx-translate/core';
 import { PageHeaderComponent } from 'src/app/shared/ui/page-header/page-header.component';
 
 export interface ChannelVideo {
+  /** Titre exact de la vidéo sur la chaîne. */
   title: string;
-  description: string;
-  /** Renseigner l'id YouTube (ex. « dQw4w9WgXcQ ») : la vidéo s'affiche alors directement dans la page. Vide = vignette d'attente. */
+  /** Renseigner l'id YouTube (ex. « dQw4w9WgXcQ ») : miniature réelle + lecture embeddée au clic sur la vignette. Vide = vignette d'attente. */
   youtubeId?: string;
+  /** Durée affichée sur la miniature, comme sur YouTube (ex. « 13:07 »). */
+  duration?: string;
 }
 
 export interface ChannelTab {
@@ -27,19 +29,26 @@ export interface ChannelTab {
 export class YoutubeComponent {
   private readonly sanitizer = inject(DomSanitizer);
 
-  readonly channelUrl = 'https://www.youtube.com/@ganeshamusicme657';
+  readonly channelUrl = 'https://www.youtube.com/@alexisdegraeve5';
   protected readonly selectedTab = signal(0);
+  /** Vidéo dont le lecteur embeddé remplace la miniature (null = toutes les miniatures). */
+  protected readonly playingId = signal<string | null>(null);
 
-  // Vignettes factices : remplacer titre, description et youtubeId par les vraies vidéos.
+  // Les 6 vidéos les plus récentes de chaque thème sur la chaîne
+  // (@alexisdegraeve5, titres et durées d'origine) ; les autres sont
+  // disponibles sur la chaîne via le bouton « Voir la chaîne YouTube ».
   readonly tabs: ChannelTab[] = [
     {
       id: 'francais',
       label: 'Français',
       icon: 'bi-chat-text',
       videos: [
-        { title: 'Bienvenue sur la chaîne', description: 'Présentation en français : qui je suis, ce que je partage et pourquoi cette chaîne existe.' },
-        { title: "Coulisses d'un projet", description: "Retour sur la conception d'un projet, de l'idée aux premières maquettes." },
-        { title: 'Questions & réponses', description: 'Je réponds à vos questions sur le design, le code et la 3D.' },
+        { title: '🇫🇷 TOUT, TOUS, TOUTE ou TOUTES ? 🤔 | TOUX, TOUTS… Toutes les différences | A2-B1', youtubeId: 'VYGBZGgxbRc', duration: '15:12' },
+        { title: '🇫🇷 VERS ou ENVERS ? 🤔 | Quelle différence ? | Français A2-B1', youtubeId: 'qwSQCNjpONo', duration: '4:40' },
+        { title: '🇫🇷 Les PRÉPOSITIONS DE LIEU en français 📍 | SUR, SOUS, DANS, DEVANT… | A1-A2', youtubeId: 'NhG0gfG1XCE', duration: '5:03' },
+        { title: '🇫🇷 PASSÉ COMPOSÉ ou IMPARFAIT ? 🤔 | Comprendre la différence en français', youtubeId: 'l6vq2OpIRHo', duration: '10:25' },
+        { title: 'French B2 🇫🇷 | Les connecteurs logiques (structurer son discours + parler naturellement)', youtubeId: 'HMdMg_mA9Q0', duration: '5:26' },
+        { title: 'French B2 🇫🇷 | Le Subjonctif expliqué simplement (règles + erreurs)', youtubeId: 'IzmDiBXYmSU', duration: '5:36' },
       ],
     },
     {
@@ -47,9 +56,12 @@ export class YoutubeComponent {
       label: 'Blender',
       icon: 'bi-box',
       videos: [
-        { title: 'Premiers pas en 3D', description: 'Modéliser et éclairer une première scène dans Blender, pas à pas.' },
-        { title: 'Hommage à Magritte : la pipe', description: 'Recréer « Ceci n\'est pas une pipe » en 3D : formes simples, éclairage doux.' },
-        { title: 'Rendre une scène propre', description: 'Matériaux, ombres et rendu final : mes réglages favoris.' },
+        { title: "🏋️‍♂️ Goku's Perfect Squat ⚡ (3D Fan Art)", youtubeId: 'i7kA49uZ5N8', duration: '0:32' },
+        { title: '⚡ Mickey Mouse plays hopscotch! 🐭 (Blender 3D Fan Art)', youtubeId: 'V8B-Xi30UNE', duration: '0:27' },
+        { title: 'I Created a Flawless 3D Son Goku in Blender! 🐉🔥', youtubeId: 'jxRcCvh6YrU', duration: '0:22' },
+        { title: 'Papa Smurf in Blender 💙 (Unofficial Fan Art)', youtubeId: 'ayQUsl99f4s', duration: '0:32' },
+        { title: 'THE SMURFETTE 3D! 💙 (Unofficial Fan Art)', youtubeId: 'KxJc_VXPL5Q', duration: '0:22' },
+        { title: 'Goldorak 3D Animation Breakdown – Built in Blender 🚀', youtubeId: 'B6S3_sWtMjE', duration: '0:21' },
       ],
     },
     {
@@ -57,9 +69,12 @@ export class YoutubeComponent {
       label: 'Python',
       icon: 'bi-filetype-py',
       videos: [
-        { title: 'Python pour les designers', description: 'Automatiser des petites tâches répétitives avec quelques scripts simples.' },
-        { title: 'Générer des visuels avec le code', description: 'Explorer les formes et les couleurs en générant des images par programme.' },
-        { title: 'Petit outil, grande aide', description: 'Un script maison pour renommer et organiser des fichiers en un clic.' },
+        { title: 'LeetCode 11 – Container With Most Water in Python 🐍 | Brute Force vs Two Pointers', youtubeId: 'j0qZM-Bwn1U', duration: '7:27' },
+        { title: 'LeetCode 54 – Spiral Matrix in Python 🐍 | Naive & Recursive Solutions Explained', youtubeId: 'nIMojkh1NGs', duration: '11:38' },
+        { title: 'Codewars Python Challenge – Is It a Triangular Number? 🔺 | Two Solutions Explained', youtubeId: '6Q-whnJHf6M', duration: '12:46' },
+        { title: 'LeetCode 238 🐍 Product of Array Except Self | O(n²) to O(n) Explained', youtubeId: 'od28sLvhdU8', duration: '9:02' },
+        { title: '🐍 Python Recursion Explained | Factorial, Fibonacci & Memoization', youtubeId: 'HT8-wrJA-c4', duration: '11:40' },
+        { title: '🐍 Python File Handling Explained | Read, Write, Append & File Modes', youtubeId: 'HYpWjBQZpp8', duration: '5:50' },
       ],
     },
     {
@@ -67,21 +82,38 @@ export class YoutubeComponent {
       label: 'Angular',
       icon: 'bi-filetype-js',
       videos: [
-        { title: 'Mon portfolio en Angular', description: 'Comment ce site est construit : composants standalone, signaux et Design System.' },
-        { title: 'Design System maison', description: 'Boutons, cartes et tokens : unifier l\'interface pas à pas.' },
-        { title: 'Astuces Angular du quotidien', description: 'Petites techniques qui changent la vie au quotidien en développement front-end.' },
+        { title: 'Angular Input & Output Explained 🐵 | Parent-Child Component Communication (Modern Angular)', youtubeId: 'lHyRi7yFY2A', duration: '13:07' },
+        { title: '🚀 Discover Angular Signals and understand how reactivity works in modern Angular!', youtubeId: '1VS5LLdWwuQ', duration: '9:17' },
+        { title: 'Angular 21 Tutorial 🧮 | Build a Calculator App (Signals + SCSS + Bootstrap)', youtubeId: 'DnjfBaTWTqY', duration: '57:56' },
+        { title: 'Mastering Material Angular Design: Exploring Dark Mode and Light Mode with Striking Palettes', youtubeId: 'Yn8HfQX3CQg', duration: '45:20' },
+        { title: 'Tutorial - How to use Bootstrap 5 with Angular (Part II)', youtubeId: '2soGAriwIy8', duration: '37:12' },
+        { title: 'Tutorial - How to use Bootstrap 5 with Angular', youtubeId: 'TeoyxWxg3Ak', duration: '27:09' },
       ],
     },
   ];
 
   protected selectTab(index: number): void {
     this.selectedTab.set(index);
+    // Refermer le lecteur embeddé éventuel de l'onglet précédent.
+    this.playingId.set(null);
   }
 
-  /** URL d'intégration YouTube (iframe) — nulle tant que youtubeId est vide. */
+  /** Clic sur la miniature : la vidéo démarre en embeddé dans la vignette. */
+  protected play(video: ChannelVideo): void {
+    if (video.youtubeId) {
+      this.playingId.set(video.youtubeId);
+    }
+  }
+
+  /** Miniature d'origine de la vidéo sur la chaîne (hq720). */
+  protected thumbUrl(video: ChannelVideo): string {
+    return video.youtubeId ? `https://i.ytimg.com/vi/${video.youtubeId}/hq720.jpg` : '';
+  }
+
+  /** URL d'intégration YouTube (iframe), lecture automatique après clic. */
   protected embedUrl(video: ChannelVideo): SafeResourceUrl | null {
     return video.youtubeId
-      ? this.sanitizer.bypassSecurityTrustResourceUrl(`https://www.youtube.com/embed/${video.youtubeId}`)
+      ? this.sanitizer.bypassSecurityTrustResourceUrl(`https://www.youtube.com/embed/${video.youtubeId}?rel=0&autoplay=1`)
       : null;
   }
 

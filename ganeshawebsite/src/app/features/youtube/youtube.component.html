@@ -26,14 +26,28 @@
         @for (video of tab.videos; track video.title) {
           <article class="channel-card">
             <div class="channel-thumb">
-              @if (video.youtubeId) {
+              @if (video.youtubeId && playingId() === video.youtubeId) {
+                <!-- Lecture embeddée dans la vignette, après clic sur la miniature -->
                 <iframe
                   [src]="embedUrl(video)"
                   [title]="video.title"
-                  loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowfullscreen
                 ></iframe>
+              } @else if (video.youtubeId) {
+                <!-- Miniature d'origine YouTube ; clic = lecture embeddée sur place -->
+                <button
+                  type="button"
+                  class="channel-thumb-btn"
+                  (click)="play(video)"
+                  [attr.aria-label]="('CHANNEL.watch' | translate) + ' : ' + video.title"
+                >
+                  <img [src]="thumbUrl(video)" alt="" loading="lazy" decoding="async">
+                  <span class="channel-play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+                  @if (video.duration) {
+                    <span class="channel-duration" aria-hidden="true">{{ video.duration }}</span>
+                  }
+                </button>
               } @else {
                 <div class="channel-thumb-placeholder" aria-hidden="true">
                   <i class="bi bi-play-circle"></i>
@@ -43,7 +57,6 @@
             </div>
             <div class="channel-card-body">
               <h3>{{ video.title }}</h3>
-              <p>{{ video.description }}</p>
               <a class="channel-watch" [href]="watchUrl(video)" target="_blank" rel="noopener noreferrer">
                 <i class="bi bi-youtube" aria-hidden="true"></i>
                 {{ 'CHANNEL.watch' | translate }}
