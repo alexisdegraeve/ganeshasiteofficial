@@ -1,10 +1,10 @@
 <div class="container py-4">
     <app-page-header [title]="'MENU.contact'" [back]="'/artist'"></app-page-header>
 
-    <div class="card contact-card">
-        <!-- Panneau gauche : pomme Magritte en aplat, portrait et citation -->
+    <div class="contact-card">
+        <!-- Gauche : pomme Magritte flottant sur le ciel, sans cadre, + citation -->
         <aside class="contact-aside">
-            <div class="apple-mask" aria-hidden="true"></div>
+            <div class="apple-shadow" aria-hidden="true"><div class="apple-mask"></div></div>
             <blockquote class="quote mb-0 flex-column">
                 <p [innerHTML]="('CONTACT.citation' | translate)"></p>
                 <cite>— {{ 'CONTACT.magritte' | translate }}</cite>
@@ -75,7 +75,7 @@
                 </div>
 
                 <div class="contact-submit-row">
-                    <app-button type="submit" variant="primary" class="contact-submit" [disabled]="contactForm.invalid">
+                    <app-button type="submit" variant="primary" class="contact-submit">
                         <span [innerHTML]="('CONTACT.send' | translate)"></span>
                     </app-button>
                 </div>

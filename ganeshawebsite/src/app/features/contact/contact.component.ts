@@ -61,6 +61,10 @@ export class ContactComponent {
         // Remplacez l'appel par HttpClient.post() pour envoyer les donnÃ©es
         this.sendContactForm();
       }, 1000);
+    } else {
+      // Le bouton reste toujours actif (aucun état grisé) : au clic sur
+      // un formulaire incomplet, afficher les erreurs des champs.
+      this.contactForm.markAllAsTouched();
     }
   }
 
