@@ -168,7 +168,7 @@
         "charsleft": "tekens over"
     },
     "THREE_LIVE": {
-        "desc": "Drie 3D-objecten om te verkennen: sleep om 360° te draaien.",
+        "desc": "Sleep om de modellen in 360° te verkennen. Sangoku en de parfumflessen werden door mijzelf gemodelleerd in Blender.",
         "loading": "Model laden…",
         "error": "Het model kon niet worden geladen.",
         "prev": "Vorige",

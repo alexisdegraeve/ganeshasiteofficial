@@ -168,7 +168,7 @@
         "charsleft": "characters remaining"
     },
     "THREE_LIVE": {
-        "desc": "Three 3D objects to explore: drag to spin them 360°.",
+        "desc": "Drag to explore the models in 360°. Sangoku and the perfume bottles were modeled by me in Blender.",
         "loading": "Loading model…",
         "error": "The model could not be loaded.",
         "prev": "Previous",
