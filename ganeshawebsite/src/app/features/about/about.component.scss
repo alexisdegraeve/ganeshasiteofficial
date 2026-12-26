@@ -1,125 +1,9 @@
-.card-info {
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-    gap: var(--ux-space-3);
-    p {
-        flex-grow: 1;
-        margin: 0;
-        font-size: var(--ux-font-size-sm);
-        line-height: var(--ux-line-height-relaxed);
-        color: color-mix(in srgb, var(--ux-color-white) 86%, transparent);
-    }
-}
-
-// Logos des cartes : petits et sobres, comme les icônes des autres pages.
-.unamur,
-.chatbot {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: var(--ux-space-5);
-    border-radius: var(--ux-radius-md);
-    overflow: hidden;
-}
-
-.unamur {
-    background-color: var(--ux-color-white);
-    img {
-        width: min(100%, 13rem);
-        height: auto;
-        object-fit: contain;
-    }
-}
-
-.chatbot {
-    background-color: color-mix(in srgb, var(--ux-color-surface-dark) 70%, var(--ux-color-black));
-    padding: 0;
-    img {
-        width: 100%;
-        display: block;
-        object-fit: cover;
-        object-position: center top;
-    }
-}
-
-.card-header {
-    padding: 0;
-    background: transparent;
-    border-bottom: 0;
-}
-
-.vignette-card {
-    display: flex;
-    flex-direction: column;
-    gap: var(--ux-space-3);
-    padding: var(--ux-space-3);
-    border-radius: var(--ux-radius-md);
-    background: color-mix(in srgb, var(--ux-color-white) 4%, transparent);
-    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
-}
-
-.vignette-body {
-    display: flex;
-    flex-direction: column;
-    gap: var(--ux-space-2);
-    flex-grow: 1;
-}
-
-.vignette-title {
-    margin: 0;
-    font-size: var(--ux-font-size-md);
-    line-height: var(--ux-line-height-tight);
-    font-weight: var(--ux-font-weight-semibold);
-    color: var(--ux-color-white);
-}
-
-.vignette-text {
-    margin: 0;
-    font-size: var(--ux-font-size-sm);
-    line-height: var(--ux-line-height-relaxed);
-    color: color-mix(in srgb, var(--ux-color-white) 84%, transparent);
-    flex-grow: 1;
-}
-
-.vignette-link {
-    align-self: flex-start;
-    margin-top: auto;
-}
-
-.circle-icon {
-    font-size: var(--ux-font-size-h3);
-    line-height: 1;
-    color: var(--ux-color-link-on-dark);
-}
-
-// Le CTA contact ne doit pas être écrasé au centre par la règle globale.
-.about-cta {
-    margin-inline: 0;
-    flex-shrink: 0;
-}
-
-.img-fluid {
-    max-width: 100%;
-    height: auto;
-}
-
-.text-warning {
-    font-size: var(--ux-font-size-sm);
-}
-
-.portrait {
-    border-radius: var(--ux-radius-md);
-    height: var(--ux-space-8);
-    width: min(100%, 16rem);
-    object-fit: cover;
-    object-position: 0 35%;
-}
-
-.placeholder {
-    height: var(--ux-space-8);
-    width: min(100%, 16rem);
+// Page About — cohérente avec Artiste / Portfolio (fond bleu nuit global).
+:host {
+    display: block;
+    --page-heading-color: var(--ux-color-white);
+    --page-heading-shadow: 0 2px 6px color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent);
+    padding-bottom: var(--ux-border-width-thin);
 }
 
 .general-container {
@@ -127,7 +11,7 @@
     display: block;
 }
 
-// Pipe centrée : la scène fait la largeur de la pipe (20rem), centrée dans la page.
+// Pipe blanche (Magritte) + ombre douce, centrée.
 .pipe-scene {
     position: relative;
     width: min(20rem, 90%);
@@ -141,18 +25,17 @@
     -webkit-mask: url('/assets/pipe.png') no-repeat center;
     mask-size: 20rem;
     -webkit-mask-size: 20rem;
-    background: linear-gradient( 180deg, #f8fafc 0%, #cbd5e1 65%, #94a3b8 100%);
+    background: linear-gradient(
+        180deg,
+        var(--ux-color-white) 0%,
+        color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-muted)) 65%,
+        color-mix(in srgb, var(--ux-color-white) 62%, var(--ux-color-muted)) 100%
+    );
     transform: scale(-1, 1);
     filter: drop-shadow(0 0 0.75rem color-mix(in srgb, var(--ux-color-white) 25%, transparent));
 }
 
-.pipe-word {
-    color: #e2e8f0;
-}
-
-// La fumée part du foyer de la pipe : après le flip scale(-1, 1), le foyer
-// (à droite sur l'image source) se retrouve à ~19 % depuis la gauche, et son
-// ouverture à ~26 % depuis le haut de la scène (image centrée dans les 15rem).
+// Fumée alignée sur le foyer de la pipe (après flip horizontal).
 .smoke-container {
     position: absolute;
     left: 19%;
@@ -209,27 +92,26 @@
     }
 }
 
-.smoke:nth-child(1) {
-    animation-delay: 0s;
-}
-
-.smoke:nth-child(2) {
-    animation-delay: 1s;
-}
-
-.smoke:nth-child(3) {
-    animation-delay: 2s;
-}
-
-.smoke:nth-child(4) {
-    animation-delay: 3s;
-}
+.smoke:nth-child(1) { animation-delay: 0s; }
+.smoke:nth-child(2) { animation-delay: 1s; }
+.smoke:nth-child(3) { animation-delay: 2s; }
+.smoke:nth-child(4) { animation-delay: 3s; }
 
 .quote {
     margin-top: var(--ux-space-5);
+    color: var(--ux-color-white);
+    text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
+
+    cite {
+        color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    }
 }
 
-// « une pipe » dans la citation : même brun que la pipe ci-dessus (token partagé).
+// « une pipe » dans la citation : lisible sur fond nuit.
+.pipe-word {
+    color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+}
+
 .avatar-alexis {
     object-fit: cover;
     width: calc(var(--ux-space-8) + var(--ux-space-6));
@@ -239,37 +121,51 @@
     filter: grayscale(100%);
 }
 
-.timeline-card {
-    border-radius: var(--ux-radius-md); // retire l'effet "coupé à gauche"
-    box-shadow: var(--ux-shadow-none);
-}
-
-.timeline-line {
-    width: var(--ux-space-1);
-    background: color-mix(in srgb, var(--ux-color-sun) 55%, var(--ux-color-white));
-    border-radius: var(--ux-radius-pill);
+.middle-content {
+    margin-bottom: var(--ux-space-7);
 }
 
 .info-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--ux-space-2);
+
     h3 {
+        margin: 0;
+        font-size: var(--ux-font-size-h3);
+        line-height: var(--ux-line-height-tight);
+        font-weight: var(--ux-font-weight-semibold);
         color: var(--ux-color-white);
         text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
     }
+
     p {
+        margin: 0;
+        text-align: left;
+        font-size: var(--ux-font-size-sm);
+        line-height: var(--ux-line-height-relaxed);
         color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
+
     a,
-    .text-warning {
-        color: #cbd5e1;
+    .text-warning,
+    .text-info,
+    .text-muted {
+        color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    }
+
+    a:hover {
+        color: var(--ux-color-white);
     }
 }
 
-// Cartes opaques comme Artiste / Études de cas : un seul langage visuel.
+// Cartes alignées sur Portfolio : fond sombre, bordure fine translucide, coins uniformes.
 .card {
-    background: color-mix(in srgb, var(--ux-color-surface-dark) 92%, transparent);
+    background: var(--ux-color-surface-dark);
+    box-shadow: var(--ux-shadow-none);
     border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
     border-radius: var(--ux-radius-md);
-    box-shadow: var(--ux-shadow-none);
     overflow: hidden;
 }
 
@@ -283,16 +179,103 @@
     font-weight: var(--ux-font-weight-semibold);
 }
 
-.artist-body {
-    gap: var(--ux-space-3);
-    .card-title {
-        margin: 0;
-        font-size: var(--ux-font-size-md);
+.timeline-card {
+    border-radius: var(--ux-radius-md);
+    box-shadow: var(--ux-shadow-none);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+}
+
+.timeline-line {
+    width: var(--ux-space-1);
+    background: color-mix(in srgb, var(--ux-color-sun) 55%, var(--ux-color-white));
+    border-radius: var(--ux-radius-pill);
+    flex-shrink: 0;
+}
+
+.about-cta {
+    margin-inline: 0;
+    flex-shrink: 0;
+}
+
+// Vignettes Université.
+.unamur,
+.chatbot {
+    width: 100%;
+    min-height: 9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--ux-space-5);
+    border-radius: var(--ux-radius-md);
+    overflow: hidden;
+}
+
+.unamur {
+    background-color: var(--ux-color-white);
+
+    img {
+        width: min(100%, 13rem);
+        height: auto;
+        max-height: 4.5rem;
+        object-fit: contain;
     }
 }
 
-.middle-content {
-    margin-bottom: var(--ux-space-7);
+.chatbot {
+    background-color: color-mix(in srgb, var(--ux-color-surface-dark) 70%, var(--ux-color-black));
+    padding: 0;
+
+    img {
+        width: 100%;
+        height: 9rem;
+        display: block;
+        object-fit: cover;
+        object-position: center top;
+    }
+}
+
+.vignette-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ux-space-3);
+    padding: var(--ux-space-3);
+    border-radius: var(--ux-radius-md);
+    background: color-mix(in srgb, var(--ux-color-white) 4%, transparent);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+}
+
+.vignette-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ux-space-2);
+    flex-grow: 1;
+}
+
+.vignette-title {
+    margin: 0;
+    font-size: var(--ux-font-size-md);
+    line-height: var(--ux-line-height-tight);
+    font-weight: var(--ux-font-weight-semibold);
+    color: var(--ux-color-white);
+}
+
+.vignette-text {
+    margin: 0;
+    font-size: var(--ux-font-size-sm);
+    line-height: var(--ux-line-height-relaxed);
+    color: color-mix(in srgb, var(--ux-color-white) 84%, transparent);
+    flex-grow: 1;
+}
+
+.vignette-link {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.circle-icon {
+    font-size: var(--ux-font-size-h3);
+    line-height: 1;
+    color: var(--ux-color-link-on-dark);
 }
 
 @media (max-width: 768px) {
@@ -300,53 +283,25 @@
         width: var(--ux-space-1);
         margin-right: auto;
     }
-    .middle-content {
-        .row {
-            justify-content: center;
-        }
+
+    .middle-content .row {
+        justify-content: center;
     }
+
     .info-top {
         align-items: center;
+
         p {
             text-align: center;
         }
     }
+
     .unamur,
     .chatbot {
         min-height: calc(var(--ux-space-8) + var(--ux-space-5));
     }
+
     .card-body {
         padding: var(--ux-space-4);
-    }
-}
-
-// Fond bleu ciel uniforme sur toute la page (la banniere pipe s'y fond) ;
-// textes directs en encre/bleu profond, cartes sombres inchangees.
-:host {
-    display: block;
-    // background: var(--ux-color-sky);
-    --page-heading-color: var(--ux-color-white);
-    --page-heading-shadow: 0 2px 6px color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent);
-    padding-bottom: var(--ux-border-width-thin);
-}
-
-// .quote {
-//     color: var(--ux-color-white);
-//     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
-//     cite {
-//         color: var(--ux-color-sky-deep);
-//     }
-// }
-.info-top {
-    h3 {
-        color: var(--ux-color-white);
-        text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
-    }
-    p {
-        color: color-mix(in srgb, var(--ux-color-ink) 82%, transparent);
-    }
-    a,
-    .text-warning {
-        color: var(--ux-color-sky-deep);
     }
 }
