@@ -49,7 +49,7 @@
         "skill-3": "<strong>Design 2D & 3D</strong> : Création de logos, modélisation 3D et expériences visuelles immersives avec <strong>3ds Max</strong>.",
         "skill-4": "<strong>Développement Front-End</strong> : Expertise en <strong>Angular, React.js, Vue.js, TypeScript, SCSS, SASS</strong>.",
         "skill-5": "<strong>UI Responsive & Animée</strong> : Garantir des interactions fluides et des performances sans faille sur tous les appareils.",
-        "expert-last": "Je détiens un <strong>Master en Informatique</strong> de l'<a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>Université de Namur</strong></a> (avec distinction), combinant expertise technique et une compréhension approfondie du design.<br/><br/> L'un de mes projets les plus passionnants a été de développer un <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot pour un escape game</a></strong> dans le cadre de mon mémoire de Master — démontrant ma capacité à allier <strong>design</strong> et <strong>technologie</strong> pour créer des expériences numériques captivantes.",
+        "expert-last": "Je suis titulaire d’un <strong>Master en Informatique</strong> de l’<a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>Université de Namur</strong></a> (avec distinction).<br><br>Pour mon mémoire, j’ai conçu un <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot pour un escape game</a></strong> — un projet qui allie <strong>design</strong> et <strong>technologie</strong>.",
         "music": "Je suis passionné par la musique et je joue du piano depuis l'âge de 10 ans. En tant que chanteur, j'ai la chance d'être coaché par <strong>Aurore Sorce</strong>, une artiste talentueuse qui a excellé au conservatoire et me guide de près dans mon parcours vocal.<br/><br/> J'aime interpréter des reprises d'artistes comme <strong>Lana Del Rey</strong>, <strong>Lady Gaga</strong> et <strong>Céline Dion</strong>, en alliant émotion et créativité à chaque note.<br/><br/> Vous pouvez retrouver certaines de mes reprises sur <strong>Instagram</strong> et <strong>YouTube</strong>. Consultez le lien dans le pied de page !",
         "aboutme": "Vous êtes curieux de savoir qui je suis ? Découvrez mon parcours, les langues que je parle et ma passion pour la musique à travers le piano et le chant. Plongez plus profondément dans ce qui me motive et comment cela influence mon travail et ma créativité.",
         "writetome": "N'hésitez pas à me contacter pour des opportunités de collaboration ou pour toute question. Je suis toujours ouvert à discuter de nouveaux projets et à partager des idées. Créons quelque chose d'incroyable ensemble !",
@@ -66,82 +66,58 @@
         "title-human": "Empathie",
         "resume-human": "Prendre soin des humains, des animaux et de la planète — au quotidien.",
         "human-1": "L’empathie commence souvent par des gestes simples. 😊<br /><br />Un sourire, une écoute attentive ou une aide discrète peuvent illuminer la journée de quelqu’un.<br />Dans un monde marqué par les inégalités, chaque action, même modeste, contribue à construire une société plus solidaire.",
-
         "human-2": "De nombreuses associations œuvrent chaque jour pour soutenir les personnes les plus vulnérables.<br />Faire un don, même minime, peut avoir un réel impact :<ul><li><a href='https://act.unicef.be/' target='_blank' class='text-warning text-decoration-none'>UNICEF</a> — Défense des droits de l’enfant.</li><li><a href='https://www.sos-villages-enfants.be/' target='_blank' class='text-warning text-decoration-none'>SOS Villages d’Enfants</a> — Protection et accompagnement des enfants vulnérables.</li><li><a href='https://www.croix-rouge.be/' target='_blank' class='text-warning text-decoration-none'>Croix-Rouge</a> — Aide humanitaire et actions de solidarité.</li></ul>",
-
         "human-3": "Cette attention portée aux autres s’étend aussi aux animaux. 🐾<br /><br />La cause animale me tient particulièrement à cœur. Chaque jour, des associations et bénévoles se battent pour offrir une seconde chance aux animaux abandonnés. Leur engagement est admirable, mais la surpopulation reste un défi majeur.",
-
         "human-4": "La stérilisation est l’une des solutions essentielles pour limiter la prolifération des chats errants et réduire la souffrance animale.<br />Il est également important de repenser certaines pratiques, comme l’utilisation de chevaux pour les balades touristiques, alors que des alternatives motorisées existent.",
-
         "human-5": "Les animaux sont des êtres sensibles. Ils ressentent la peur, la douleur et méritent notre respect.<br />À titre personnel, je partage mon quotidien avec deux chats adoptés, Batman et Lisa, qui m’apportent énormément de bonheur.<br /><br />Je recommande également le film <i>Flow</i>, une œuvre sans paroles mais profondément émouvante, qui illustre avec poésie la sensibilité animale.",
-
         "human-6": "Notre planète aussi a besoin d’attention. 🌍<br />De simples gestes peuvent faire une réelle différence :<ul><li>Respecter la nature et ne pas y laisser de déchets.</li><li>Limiter le gaspillage d’eau et d’énergie.</li><li>Réduire le gaspillage alimentaire.</li></ul>Agir avec bienveillance envers les autres, les animaux et l’environnement, c’est participer à un avenir plus équilibré.<br /><br />❤️ Merci pour ces petits gestes qui, mis bout à bout, peuvent changer le monde.",
-
         "human-7": "Pour en savoir plus sur la surpopulation féline et les actions menées par GAIA : <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' class='text-warning text-decoration-none'><strong>Campagne GAIA</strong></a>",
         "human-title-humans": "Humains",
         "human-title-animals": "Animaux",
         "human-title-planet": "Planète",
-        "human-block-humans": "L’empathie commence par des gestes simples et concrets\u202f: écouter attentivement, être présent, aider quand c’est possible. Des associations comme <a href='https://act.unicef.be/' target='_blank' rel='noopener noreferrer'>UNICEF</a>, <a href='https://www.sos-villages-enfants.be/' target='_blank' rel='noopener noreferrer'>SOS Villages d’Enfants</a> et <a href='https://www.croix-rouge.be/' target='_blank' rel='noopener noreferrer'>la Croix-Rouge</a> transforment ces gestes en aide durable.",
-        "human-block-animals": "Les animaux aussi ressentent la peur et la douleur et méritent notre respect\u202f: la stérilisation des chats errants et les alternatives motorisées aux balades touristiques y contribuent. Batman et Lisa, mes deux chats adoptés, et le film <i>Flow</i> — un portrait sans paroles de notre lien au vivant — me le rappellent chaque jour\u202f; la <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' rel='noopener noreferrer'>campagne GAIA</a> agit dans ce sens.",
+        "human-block-humans": "L’empathie commence par des gestes simples et concrets : écouter attentivement, être présent, aider quand c’est possible. Des associations comme <a href='https://act.unicef.be/' target='_blank' rel='noopener noreferrer'>UNICEF</a>, <a href='https://www.sos-villages-enfants.be/' target='_blank' rel='noopener noreferrer'>SOS Villages d’Enfants</a> et <a href='https://www.croix-rouge.be/' target='_blank' rel='noopener noreferrer'>la Croix-Rouge</a> transforment ces gestes en aide durable.",
+        "human-block-animals": "Les animaux aussi ressentent la peur et la douleur et méritent notre respect : la stérilisation des chats errants et les alternatives motorisées aux balades touristiques y contribuent. Batman et Lisa, mes deux chats adoptés, et le film <i>Flow</i> — un portrait sans paroles de notre lien au vivant — me le rappellent chaque jour ; la <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' rel='noopener noreferrer'>campagne GAIA</a> agit dans ce sens.",
         "human-block-planet": "Respecter la nature, c’est ne rien laisser derrière soi et ramener ses déchets. C’est aussi utiliser moins d’eau et d’énergie au quotidien et éviter le gaspillage alimentaire.",
-        "citation-human": "Ceci n’est pas un humain\u202f!",
+        "citation-human": "Ceci n’est pas un humain !",
         "resume-contact": "N'hésitez pas à me contacter pour collaborer ou poser vos questions. Créons quelque chose d’incroyable ensemble !"
     },
     "PORTFOLIO": {
         "citation": "La simplicité est le principe de l'art.",
-
         "title-workshop-draw": "Dessin",
         "desc-workshop-draw": "Dessins à la main démontrant des proportions précises, une créativité artistique et une attention aux détails.",
-
         "title-brand-guidelines": "Brand Guidelines",
         "desc-brand-guidelines": "Présentation de mon identité visuelle : logo, couleurs, typographies et principes graphiques pour garantir cohérence et impact visuel.",
-
         "title-workshop-figma": "Figma ",
         "desc-workshop-figma": "Maquettes interactives, pages web, logos et systèmes de design réalisés avec Figma, alliant créativité et précision.",
-
         "title-workshop-photoshop": "Création Numérique",
         "desc-workshop-photoshop": "Créations graphiques issues de mes sessions de formation, alliant technique et créativité.",
-
         "title-workshop-indesign": "Publications ",
         "desc-workshop-indesign": "Création d’un magazine de 4 pages, d’un flyer et d’une affiche — alliant technique et créativité.",
-
         "title-workshop-illustrator": "Adobe Illustrator ",
         "title-digital-draw": "Illustrations Vectorielles",
         "desc-workshop-illustrator": "Création d’icônes et de dessins vectoriels — un mélange de compétence technique et de créativité.",
-
         "title-games": "Games",
         "desc-games": "En tant que designer et développeur, je crée des jeux interactifs avec un design soigné, responsives sur tous les appareils. Technologies: Angular et ReactJS pour garantir des performances élevées et une expérience fluide.",
-
         "title-architecture": "Architecture",
         "desc-architecture": "Découvrez nos magnifiques projets architecturaux.",
-
         "title-businesscards": "Cartes de visite",
         "desc-businesscards": "Concevez des cartes de visite professionnelles.",
-
         "title-marcovigna": "Marco Vigna",
         "desc-marcovigna": "Site web pour Marco Vigna.",
-
         "title-expensemanagement": "Gestion des dépenses",
         "desc-expensemanagement": "Outil de gestion des dépenses pour Marco Vigna.",
-
         "title-promockup": "Mockup professionnel",
         "desc-promockup": "Trouvez des mockups professionnels pour vos projets.",
-
         "title-3D": "3D",
         "desc-3D": "Modélisation 3D, éclairage et texturage avec Blender et 3ds Max.",
-
         "title-logodesign": "Création de logos",
         "desc-logodesign": "Conception de logos créatifs pour votre marque.",
-
         "title-mockups": "Mockups",
         "desc-mockups": "Mockups Haute fidélité.",
-
         "title-uxcases": "Études de cas UX",
         "desc-uxcases": "Plongez dans mes études de cas UX – chaque projet présente le défi, l’analyse, le processus de conception et les décisions UX qui m’ont permis de créer des solutions centrées utilisateur.",
-
         "title-ganeshalearning": "Ganesha Learning",
         "desc-ganeshalearning": "🎓 Des tutos qui donnent envie d'apprendre : <span class='tuto-angular'>Angular 22</span> expliqué simplement, <span class='tuto-blender'>Blender</span> pas à pas, <span class='tuto-python'>Python</span> sans prise de tête et <span class='tuto-fr'>cours de français</span> clairs et joyeux. À vos marques… apprenez !",
-
         "btn-visit": "Visiter",
         "btn-explore": "Explore",
         "btn-download": "Télécharger",
@@ -243,7 +219,6 @@
         "resume-youtube": "Abonnez-vous à ma chaîne YouTube pour voir mes dernières reprises musicales et performances vocales.",
         "insta": "Instagram @alexisdegraeve",
         "resume-insta": "Découvrez mes covers sur Instagram, dont Frozen de Madonna, Summertime Sadness de Lana Del Rey et Big Big World d'Emilia."
-
     },
     "DESIGNER": {
         "title-unamur": "Université de Namur",
@@ -254,44 +229,32 @@
     "WORKSHOP": {
         "alt-mirror-shadow-technique": "Technique du miroir et ombres artificielles",
         "comment-mirror-shadow-technique": "Création de reflets et d’ombres sur 7 vignettes colorisées selon les teintes de l’arc-en-ciel.",
-
         "alt-ninja-polaroid": "Ninja sur polaroïd",
         "comment-ninja-polaroid": "Effets de reliefs et brosses personnalisées pour une composition dynamique en style polaroïd.",
-
         "alt-pattern-explosion": "Explosion de carrés",
         "comment-pattern-explosion": "Création d’un motif à base de carrés éclatés et utilisation de grilles répétées grâce à la définition de motif.",
-
         "alt-eye-enhancement": "Amélioration des yeux",
         "comment-eye-enhancement": "Utilisation de Liquify pour changer le style et du Healing Brush Tool pour réduire les taches de rousseur.",
-
         "alt-object-selection-mirror": "Outil de sélection d'objet & Effet miroir",
         "comment-object-selection-mirror": "Application de l'outil de sélection d'objet et utilisation d'un masque de fusion pour l'effet miroir sur la commande.",
-
         "alt-color-overlay-destruction": "Incrustation de couleur et destruction du texte",
         "comment-color-overlay-destruction": "Utilisation de l'incrustation de couleur via un masque de fusion et perspective pour l'effet de destruction du texte.",
         "alt-clone-tool-photoshop": "Outil Tampon avec Photoshop",
         "comment-clone-tool-photoshop": "Utilisation de l’outil Tampon pour corriger ou dupliquer des éléments de l’image.",
-
         "alt-animal-relief-mask-shadow": "Animal en relief grâce au détourage et masque avec ombrage",
         "comment-animal-relief-mask-shadow": "Détourage précis de l’animal et ajout d’un masque avec ombre pour effet de relief.",
-
         "alt-bw-color-cover": "Réalisation d’une couverture couleur et noir & blanc",
         "comment-bw-color-cover": "Création graphique combinant des zones en couleur et d'autres en noir & blanc pour un effet artistique.",
-
         "alt-water-text-effect": "Effet de texte sur l'eau",
         "comment-water-text-effect": "Ajout d’un effet de texte intégré à la surface de l’eau avec reflet et ondulation.",
         "alt-dancer-mask": "Masque de fusion avec des danseurs",
         "comment-dancer-mask": "Utilisation d’un masque de fusion pour intégrer plusieurs danseurs avec un effet visuel dynamique.",
-
         "alt-white-tiger-livingroom": "Salon avec tigre blanc en relief",
         "comment-white-tiger-livingroom": "Ajout d’un masque de fusion et d’ombres pour faire ressortir un tigre blanc dans un salon.",
-
         "alt-people-perspective-correction": "Masque de fusion avec une personne (redressement de photo)",
         "comment-people-perspective-correction": "Application d’un masque de fusion et correction de perspective sur une photo personnelle.",
-
         "alt-panorama-composition": "Panorama et composition avec redressement de photos",
         "comment-panorama-composition": "Création d’un panorama à partir de plusieurs photos, avec redressement et ciel généré artificiellement.",
-
         "alt-frame-ai-mask": "Masque de fusion avec des cadres et génération IA",
         "comment-frame-ai-mask": "Intégration d’images dans des cadres avec masque de fusion et génération de chats via IA."
     },
@@ -305,7 +268,6 @@
     },
     "INDESIGN": {
         "quote-vogue": "'Vogue', c’est le meilleur de tout ce que la mode peut offrir, et je pense que nous montrons la voie. Nous sommes, vous savez, une petite amie glamour.",
-
         "alt-poster-games": "Festival de Jeux Vidéo (Poster)",
         "alt-flyer-games": "Festival de Jeux Vidéo (Flyer)",
         "alt-magazine-travel": "Alexis Voyage (Magazine de voyage)",
@@ -317,41 +279,33 @@
     },
     "LEGAL": {
         "title": "Mentions légales & Crédits",
-
         "intro": "Ce site a été conçu et développé à des fins <strong>éducatives et non commerciales</strong>. Tous les contenus présents sont utilisés dans le cadre d’une démarche didactique personnelle.",
-
         "design-title": "🎨 Design & Identité visuelle",
         "design-content": "<ul class='list-unstyled ms-3'><li>Le design du site <strong>Ganesha.ovh</strong> a été entièrement conçu par <strong>Alexis Degraeve</strong>.</li><li>Le logo et l'identité visuelle sont des créations originales protégées. Toute réutilisation nécessite une autorisation préalable.</li><li>Le design du jeu <strong>Ganopoly</strong> est une œuvre originale. Son usage est soumis à mon accord écrit.</li></ul>",
-
         "images-title": "📷 Images & ressources",
         "images-content": "Les images utilisées dans les montages et projets graphiques proviennent du site <a href='https://pixabay.com/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Pixabay</a>, sous licence libre. Retrouvez les détails de la licence ici : <a href='https://pixabay.com/service/license-summary/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Conditions d’utilisation Pixabay</a>.",
         "images-note": "Les montages Photoshop (ex : ninja, paysages, effets spéciaux) ont été réalisés à partir de ces ressources libres. Il n’est pas possible de garantir la traçabilité de chaque image, mais l’usage reste dans le cadre autorisé.",
-
         "inspiration-title": "📌 Inspirations",
         "inspiration-content": "Certaines reproductions dans Adobe Illustrator ont été inspirées de l’univers graphique de <strong>Andrea Minini</strong>, dans un cadre purement pédagogique et sans diffusion commerciale.",
-
         "info-title": "Informations supplémentaires",
         "info-content": "Les jeux tels que <strong>Ganopoly</strong> ou <strong>Gano</strong> sont des créations originales inspirées de concepts connus, mais repensées dans une optique ludique et personnelle. Aucun contenu de ce site n’a de but lucratif."
     },
     "CV": {
         "title": "Qui suis-je ?",
-        "contactinfo": "Intéressé par une collaboration ou mon parcours complet ? N’hésitez pas à me contacter.",
+        "contactinfo": "Envie de collaborer ou d’en savoir plus ? Contactez-moi.",
         "contactButton": "Contactez-moi",
         "downloadinfo": "Téléchargez mon CV pour découvrir mon parcours complet et mes projets.",
         "download": "Télécharger le CV",
-        "presentation": "<strong>Graphiste passionné, UX/UI Designer et Développeur Frontend</strong>, créant des expériences digitales immersives et pixel-perfect. Inspiré par l’univers surréaliste de Magritte, je combine créativité, visuels 2D/3D et expertise technique pour livrer des interfaces claires, accessibles et centrées sur l’utilisateur, avec précision et sens artistique.",
-        "parcours": "Depuis mon enfance, j’explore la créativité digitale — d’un <em>crocodile en BASIC</em> à Paint, l’académie de musique et diverses expériences de design. J’ai commencé ma carrière comme <strong>Graphiste & Web Designer</strong> tout en poursuivant mes études. J’ai obtenu un <strong>Master en Informatique avec distinction</strong>, avant d’évoluer vers <strong>UX/UI Designer et Développeur Frontend</strong>, combinant design, développement et créativité en un ensemble de compétences cohérent.",
+        "presentation": "<strong>Graphiste & UX/UI Designer, Développeur Frontend</strong> — je crée des expériences digitales pixel-perfect. Inspiré par l’univers surréaliste de Magritte, j’allie créativité, visuels 2D/3D et code pour concevoir des interfaces claires et accessibles.",
+        "parcours": "D’un <em>crocodile en BASIC</em> à un <strong>Master en Informatique avec distinction</strong> (UNamur), j’ai évolué de <strong>Graphiste & Web Designer</strong> vers <strong>UX/UI Designer & Développeur Frontend</strong>, en réunissant design, code et créativité.",
         "technologiesTitle": "Compétences clés & Technologies",
         "technologies": [
-            "UX/UI — interfaces centrées utilisateur, interactives et esthétiques",
-            "Prototypage — Figma, Adobe XD, Zeplin, Illustrator",
-            "Design 2D/3D — logos, modélisation 3D, expériences immersives (Blender, 3DS Max)",
-            "Frontend — Angular, ReactJS, Vue.js, TypeScript, SCSS, SASS",
-            "UI responsive — interactions fluides sur tous les appareils",
-            "Design systems & accessibilité — WCAG, cohérence visuelle, prototypage"
+            "UX/UI design & prototypage interactif (Figma, Adobe XD)",
+            "Visuels 2D/3D & identité (Illustrator, Blender, 3DS Max)",
+            "Frontend : Angular, React, Vue.js, TypeScript, SCSS",
+            "Design systems, UI responsive & accessibilité (WCAG)"
         ]
     },
-
     "UX_CASES": {
         "title": "Études de cas UX",
         "desc": "Sélectionnez une étude de cas pour découvrir mon analyse détaillée du processus UX/UI.",
@@ -386,58 +340,39 @@
         },
         "openGameBtn": "Ouvrir le jeu",
         "pageTitle": "Ganesha Sudoku — Étude de cas UX",
-
         "intro": "<p>Analyse UX du jeu interactif <strong class=\"highlight-text\">Ganesha Sudoku</strong>, du concept initial jusqu'à la conception visuelle et l'amélioration de l'expérience utilisateur.</p>",
-
         "tech.title": "Contexte & Motivation",
         "tech.desc": "<p>Après avoir testé plusieurs jeux de Sudoku sur smartphone et observé ce qui fonctionnait ou non en termes d'ergonomie, j'ai voulu relever un <strong class=\"highlight-text\">défi personnel</strong> en créant ma propre version du jeu, tout en explorant les aspects visuels et interactifs.</p>",
-
         "structure.title": "Prototype Fonctionnel",
         "structure.desc": "<p>Avant même de travailler le design, ma priorité a été de rendre le jeu <strong class=\"highlight-text\">fonctionnel</strong> :</p><ul><li>Génération de la grille</li><li>Validation des entrées utilisateur</li><li>Respect des règles du Sudoku</li></ul><p>Cette démarche garantit une base solide avant l’habillage visuel.</p>",
-
         "generation.title": "Logique de génération des grilles",
         "generation.desc": "<p>Pour garantir des grilles toujours <strong class=\"highlight-text\">valables et résolubles</strong>, j’ai utilisé une approche algorithmique connue sous le nom de <strong class=\"highlight-text\">backtracking</strong>. Cette méthode :</p><ul><li>Construit progressivement la grille</li><li>Teste chaque placement de chiffre</li><li>Reviens en arrière dès qu'une contrainte n’est pas respectée</li></ul><p>Ce principe est comparable à un labyrinthe : on avance si le chemin est valide et on recule lorsqu’on rencontre une impasse, assurant ainsi une solution complète sans conflit.</p>",
-
         "uiux.title": "Approche UX/UI",
         "uiux.desc": "<p>Une fois la logique fonctionnelle assurée, j’ai conçu les maquettes dans <strong class=\"highlight-text\">Figma</strong>, en m’inspirant d’une esthétique moderne et intuitive. Des influences visuelles inspirées de <strong class=\"highlight-text\">Squid Game</strong> ont été adaptées pour un rendu à la fois audacieux et clair.</p><p>L’accent a été mis sur :</p><ul><li>La lisibilité des cellules</li><li>La hiérarchie visuelle</li><li>Les retours interactifs lors des actions du joueur</li></ul>",
-
         "methods.title": "Amélioration de l'interaction",
         "methods.desc": "<p>À partir des premiers tests, j’ai ajouté des éléments destinés à renforcer l’expérience :</p><ul><li>Un compteur de chiffres restants</li><li>Une gestion du temps pour l’immersion</li><li>Une section de règles explicatives</li></ul><p>Ces ajouts offrent un meilleur guidage et renforcent l’engagement du joueur.</p>",
-
         "deployment.title": "Responsive & Mobile‑First",
         "deployment.desc": "<p>L’interface a été pensée en <strong class=\"highlight-text\">mobile‑first</strong> pour assurer une expérience fluide sur smartphone, puis adaptée pour desktop tout en conservant une navigation simple et intuitive.</p>",
-
         "responsive.title": "Tests Utilisateurs & Iterations",
         "responsive.desc": "<p>Des amis ont testé le jeu sur différents appareils. Leurs retours m'ont permis :</p><ul><li>De corriger des bugs</li><li>D’ajuster des éléments visuels</li><li>D’améliorer la clarté des interactions</li></ul><p>Ces itérations ont permis une expérience plus agréable et sans friction.</p>"
     },
-
-
     "UX_CASE_GANESHA_BATTLEFIELD": {
         "pageTitle": "Bataille Navale – Étude de cas UX",
-
         "intro": "<p>Analyse UX du jeu interactif <strong class=\"highlight-text\">Bataille Navale</strong>, depuis l’inspiration initiale jusqu’à la conception visuelle et fonctionnelle, avec un focus sur l’identité marine immersive et l’expérience utilisateur.</p>",
-
         "tech.title": "Contexte & Inspirations",
         "tech.desc": "<p>Avant de concevoir l’interface, j’ai étudié plusieurs versions de <strong class=\"highlight-text\">Bataille Navale</strong> sur smartphone pour comprendre comment les joueurs interagissent avec les grilles et ressentent l’action. L’univers visuel s’inspire de l’océan et des sous‑marins, notamment l’effet de zoom et de flou autour du périscope pour renforcer l’immersion.</p>",
-
         "structure.title": "Interactions & Placement des Navires",
         "structure.desc": "<p>L’expérience commence par le placement des navires. Pour éviter toute erreur, l’interface guide l’utilisateur avec des règles claires :</p><ul><li>Les navires ne doivent pas dépasser les bordures de la grille</li><li>Ils ne doivent pas se chevaucher</li><li>Une validation visuelle indique si une placement est valide</li></ul><p>Cette étape UX garantit une prise en main intuitive et sans frustration.</p>",
-
         "generation.title": "Génération de la Grille IA",
         "generation.desc": "<p>Contrairement au Sudoku, la grille de l’ordinateur n’utilise pas de backtracking. L’IA place ses navires en vérifiant les cases adjacentes dans les quatre directions (Nord, Sud, Est, Ouest) pour simuler une logique plus humaine et intelligente, tout en respectant les contraintes de jeu.</p><p>Cela garantit une disposition cohérente sans recouvrement ni sortie de cadre, tout en rendant chaque partie unique.</p>",
-
         "uiux.title": "Approche UI",
         "uiux.desc": "<p>Pour renforcer l’ambiance marine, j’ai incorporé des éléments visuels inspirés de l’univers des sous‑marins : </p><ul><li>Une palette de couleurs bleu profond et turquoise</li><li>Effets de flou autour du périscope pour suggérer le focus et l’exploration</li><li>Transitions et retours visuels renforcent le rythme du jeu</li></ul><p>Cela aide l’utilisateur à ressentir l’environnement tout en gardant une interface claire et lisible.</p>",
-
         "methods.title": "Feedback & Itérations UX",
         "methods.desc": "<p>Lors des premiers tests, j’ai observé comment les joueurs réagissaient aux placements et aux retours visuels. Les retours ont permis d’ajuster les animations, les couleurs d’indication (valide vs invalide), et d’introduire des micro‑interactions plus fluides.</p><p>Ces itérations renforcent l’engagement et aident à réduire les erreurs de placement.</p>",
-
         "deployment.title": "Responsive & Multi‑plateforme",
         "deployment.desc": "<p>L’interface a été pensée pour être pleinement responsive, garantissant une expérience fluide sur mobile et desktop sans perte de lisibilité ou de feedback interactif.</p>",
-
         "testing.title": "Tests Utilisateurs & Améliorations",
         "testing.desc": "<p>Des amis et plusieurs testeurs ont essayé le jeu sur différents appareils. Leurs commentaires ont permis :</p><ul><li>D’améliorer la logique de placement des bateaux</li><li>D’ajuster les zones interactives</li><li>De clarifier le passage d’un état de jeu à l’autre</li></ul><p>Ces retours ont été précieux pour améliorer la clarté et l’ergonomie globale.</p>",
-
         "mockups": {
             "title": "Maquettes & Explorations Visuelles",
             "desc": "Ci‑dessous, quelques étapes visuelles montrant l'évolution du design du jeu Bataille Navale :",
@@ -447,9 +382,6 @@
             "alt4": "Gagné - Écran de victoire après une partie réussie",
             "alt5": "Perdu - Écran de défaite après une partie terminée"
         },
-
         "openGameBtn": "Jouer à Bataille Navale"
     }
-
-
 }

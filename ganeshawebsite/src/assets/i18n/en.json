@@ -49,7 +49,7 @@
         "skill-3": "<strong>2D & 3D Design</strong>: Logo creation, 3D modeling, and immersive visual experiences with <strong>3ds Max</strong>.",
         "skill-4": "<strong>Front-End Development</strong>: Expertise in <strong>Angular, React.js, Vue.js, TypeScript, SCSS, SASS</strong>.",
         "skill-5": "<strong>Responsive & Animated UI</strong>: Ensuring smooth interactions and seamless performance across devices.",
-        "expert-last": "I hold a <strong>Master’s degree in Computer Science</strong> from <a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>the University of Namur</strong></a> (graduated with distinction), combining technical expertise with a deep understanding of design.<br/><br/> One of my most exciting projects was developing a <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot for an escape game</a></strong> as part of my Master’s thesis—demonstrating my ability to merge <strong>design</strong> and <strong>technology</strong> to create engaging digital experiences.",
+        "expert-last": "I hold a <strong>Master’s degree in Computer Science</strong> from <a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>the University of Namur</strong></a> (with distinction).<br><br>For my thesis, I built a <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot for an escape game</a></strong> — merging <strong>design</strong> and <strong>technology</strong> into one engaging experience.",
         "music": "Music is my passion, and I've been playing piano since I was 10. As a singer, I’m lucky to be coached by <strong>Aurore Sorce</strong>, a talented artist who excelled at the conservatory and closely guides me on my vocal journey.<br/><br/> I love performing covers of artists like <strong>Lana Del Rey</strong>, <strong>Lady Gaga</strong>, and <strong>Céline Dion</strong>, bringing emotion and creativity to every note.<br/><br/> You can find some of my covers on <strong>Instagram</strong> and <strong>YouTube</strong>. Check the link in the footer!",
         "aboutme": "Curious about who I am? Explore my journey, the languages I speak, and my passion for music through piano and singing. Dive deeper into what drives me and how it influences both my work and creativity.",
         "writetome": "Feel free to get in touch with me for collaboration opportunities or inquiries. I'm always open to discuss new projects and share ideas. Let's create something amazing together!",
@@ -66,17 +66,11 @@
         "title-human": "Empathy",
         "resume-human": "Caring for people, animals and the planet — in everyday life.",
         "human-1": "Empathy often begins with simple gestures. 😊<br /><br />A smile, attentive listening, or a discreet helping hand can brighten someone’s day.<br />In a world marked by inequality, every action — even a small one — helps build a more supportive society.",
-
         "human-2": "Many organizations work every day to support the most vulnerable people.<br />Making a donation, even a small one, can truly make a difference:<ul><li><a href='https://act.unicef.be/' target='_blank' class='text-warning text-decoration-none'>UNICEF</a> — Defending children’s rights.</li><li><a href='https://www.sos-villages-enfants.be/' target='_blank' class='text-warning text-decoration-none'>SOS Children’s Villages</a> — Protection and care for vulnerable children.</li><li><a href='https://www.croix-rouge.be/' target='_blank' class='text-warning text-decoration-none'>Red Cross</a> — Emergency humanitarian aid and solidarity actions.</li></ul>",
-
         "human-3": "This care for others also extends to animals. 🐾<br /><br />Animal welfare is particularly close to my heart. Every day, associations and volunteers fight to give abandoned animals a second chance. Their commitment is admirable, yet overpopulation remains a major challenge.",
-
         "human-4": "Sterilization is one of the essential solutions to limit the proliferation of stray cats and reduce animal suffering.<br />It is also important to rethink certain practices, such as using horses for tourist rides, when motorized alternatives exist.",
-
         "human-5": "Animals are sensitive beings. They feel fear and pain and deserve our respect.<br />On a personal note, I share my daily life with two adopted cats, Batman and Lisa, who bring me immense joy.<br /><br />I also recommend the film <i>Flow</i>, a wordless yet deeply moving work that poetically illustrates animal sensitivity.",
-
         "human-6": "Our planet also needs our attention. 🌍<br />Simple actions can make a real difference:<ul><li>Respect nature and never leave waste behind.</li><li>Reduce water and energy consumption.</li><li>Limit food waste.</li></ul>Acting with kindness toward others, animals, and the environment helps build a more balanced future.<br /><br />❤️ Thank you for these small gestures which, together, can change the world.",
-
         "human-7": "To learn more about feline overpopulation and GAIA’s initiatives: <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' class='text-warning text-decoration-none'><strong>GAIA Campaign</strong></a>",
         "human-title-humans": "People",
         "human-title-animals": "Animals",
@@ -89,60 +83,41 @@
     },
     "PORTFOLIO": {
         "citation": "Simplicity is the principle of art.",
-
         "title-workshop-draw": "Drawing ",
         "desc-workshop-draw": "Skilled hand drawings showcasing precise proportions, artistic creativity, and attention to detail.",
-
         "title-brand-guidelines": "Charte graphique",
         "desc-brand-guidelines": "Overview of my visual identity: logo, color palette, typography, and graphic principles to ensure consistency and visual impact.",
-
         "title-workshop-figma": "Figma ",
         "desc-workshop-figma": "Interactive mockups, web pages, logos, and design systems crafted with Figma, showcasing both creativity and precision.",
-
         "title-workshop-photoshop": "Digital Creation",
         "desc-workshop-photoshop": "Graphic creations from my training sessions, combining technique and creativity.",
-
         "title-workshop-indesign": "Publications",
         "desc-workshop-indesign": "Created a 4-page magazine, a flyer, and a poster — combining technique and creativity.",
-
         "title-workshop-illustrator": "Adobe Illustrator ",
         "title-digital-draw": "Vector Illustrations",
         "desc-workshop-illustrator": "Created icons and vector illustrations — a blend of technical skill and creativity.",
-
         "title-games": "Games",
         "desc-games": "As a designer and developer, I create interactive games with a focus on design, fully responsive on all devices. Technologies: Angular and ReactJS to ensure high performance and smooth interactivity.",
-
-
         "title-architecture": "Architecture",
         "desc-architecture": "Explore our stunning architecture projects.",
-
         "title-businesscards": "Business Cards",
         "desc-businesscards": "Design professional business cards.",
-
         "title-marcovigna": "Marco Vigna",
         "desc-marcovigna": "Website for Marco Vigna.",
-
         "title-expensemanagement": "Expense Management",
         "desc-expensemanagement": "Expense management tool for Marco Vigna.",
-
         "title-promockup": "Professional Mockup",
         "desc-promockup": "Find professional mockups for your projects.",
-
         "title-3D": "3D",
         "desc-3D": "3D modeling, lighting and texturing using Blender and 3ds Max.",
-
         "title-logodesign": "Logo Design",
         "desc-logodesign": "Creative logo designs for your brand.",
-
         "title-mockups": "Mockups",
         "desc-mockups": "High quality prototypes.",
-
         "title-uxcases": "UX Case Studies",
         "desc-uxcases": "Explore my UX case studies – each project outlines the challenge, research, design process, and UX decisions that guided the creation of user‑centred solutions.",
-
         "title-ganeshalearning": "Ganesha Learning",
         "desc-ganeshalearning": "🎓 Tutorials that make you want to learn: <span class='tuto-angular'>Angular 22</span> made simple, step-by-step <span class='tuto-blender'>Blender</span>, stress-free <span class='tuto-python'>Python</span> and clear, fun <span class='tuto-fr'>French lessons</span>. Ready? Let's learn!",
-
         "btn-visit": "Visit",
         "btn-explore": "Explore",
         "btn-download": "Download",
@@ -254,13 +229,10 @@
     "WORKSHOP": {
         "alt-mirror-shadow-technique": "Mirror and artificial shadow technique",
         "comment-mirror-shadow-technique": "Creating reflections and shadows on 7 tinted thumbnails using rainbow-inspired colors.",
-
         "alt-ninja-polaroid": "Ninja on Polaroid",
         "comment-ninja-polaroid": "Use of relief effects and custom brushes to create a dynamic composition in a Polaroid layout.",
-
         "alt-pattern-explosion": "Exploding squares pattern",
         "comment-pattern-explosion": "Exploded square effects created through pattern definition and grid repetition techniques.",
-
         "alt-eye-enhancement": "What was done: Eye enhancement",
         "comment-eye-enhancement": "Used Liquify for style change and Healing Brush Tool for freckle reduction.",
         "alt-object-selection-mirror": "Object Selection Tool & Mirror Effect",
@@ -269,32 +241,24 @@
         "comment-color-overlay-destruction": "Used Color Overlay via a Fusion Mask and Perspective for text destruction effect.",
         "alt-clone-tool-photoshop": "Clone Tool with Photoshop",
         "comment-clone-tool-photoshop": "Used the Clone Tool to fix or duplicate parts of the image.",
-
         "alt-animal-relief-mask-shadow": "Animal in relief using cut-out and shadow mask",
         "comment-animal-relief-mask-shadow": "Accurate cut-out of the animal with a mask and shadow for a relief effect.",
-
         "alt-bw-color-cover": "Creation of a cover in color and black & white",
         "comment-bw-color-cover": "Graphic design combining color and black & white areas for an artistic effect.",
-
         "alt-water-text-effect": "Text effect on water",
         "comment-water-text-effect": "Added a text effect integrated into the water surface with reflection and ripple.",
         "alt-dancer-mask": "Fusion Mask with dancers",
         "comment-dancer-mask": "Used a Fusion Mask to blend multiple dancing figures for dynamic visual balance.",
-
         "alt-white-tiger-livingroom": "Living room with white tiger in relief",
         "comment-white-tiger-livingroom": "Applied a Fusion Mask and shadows to bring out a white tiger in a living room scene.",
-
         "alt-people-perspective-correction": "Fusion mask with one person (photo correction)",
         "comment-people-perspective-correction": "Applied a fusion mask and perspective correction on a personal portrait.",
-
         "alt-panorama-composition": "Panorama and composition with photo correction",
         "comment-panorama-composition": "Created a panorama from multiple photos with correction and an artificially generated sky.",
-
         "alt-frame-ai-mask": "Fusion mask with frames and AI generation",
         "comment-frame-ai-mask": "Integrated images into frames using a fusion mask and generated cats with AI."
     },
     "FIGMA": {
-
         "quote-figma": "Figma turns my ideas into living shapes — a space where creativity and collaboration come together.",
         "alt-logos": "Logo design exercise made in Figma, inspired by a LinkedIn Learning course.",
         "alt-qfdn": "Logo proposals for “Quelques Femmes du Numérique”, a website showcasing portraits of women in the digital field.",
@@ -312,41 +276,34 @@
         "choco-blanc-thank-card": "Choco Blanc Thank You Card",
         "choco-blanc-business-card": "Choco Blanc Business Card",
         "choco-blanc-letterhead": "Choco Blanc Letterhead"
-
     },
     "LEG AL": {
         "title": "Legal Notice & Credits",
         "intro": "This website was designed and developed for <strong>educational and non-commercial</strong> purposes. All content is used in a personal didactic context.",
-
         "design-title": "🎨 Design & Visual Identity",
         "design-content": "<ul class='list-unstyled ms-3'><li>The design of the <strong>Ganesha.ovh</strong> site was entirely created by <strong>Alexis Degraeve</strong>.</li><li>The logo and visual identity are original creations. Any reuse requires prior authorization.</li><li>The design of the game <strong>Ganopoly</strong> is an original work. Usage requires my written approval.</li></ul>",
-
         "images-title": "📷 Images & Resources",
         "images-content": "Images used in graphic projects come from <a href='https://pixabay.com/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Pixabay</a> under a free license. License details are available here: <a href='https://pixabay.com/service/license-summary/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Pixabay License Terms</a>.",
         "images-note": "Photoshop montages (e.g., ninja, landscapes, effects) were made from free resources. Exact image origins may not be fully traceable, but usage remains within allowed limits.",
-
         "inspiration-title": "📌 Inspirations",
         "inspiration-content": "Some reproductions in Adobe Illustrator were inspired by the graphic style of <strong>Andrea Minini</strong>, purely for educational purposes without any commercial intent.",
-
         "info-title": "Additional Information",
         "info-content": "Games like <strong>Ganopoly</strong> and <strong>Gano</strong> are original creations inspired by known concepts, but redesigned for personal and educational use. None of the site’s content is for profit."
     },
     "CV": {
         "title": "Who I Am ?",
-        "contactinfo": "Interested in a collaboration or my full career path? Feel free to contact me.",
+        "contactinfo": "Want to collaborate or learn more? Let’s get in touch.",
         "contactButton": "Contact Me",
         "downloadinfo": "Download my CV to discover my complete journey and projects.",
         "download": "Download CV",
-        "presentation": "<strong>Passionate Graphic Designer, UX/UI Designer, and Frontend Developer</strong> crafting immersive, pixel-perfect digital experiences. Inspired by the surreal universe of Magritte, I blend creativity, 2D/3D visuals, and technical expertise to deliver clear, accessible, and user-centered interfaces with precision and artistic flair.",
-        "parcours": "Since childhood, I have been exploring digital creativity — from a <em>crocodile in BASIC</em> to Paint, music academy, and design experiments. I began my career as a <strong>Graphic & Web Designer</strong> while continuing my studies. I obtained a <strong>Master’s degree in Computer Science with distinction</strong>, before evolving into a <strong>UX/UI Designer and Frontend Developer</strong>, combining design, development, and creativity into a cohesive skill set.",
+        "presentation": "<strong>Graphic & UX/UI Designer, Frontend Developer</strong> — I craft pixel-perfect digital experiences. Inspired by Magritte’s surreal universe, I blend creativity, 2D/3D visuals, and code to build clear, accessible interfaces.",
+        "parcours": "From a <em>crocodile in BASIC</em> to a <strong>Master’s in Computer Science with distinction</strong> (UNamur), I grew from <strong>Graphic & Web Designer</strong> into <strong>UX/UI Designer & Frontend Developer</strong>, uniting design, code, and creativity.",
         "technologiesTitle": "Key Skills & Technologies",
         "technologies": [
-            "UX/UI Design: user-centered, interactive, and aesthetic interfaces",
-            "Interactive Prototyping: Figma, Adobe XD, Zeplin, Illustrator",
-            "2D & 3D Design: logo creation, 3D modeling, immersive visual experiences (Blender, 3DS Max)",
-            "Frontend Development: Angular, ReactJS, Vue.js, TypeScript, SCSS, SASS",
-            "Responsive & Animated UI: smooth interactions across devices",
-            "Design Systems, Accessibility (WCAG), and Prototyping"
+            "UX/UI design & interactive prototyping (Figma, Adobe XD)",
+            "2D/3D visuals & identity (Illustrator, Blender, 3DS Max)",
+            "Frontend: Angular, React, Vue.js, TypeScript, SCSS",
+            "Design systems, responsive UI & accessibility (WCAG)"
         ]
     },
     "UX_CASES": {
@@ -383,57 +340,39 @@
         },
         "openGameBtn": "Open Game",
         "pageTitle": "Ganesha Sudoku — UX Case Study",
-
         "intro": "<p>UX analysis of the interactive game <strong class=\"highlight-text\">Ganesha Sudoku</strong>, from initial concept to visual design and overall experience improvements.</p>",
-
         "tech.title": "Context & Motivation",
         "tech.desc": "<p>After testing various Sudoku games on smartphones and observing what worked (or didn’t) in terms of usability, I took on a <strong class=\"highlight-text\">personal challenge</strong> to create my own version, exploring both visual and interaction aspects.</p>",
-
         "structure.title": "Functional Prototype",
         "structure.desc": "<p>Before focusing on aesthetics, my priority was to make the game fully <strong class=\"highlight-text\">functional</strong> :</p><ul><li>Grid generation</li><li>Player input validation</li><li>Rule compliance checking</li></ul><p>This approach ensured a solid foundation before the visual layer was added.</p>",
-
         "generation.title": "Grid Generation Logic",
         "generation.desc": "<p>To ensure that all grids were always <strong class=\"highlight-text\">valid and solvable</strong>, I used an algorithmic approach known as <strong class=\"highlight-text\">backtracking</strong>. This method :</p><ul><li>Builds the grid step by step</li><li>Tests each number placement</li><li>Backtracks whenever a constraint isn’t met</li></ul><p>This process is like navigating a maze: moving forward when possible and stepping back when blocked, ensuring a conflict‑free solution.</p>",
-
         "uiux.title": "UX/UI Approach",
         "uiux.desc": "<p>Once the core logic was established, I designed the mocks in <strong class=\"highlight-text\">Figma</strong>, using a modern and intuitive aesthetic. Visual influences borrowed from <strong class=\"highlight-text\">Squid Game</strong> were adapted for a bold yet clear presentation.</p><p>Key focus areas included :</p><ul><li>Cell readability</li><li>Visual hierarchy</li><li>Interactive feedback for player actions</li></ul>",
-
         "methods.title": "Interaction Enhancements",
         "methods.desc": "<p>From early tests I added features to enhance the experience :</p><ul><li>A remaining numbers counter</li><li>Time tracking for immersion</li><li>A rules section for guidance</li></ul><p>These additions improve clarity and increase player engagement.</p>",
-
         "deployment.title": "Responsive & Mobile‑First",
         "deployment.desc": "<p>The interface was designed with a <strong class=\"highlight-text\">mobile‑first</strong> mindset to ensure a smooth experience on phones, then adapted for desktop while maintaining simple and intuitive navigation.</p>",
-
         "responsive.title": "User Testing & Iterations",
         "responsive.desc": "<p>Friends tested the game on various devices. Their feedback helped :</p><ul><li>Fix bugs</li><li>Adjust visual elements</li><li>Improve clarity of interactions</li></ul><p>These iterations delivered a more seamless, friction‑free experience.</p>"
     },
-
     "UX_CASE_GANESHA_BATTLEFIELD": {
         "pageTitle": "Battleship – UX Case Study",
-
         "intro": "<p>UX analysis of the interactive game <strong class=\"highlight-text\">Battleship</strong>, from initial inspiration to visual and functional design, focusing on an immersive maritime identity and experience.</p>",
-
         "tech.title": "Context & Inspirations",
         "tech.desc": "<p>Before designing the interface, I reviewed multiple smartphone versions of <strong class=\"highlight-text\">Battleship</strong> to understand how players interact with grids and perceive action. The visual theme draws from the ocean and submarines, including a zoom/blur effect around the periscope to reinforce immersion.</p>",
-
         "structure.title": "Ship Placement & Interaction",
         "structure.desc": "<p>The experience begins with ship placement. To prevent errors, the interface guides the user with clear rules :</p><ul><li>Ships cannot extend beyond grid borders</li><li>They must not overlap</li><li>Visual indicators validate placements</li></ul><p>This UX step ensures intuitive and frustration‑free interaction.</p>",
-
         "generation.title": "AI Grid Generation",
         "generation.desc": "<p>Unlike Sudoku, the computer grid in this game doesn’t use backtracking. The AI places ships by checking adjacent cells in four directions (North, South, East, West) to simulate more human‑like and intelligent logic while respecting game constraints.</p><p>This ensures coherent placement without overlaps or off‑grid positions and keeps each game unique.</p>",
-
         "uiux.title": "UI Approach",
         "uiux.desc": "<p>To strengthen the maritime atmosphere, I incorporated visuals inspired by submarine themes :</p><ul><li>A deep blue and turquoise color palette</li><li>Blur effects around the periscope to evoke focus and exploration</li><li>Smooth transitions and visual feedback throughout play</li></ul><p>This helps players feel the environment while keeping the interface clear and readable.</p>",
-
         "methods.title": "Feedback & UX Iterations",
         "methods.desc": "<p>During early tests I observed player reactions to placements and visual feedback. Insights led to improvements in animations, indication colors (valid vs invalid), and the introduction of smoother micro‑interactions.</p><p>These iterations improved engagement and reduced placement errors.</p>",
-
         "deployment.title": "Responsive & Cross‑Platform",
         "deployment.desc": "<p>The interface was designed to be fully responsive, delivering a smooth experience on both mobile and desktop without loss of readability or interactive feedback.</p>",
-
         "testing.title": "User Testing & Refinements",
         "testing.desc": "<p>Friend testers and several participants tried the game on multiple devices. Their feedback helped :</p><ul><li>Improve the ship placement logic</li><li>Adjust interactive areas</li><li>Clarify transitions between game states</li></ul><p>These insights were invaluable in improving clarity and overall ergonomics.</p>",
-
         "mockups": {
             "title": "Mockups & Visual Explorations",
             "desc": "Below are a few visual stages showing the design evolution of the Battleship game:",
@@ -443,8 +382,6 @@
             "alt4": "Victory – Win screen after a successful game",
             "alt5": "Defeat – Loss screen after a finished game"
         },
-
         "openGameBtn": "Play Battleship"
     }
-
 }

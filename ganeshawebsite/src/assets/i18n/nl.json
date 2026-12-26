@@ -49,7 +49,7 @@
         "skill-3": "<strong>2D & 3D Design</strong> : Logo ontwerp, 3D modellering en meeslepende visuele ervaringen met <strong>3ds Max</strong>.",
         "skill-4": "<strong>Front-End Ontwikkeling</strong> : Expertise in <strong>Angular, React.js, Vue.js, TypeScript, SCSS, SASS</strong>.",
         "skill-5": "<strong>Responsieve & Geanimeerde UI</strong> : Zorgen voor vloeiende interacties en naadloze prestaties op alle apparaten.",
-        "expert-last": "Ik heb een <strong>Masterdiploma in Computerwetenschappen</strong> van <a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>de Universiteit van Namen</strong></a> (met onderscheiding), wat mijn technische expertise combineert met een diepgaand begrip van design.<br/><br/> Een van mijn meest opwindende projecten was het ontwikkelen van een <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot voor een escape game</a></strong> als onderdeel van mijn Masterthesis — wat mijn vermogen toont om <strong>design</strong> en <strong>technologie</strong> te combineren om boeiende digitale ervaringen te creëren.",
+        "expert-last": "Ik behaalde een <strong>Master in de Informatica</strong> aan de <a href='https://www.unamur.be/fr/info/etudes/info-hd' class='text-warning text-decoration-none' target='_blank'><strong>Universiteit van Namen</strong></a> (met onderscheiding).<br><br>Voor mijn masterproef bouwde ik een <strong><a href='https://researchportal.unamur.be/fr/studentTheses/%C3%A9tude-pr%C3%A9liminaire-pour-lint%C3%A9gration-dun-chatbot-comme-dispenseur' class='text-warning text-decoration-none' target='_blank'>chatbot voor een escape game</a></strong> — een project waarin <strong>design</strong> en <strong>technologie</strong> samenkomen.",
         "music": "Muziek is mijn passie en ik speel al piano sinds mijn 10e. Als zanger heb ik het geluk gecoacht te worden door <strong>Aurore Sorce</strong>, een getalenteerde artieste die schitterde in het conservatorium en mij nauw begeleidt in mijn vocale reis.<br/><br/> Ik zing graag covers van artiesten zoals <strong>Lana Del Rey</strong>, <strong>Lady Gaga</strong> en <strong>Céline Dion</strong>, waarbij ik emotie en creativiteit in elke noot leg.<br/><br/> Je kunt enkele van mijn covers vinden op <strong>Instagram</strong> en <strong>YouTube</strong>. Bekijk de link in de voettekst!",
         "aboutme": "Ben je benieuwd wie ik ben? Ontdek mijn reis, de talen die ik spreek, en mijn passie voor muziek via piano en zang. Duik dieper in wat mij drijft en hoe dit mijn werk en creativiteit beïnvloedt.",
         "writetome": "Voel je vrij om contact met mij op te nemen voor samenwerkingsmogelijkheden of vragen. Ik sta altijd open om nieuwe projecten te bespreken en ideeën te delen. Laten we samen iets geweldigs creëren!",
@@ -66,17 +66,11 @@
         "title-human": "Empathie",
         "resume-human": "Zorg voor mensen, dieren en de planeet — elke dag opnieuw.",
         "human-1": "Empathie begint vaak met eenvoudige gebaren. 😊<br /><br />Een glimlach, aandachtig luisteren of een discreet helpend handje kan iemands dag opfleuren.<br />In een wereld vol ongelijkheid draagt elke actie — hoe klein ook — bij aan een meer solidaire samenleving.",
-
         "human-2": "Veel organisaties zetten zich elke dag in om de meest kwetsbaren te ondersteunen.<br />Een donatie, zelfs een kleine, kan echt een verschil maken:<ul><li><a href='https://act.unicef.be/' target='_blank' class='text-warning text-decoration-none'>UNICEF</a> — Bescherming van kinderrechten.</li><li><a href='https://www.sos-villages-enfants.be/' target='_blank' class='text-warning text-decoration-none'>SOS Kinderdorpen</a> — Bescherming en begeleiding van kwetsbare kinderen.</li><li><a href='https://www.croix-rouge.be/' target='_blank' class='text-warning text-decoration-none'>Rode Kruis</a> — Humanitaire noodhulp en solidariteitsacties.</li></ul>",
-
         "human-3": "Deze zorg voor anderen strekt zich ook uit tot dieren. 🐾<br /><br />Dierenwelzijn ligt mij bijzonder nauw aan het hart. Elke dag strijden verenigingen en vrijwilligers om verlaten dieren een tweede kans te geven. Hun inzet is bewonderenswaardig, maar overbevolking blijft een grote uitdaging.",
-
         "human-4": "Sterilisatie is een van de belangrijkste oplossingen om de groei van zwerfkatten te beperken en dierenleed te verminderen.<br />Het is ook belangrijk om bepaalde praktijken te heroverwegen, zoals het gebruik van paarden voor toeristische ritten, terwijl er gemotoriseerde alternatieven bestaan.",
-
         "human-5": "Dieren zijn gevoelige wezens. Ze voelen angst en pijn en verdienen ons respect.<br />Persoonlijk deel ik mijn dagelijks leven met twee geadopteerde katten, Batman en Lisa, die mij enorm veel geluk brengen.<br /><br />Ik raad ook de film <i>Flow</i> aan, een woordloos maar diep ontroerend werk dat de gevoeligheid van dieren op poëtische wijze weergeeft.",
-
         "human-6": "Ook onze planeet heeft onze aandacht nodig. 🌍<br />Eenvoudige acties kunnen een groot verschil maken:<ul><li>De natuur respecteren en geen afval achterlaten.</li><li>Water- en energieverbruik beperken.</li><li>Voedselverspilling verminderen.</li></ul>Met zorg handelen voor mensen, dieren en het milieu draagt bij aan een evenwichtigere toekomst.<br /><br />❤️ Dank je voor deze kleine gebaren die samen de wereld kunnen veranderen.",
-
         "human-7": "Meer weten over kattenoverbevolking en de acties van GAIA: <a href='https://www.gaia.be/fr/actualites/gaia-lance-une-campagne-contre-la-surpopulation-feline' target='_blank' class='text-warning text-decoration-none'><strong>GAIA-campagne</strong></a>",
         "human-title-humans": "Mensen",
         "human-title-animals": "Dieren",
@@ -89,61 +83,41 @@
     },
     "PORTFOLIO": {
         "citation": "Eenvoud is het principe van kunst.",
-
         "title-workshop-draw": "Tekening ",
         "desc-workshop-draw": "Handgetekende illustraties met nauwkeurige verhoudingen, artistieke creativiteit en oog voor detail.",
-
-
         "title-brand-guidelines": "Brand Guidelines",
         "desc-brand-guidelines": "Overzicht van mijn visuele identiteit: logo, kleurenpalet, typografie en grafische richtlijnen voor een sterke en consistente uitstraling.",
-
         "title-workshop-figma": "Figma ",
         "desc-workshop-figma": "Interactieve mockups, webpagina’s, logo’s en designsystemen gemaakt met Figma, die creativiteit en precisie laten zien.",
-
         "title-workshop-photoshop": "Digitale Creatie",
         "desc-workshop-photoshop": "Grafische creaties uit mijn opleiding, waarbij techniek en creativiteit samenkomen.",
-
         "title-workshop-indesign": "Publicaties",
         "desc-workshop-indesign": "Een tijdschrift van 4 pagina’s, een flyer en een poster ontworpen — een combinatie van techniek en creativiteit.",
-
         "title-workshop-illustrator": "Adobe Illustrator ",
         "title-digital-draw": "Vectorillustraties",
         "desc-workshop-illustrator": "Ontwerpen van iconen en vectorillustraties — een mix van technische vaardigheid en creativiteit.",
-
         "title-games": "Games",
         "desc-games": "Als ontwerper en ontwikkelaar maak ik interactieve spellen met zorgvuldig design, volledig responsive op alle apparaten. Technologieën: Angular en ReactJS voor hoge prestaties en soepele interactie.",
-
-
         "title-architecture": "Architectuur",
         "desc-architecture": "Ontdek onze prachtige architectuurprojecten.",
-
         "title-businesscards": "Visitekaartjes",
         "desc-businesscards": "Ontwerp professionele visitekaartjes.",
-
         "title-marcovigna": "Marco Vigna",
         "desc-marcovigna": "Website voor Marco Vigna.",
-
         "title-expensemanagement": "Uitgavenbeheer",
         "desc-expensemanagement": "Uitgavenbeheertool voor Marco Vigna.",
-
         "title-promockup": "Professionele Mockup",
         "desc-promockup": "Vind professionele mockups voor je projecten.",
-
         "title-3D": "3D",
         "desc-3D": "3D-modellering, belichting en texturering met Blender en 3ds Max.",
-
         "title-logodesign": "Logo-ontwerp",
         "desc-logodesign": "Creatieve logo-ontwerpen voor je merk.",
-
         "title-mockups": "Mockups",
         "desc-mockups": "High-fidelity prototypes.",
-
         "title-uxcases": "UX Case Studies",
         "desc-uxcases": "Bekijk mijn UX case studies – elk project toont de uitdaging, het onderzoek, het ontwerpproces en de UX‑beslissingen die hebben geleid tot gebruiksvriendelijke oplossingen.",
-
         "title-ganeshalearning": "Ganesha Learning",
         "desc-ganeshalearning": "🎓 Tutorials die zin geven om te leren: <span class='tuto-angular'>Angular 22</span> eenvoudig uitgelegd, stap voor stap <span class='tuto-blender'>Blender</span>, ontspannen <span class='tuto-python'>Python</span> en duidelijke, vrolijke <span class='tuto-fr'>Franse lessen</span>. Klaar? Laten we leren!",
-
         "btn-visit": "Bezoeken",
         "btn-explore": "Explore",
         "btn-download": "Downloaden",
@@ -213,7 +187,6 @@
             "title": "Ganesha Sudoku",
             "description": "Een volledige Sudoku-game, volledig ontworpen en ontwikkeld door mijzelf met React 19.2, ViteJS en Chakra-UI. De puzzels worden gegenereerd met een backtracking-algoritme. Design en UX/UI door mijzelf gemaakt. Mobielvriendelijk. Veel plezier!"
         },
-
         "GaneshaFour": {
             "title": "Ganesha Four",
             "description": "Een vernieuwde versie van Vier op een Rij, ontwikkeld met Angular 19 en Bootstrap 5.3.3. Design en animaties door mij ontworpen. Compatibel met smartphones. Good Game!"
@@ -256,48 +229,34 @@
     "WORKSHOP": {
         "alt-mirror-shadow-technique": "Spiegel- en schaduwtechniek",
         "comment-mirror-shadow-technique": "Reflecties en kunstmatige schaduwen gecreëerd op 7 miniaturen in regenboogkleuren.",
-
         "alt-ninja-polaroid": "Ninja op polaroid",
         "comment-ninja-polaroid": "Reliefeffecten en aangepaste penseeltechnieken in een creatieve polaroidcompositie.",
-
         "alt-pattern-explosion": "Exploderende vierkanten",
         "comment-pattern-explosion": "Vierkanten die uit elkaar spatten, gecombineerd tot een raster via patroondefinitie.",
-
         "alt-eye-enhancement": "Oogverbetering",
         "comment-eye-enhancement": "Liquify gebruikt voor stijlverandering en Healing Brush Tool voor het verminderen van sproeten.",
-
         "alt-object-selection-mirror": "Objectselectiegereedschap & Spiegeleffect",
         "comment-object-selection-mirror": "Objectselectiegereedschap toegepast en een fusie-masker gebruikt voor het spiegeleffect op de opdracht.",
-
         "alt-color-overlay-destruction": "Kleuroverlay en tekstvernietiging",
         "comment-color-overlay-destruction": "Kleuroverlay gebruikt via een fusie-masker en perspectief voor het effect van tekstvernietiging.",
         "alt-clone-tool-photoshop": "Kloonstempel gereedschap met Photoshop",
         "comment-clone-tool-photoshop": "Gebruik van het kloonstempel om beeldonderdelen te corrigeren of dupliceren.",
-
         "alt-animal-relief-mask-shadow": "Dier in reliëf door uitsnijden en masker met schaduw",
         "comment-animal-relief-mask-shadow": "Nauwkeurige uitsnijding van het dier met een masker en schaduw voor reliëfeffect.",
-
         "alt-bw-color-cover": "Ontwerp van een cover in kleur en zwart-wit",
         "comment-bw-color-cover": "Grafische creatie met gekleurde en zwart-witte zones voor een artistiek effect.",
-
         "alt-water-text-effect": "Teksteffect op water",
         "comment-water-text-effect": "Toevoegen van teksteffect op het wateroppervlak met reflectie en rimpeling.",
         "alt-dancer-mask": "Fusionmasker met dansers",
         "comment-dancer-mask": "Een fusionmasker gebruikt om meerdere dansers visueel dynamisch samen te voegen.",
-
         "alt-white-tiger-livingroom": "Woonkamer met witte tijger in reliëf",
         "comment-white-tiger-livingroom": "Een fusionmasker en schaduwen toegepast om een witte tijger in een woonkamer te accentueren.",
-
         "alt-people-perspective-correction": "Fusionmasker met één persoon (foto rechtzetten)",
         "comment-people-perspective-correction": "Fusionmasker toegepast met perspectiefcorrectie op een persoonlijke foto.",
-
-
         "alt-panorama-composition": "Panorama en compositie met rechtgezette foto's",
         "comment-panorama-composition": "Panorama gemaakt met meerdere foto’s, gecorrigeerd en een artificieel gegenereerde lucht toegevoegd.",
-
         "alt-frame-ai-mask": "Fusionmasker met kaders en AI-generatie",
         "comment-frame-ai-mask": "Beelden geïntegreerd in kaders met een fusionmasker en katten gegenereerd via AI."
-
     },
     "FIGMA": {
         "quote-figma": "Figma verandert mijn ideeën in levende vormen — een plek waar creativiteit en samenwerking samenkomen.",
@@ -309,7 +268,6 @@
     },
     "INDESIGN": {
         "quote-vogue": "'Vogue' is het beste van alles wat mode te bieden heeft, en ik denk dat wij de richting aangeven. We zijn, weet je, een glamoureuze vriendin.",
-
         "alt-poster-games": "Videogamefestival (Poster)",
         "alt-flyer-games": "Videogamefestival (Flyer)",
         "alt-magazine-travel": "Alexis Voyage (Reismagazine)",
@@ -318,41 +276,34 @@
         "choco-blanc-thank-card": "Choco Blanc bedankkaart",
         "choco-blanc-business-card": "Choco Blanc visitekaartje",
         "choco-blanc-letterhead": "Choco Blanc briefhoofd"
-
     },
     "LEGAL": {
         "title": "Wettelijke vermeldingen & Credits",
         "intro": "Deze site is ontworpen en ontwikkeld voor <strong>educatieve en niet-commerciële</strong> doeleinden. Alle inhoud wordt gebruikt in een persoonlijk didactisch kader.",
-
         "design-title": "🎨 Ontwerp & Visuele Identiteit",
         "design-content": "<ul class='list-unstyled ms-3'><li>Het ontwerp van <strong>Ganesha.ovh</strong> is volledig gemaakt door <strong>Alexis Degraeve</strong>.</li><li>Het logo en de visuele identiteit zijn originele creaties. Hergebruik vereist voorafgaande toestemming.</li><li>Het ontwerp van het spel <strong>Ganopoly</strong> is een originele creatie en vereist mijn schriftelijke goedkeuring voor gebruik.</li></ul>",
-
         "images-title": "📷 Afbeeldingen & Bronnen",
         "images-content": "Gebruikte afbeeldingen komen van <a href='https://pixabay.com/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Pixabay</a> onder een vrije licentie. Meer info hier: <a href='https://pixabay.com/service/license-summary/' target='_blank' rel='noopener' class='link-warning text-decoration-none'>Pixabay Licentievoorwaarden</a>.",
         "images-note": "Photoshop-montages (zoals ninja's, landschappen, effecten) zijn gemaakt met vrije bronnen. Volledige traceerbaarheid is niet gegarandeerd, maar het gebruik is toegestaan.",
-
         "inspiration-title": "📌 Inspiratie",
         "inspiration-content": "Sommige Illustrator-reproducties zijn geïnspireerd op het werk van <strong>Andrea Minini</strong>, uitsluitend voor educatieve doeleinden.",
-
         "info-title": "Extra informatie",
         "info-content": "Spellen zoals <strong>Ganopoly</strong> of <strong>Gano</strong> zijn originele creaties, geïnspireerd door bestaande concepten en bedoeld voor persoonlijk en didactisch gebruik. Er is geen commercieel doel."
     },
     "CV": {
         "title": "Wie ben ik?",
-        "contactinfo": "Geïnteresseerd in een samenwerking of mijn volledige parcours? Neem gerust contact op.",
+        "contactinfo": "Zin om samen te werken of meer te weten? Neem contact op.",
         "contactButton": "Neem contact op",
         "downloadinfo": "Download mijn cv om mijn volledige parcours en projecten te ontdekken.",
         "download": "CV downloaden",
-        "presentation": "<strong>Passievolle grafisch ontwerper, UX/UI Designer en Frontend Developer</strong>, die meeslepende, pixel-perfecte digitale ervaringen creëert. Geïnspireerd door het surrealistische universum van Magritte, combineer ik creativiteit, 2D/3D visuals en technische expertise om duidelijke, toegankelijke en gebruiksvriendelijke interfaces te leveren met precisie en artistieke flair.",
-        "parcours": "Sinds mijn jeugd onderzoek ik digitale creativiteit — van een <em>krokodil in BASIC</em> tot Paint, muziekschool en diverse designexperimenten. Ik begon mijn carrière als <strong>Grafisch & Web Designer</strong> terwijl ik mijn studies voortzette. Ik behaalde een <strong>Master in Computerwetenschappen met onderscheiding</strong>, en evolueerde daarna naar <strong>UX/UI Designer en Frontend Developer</strong>, waarbij ik design, development en creativiteit combineer tot een samenhangende skillset.",
+        "presentation": "<strong>Grafisch & UX/UI Designer, Frontend Developer</strong> — ik creë pixel-perfecte digitale ervaringen. Geïnspireerd door Magrittes surrealistische universum combineer ik creativiteit, 2D/3D-visuals en code tot klare, toegankelijke interfaces.",
+        "parcours": "Van een <em>krokodil in BASIC</em> tot een <strong>Master in de Informatica met onderscheiding</strong> (UNamur) groeide ik van <strong>Grafisch & Web Designer</strong> naar <strong>UX/UI Designer & Frontend Developer</strong>, met design, code en creativiteit als één geheel.",
         "technologiesTitle": "Belangrijkste vaardigheden & Technologieën",
         "technologies": [
-            "UX/UI Design: gebruiksvriendelijke, interactieve en esthetische interfaces",
-            "Interactief Prototypen: Figma, Adobe XD, Zeplin, Illustrator",
-            "2D & 3D Design: logo-creatie, 3D-modellering, meeslepende visuele ervaringen (Blender, 3DS Max)",
-            "Frontend Development: Angular, ReactJS, Vue.js, TypeScript, SCSS, SASS",
-            "Responsieve & Geanimeerde UI: vloeiende interacties op alle apparaten",
-            "Designsystemen, Toegankelijkheid (WCAG) en Prototyping"
+            "UX/UI-design & interactief prototyping (Figma, Adobe XD)",
+            "2D/3D-visuals & identiteit (Illustrator, Blender, 3DS Max)",
+            "Frontend: Angular, React, Vue.js, TypeScript, SCSS",
+            "Design systems, responsive UI & toegankelijkheid (WCAG)"
         ]
     },
     "UX_CASES": {
@@ -375,7 +326,6 @@
             "subtitle": "Ontwerp van een responsief muziekstreamingplatform, van UX-wireframes tot high-fidelity mockups"
         }
     },
-
     "UX_CASE_GANESHA_SUDOKU": {
         "backtrackingDiagram": {
             "title": "Backtracking‑logica diagram"
@@ -390,57 +340,39 @@
         },
         "openGameBtn": "Open Spel",
         "pageTitle": "Ganesha Sudoku — UX Case Study",
-
         "intro": "<p>UX‑analyse van het interactieve spel <strong class=\"highlight-text\">Ganesha Sudoku</strong>, van het eerste concept tot visueel ontwerp en verbetering van de gebruikerservaring.</p>",
-
         "tech.title": "Context & Motivatie",
         "tech.desc": "<p>Na het testen van verschillende Sudoku‑spellen op smartphones en het observeren wat wel (of niet) werkte in termen van bruikbaarheid, heb ik een <strong class=\"highlight-text\">persoonlijke uitdaging</strong> aangegaan om mijn eigen versie te maken, waarbij ik zowel visuele als interactieve aspecten heb verkend.</p>",
-
         "structure.title": "Functioneel Prototype",
         "structure.desc": "<p>Voordat de focus op esthetiek kwam, was mijn prioriteit om het spel volledig <strong class=\"highlight-text\">functioneel</strong> te maken :</p><ul><li>Grid‑generatie</li><li>Validatie van spelersinvoer</li><li>Regelcontrole</li></ul><p>Deze aanpak zorgde voor een stevige basis voordat de visuele laag werd toegevoegd.</p>",
-
         "generation.title": "Logica van Grid‑generatie",
         "generation.desc": "<p>Om ervoor te zorgen dat alle grids altijd <strong class=\"highlight-text\">geldig en oplosbaar</strong> waren, gebruikte ik een algoritmische benadering die bekend staat als <strong class=\"highlight-text\">backtracking</strong>. Deze methode :</p><ul><li>Bouwt de grid stap voor stap</li><li>Test elke nummerplaatsing</li><li>Gaat terug zodra een beperking niet wordt gehaald</li></ul><p>Dit proces is als het navigeren door een doolhof: vooruit bewegen waar mogelijk en terugstappen bij een blokkade, wat een conflictvrije oplossing garandeert.</p>",
-
         "uiux.title": "UX/UI Aanpak",
         "uiux.desc": "<p>Nadat de kernlogica was vastgesteld, ontwierp ik de mockups in <strong class=\"highlight-text\">Figma</strong>, met een moderne en intuïtieve esthetiek. Visuele invloeden uit <strong class=\"highlight-text\">Squid Game</strong> werden aangepast voor een gedurfde maar duidelijke presentatie.</p><p>Belangrijke aandachtspunten:</p><ul><li>Leesbaarheid van cellen</li><li>Visuele hiërarchie</li><li>Interactieve feedback bij speleracties</li></ul>",
-
         "methods.title": "Interactieve Verbeteringen",
         "methods.desc": "<p>Vanaf vroege tests heb ik functies toegevoegd om de ervaring te verbeteren :</p><ul><li>Een teller voor resterende cijfers</li><li>Tijdregistratie voor onderdompeling</li><li>Een regelssectie voor begeleiding</li></ul><p>Deze toevoegingen verbeteren duidelijkheid en verhogen de betrokkenheid van de speler.</p>",
-
         "deployment.title": "Responsive & Mobile‑First",
         "deployment.desc": "<p>De interface is ontworpen met een <strong class=\"highlight-text\">mobile‑first</strong> benadering om een soepele ervaring op telefoons te garanderen, daarna aangepast voor desktop met simpele en intuïtieve navigatie.</p>",
-
         "responsive.title": "Gebruikerstests & Iteraties",
         "responsive.desc": "<p>Vrienden testten het spel op verschillende apparaten. Hun feedback hielp bij :</p><ul><li>Het oplossen van bugs</li><li>Aanpassen van visuele elementen</li><li>Het verbeteren van interactie‑duidelijkheid</li></ul><p>Deze iteraties leverden een meer naadloze ervaring zonder wrijving.</p>"
     },
-
     "UX_CASE_GANESHA_BATTLEFIELD": {
         "pageTitle": "Battleship – UX Case Study",
-
         "intro": "<p>UX‑analyse van het interactieve spel <strong class=\"highlight-text\">Battleship</strong>, van eerste inspiratie tot visueel en functioneel ontwerp, met focus op een meeslepende maritieme identiteit en ervaring.</p>",
-
         "tech.title": "Context & Inspiratie",
         "tech.desc": "<p>Voor het ontwerpen van de interface heb ik meerdere smartphoneversies van <strong class=\"highlight-text\">Battleship</strong> bekeken om te begrijpen hoe spelers met grids omgaan en actie ervaren. Het visuele thema is geïnspireerd op de oceaan en onderzeeërs, inclusief een zoom‑/blur‑effect rond de periscoop om de onderdompeling te versterken.</p>",
-
         "structure.title": "Scheepsplaatsing & Interactie",
         "structure.desc": "<p>De ervaring begint met het plaatsen van schepen. Om fouten te voorkomen begeleidt de interface de gebruiker met duidelijke regels :</p><ul><li>Schepen mogen niet buiten de roostergrenzen komen</li><li>Ze mogen niet overlappen</li><li>Visuele indicatoren valideren de plaatsingen</li></ul><p>Deze UX‑stap zorgt voor intuïtieve en frustratievrije interactie.</p>",
-
         "generation.title": "AI Grid‑generatie",
         "generation.desc": "<p>In tegenstelling tot Sudoku gebruikt de computerschema in dit spel geen backtracking. De AI plaatst schepen door aangrenzende cellen in vier richtingen te controleren (Noord, Zuid, Oost, West) om meer menselijke en intelligente logica te simuleren terwijl spelbeperkingen worden gerespecteerd.</p><p>Dit zorgt voor een samenhangende plaatsing zonder overlappingen of ongeldige posities en houdt elk spel uniek.</p>",
-
         "uiux.title": "UI Aanpak",
         "uiux.desc": "<p>Om de maritieme sfeer te versterken heb ik visuals geïncorporeerd geïnspireerd op onderzeeënthema’s :</p><ul><li>Een diepblauwe en turquoise kleurenpalet</li><li>Blur‑effecten rond de periscoop om focus en verkenning op te roepen</li><li>Gladde overgangen en visuele feedback tijdens het spel</li></ul><p>Dit helpt spelers de omgeving te voelen terwijl de interface leesbaar blijft.</p>",
-
         "methods.title": "Feedback & UX‑Iteraties",
         "methods.desc": "<p>Tijdens vroege tests observeerde ik hoe spelers reageerden op plaatsingen en visuele feedback. Inzichten leidden tot verbeteringen in animaties, indicator‑kleuren (geldig versus ongeldig) en de introductie van soepelere micro‑interacties.</p><p>Deze iteraties verhoogden de betrokkenheid en verminderden plaatsingsfouten.</p>",
-
         "deployment.title": "Responsive & Cross‑Platform",
         "deployment.desc": "<p>De interface is ontworpen om volledig responsief te zijn, wat zorgt voor een vloeiende ervaring op zowel mobiel als desktop zonder verlies aan leesbaarheid of interactieve feedback.</p>",
-
         "testing.title": "Gebruikerstests & Verbeteringen",
         "testing.desc": "<p>Testers en vrienden hebben het spel op meerdere apparaten geprobeerd. Hun feedback hielp bij :</p><ul><li>Verbetering van de scheepsplaatsingslogica</li><li>Aanpassing van interactieve zones</li><li>Verduidelijking van de overgang tussen spelstatussen</li></ul><p>Deze inzichten waren van onschatbare waarde bij het verbeteren van de duidelijkheid en algehele ergonomie.</p>",
-
         "mockups": {
             "title": "Mockups & Visuele Exploraties",
             "desc": "Hieronder enkele visuele stappen die de ontwerp evolutie van het Battleship spel laten zien:",
@@ -450,9 +382,6 @@
             "alt4": "Overwinning – Win scherm na succesvolle game",
             "alt5": "Nederlaag – Verlies scherm na beëindigde game"
         },
-
         "openGameBtn": "Speel Battleship"
     }
-
-
 }
