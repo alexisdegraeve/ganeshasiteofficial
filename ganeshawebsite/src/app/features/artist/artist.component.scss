@@ -1,19 +1,40 @@
 ﻿@use '../../../styles.scss';
-
 // Fond bleu ciel uniforme sur toute la page (la baniere animee s'y fond) ;
 // textes directs en bleu profond pour rester lisibles sur le clair.
+// Contraste (theme Jour, sur --ux-color-sky) : blanc = 2,08:1 (illisible),
+// bleu nuit --ux-color-sky-deep = 5,77:1, --ux-color-ink = 8,6:1.
 :host {
     display: block;
     background: var(--ux-color-sky);
-    --page-heading-color: var(--ux-color-white);
-    --page-heading-shadow: 0 2px 6px color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent);
+    --page-heading-color: var(--ux-color-sky-deep);
+    --page-heading-shadow: 0 1px 0 color-mix(in srgb, var(--ux-color-white) 45%, transparent);
+    --page-header-back-color: var(--ux-color-sky-deep);
+    --page-header-back-hover-color: var(--ux-color-ink);
     padding-bottom: var(--ux-border-width-thin);
 }
 
 .quote {
+    // Même axe gauche que le titre et la grille (le global .quote ajoute
+    // margin: 1rem, qui décalait la citation de 16px vers la droite).
+    margin-left: 0;
     color: var(--ux-color-white);
     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
-    cite { color: var(--ux-color-sky-deep); }
+    cite {
+        color: var(--ux-color-sky-deep);
+    }
+    // Français : guillemets « » dans le flux, avec espace fine insécable
+    // (\202F) à l'intérieur, comme l'exige la typographie française —
+    // au lieu des “ ” anglais du global (.quote p:before en absolute).
+    &.quote-fr p {
+        &:before {
+            content: '«\202F';
+            position: static;
+            margin-left: 0;
+        }
+        &:after {
+            content: '\202F»';
+        }
+    }
 }
 
 .man {
@@ -32,7 +53,6 @@
 
 .falling-container-mask {
     @extend .falling-container;
-
     .man-mask {
         margin-left: auto;
         margin-right: auto;
@@ -66,7 +86,6 @@
         top: -10%;
         opacity: 1;
     }
-
     100% {
         top: 100%;
         opacity: 0;
@@ -77,7 +96,6 @@
     0% {
         opacity: 1;
     }
-
     100% {
         opacity: 0;
     }
@@ -105,45 +123,62 @@
     justify-content: center;
 }
 
+// Titre, citation et grille partagent le même axe : largeur commune
+// de 1000px (62.5rem), centrée, bords gauche alignés.
 .title-quote {
+    width: 100%;
+    max-width: 62.5rem;
+    margin-inline: auto;
     margin-bottom: var(--ux-space-4);
 }
 
 .middle-content {
+    width: 100%;
+    max-width: 62.5rem;
+    margin-inline: auto;
     margin-bottom: var(--ux-space-7);
-
     // Carte opaque et légère : le fond animé ne scintille plus à travers.
+    // Flex colonne pleine hauteur : combinée au flex:1 du corps de carte
+    // (ci-dessous), elle garantit des boutons alignés en bas de carte
+    // quelle que soit la longueur du texte.
     .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
         border: var(--ux-border-width-thin) solid var(--ux-color-border-soft);
         border-radius: var(--ux-radius-md);
         box-shadow: var(--ux-shadow-none);
         background: var(--ux-color-surface-dark);
         overflow: hidden;
     }
-
     .card-header {
         padding: var(--ux-space-4) var(--ux-space-4) 0;
         background: transparent;
         border-bottom: 0;
     }
-
     // Icône seule, sans cercle.
     .card-icon {
         font-size: var(--ux-font-size-h3);
         line-height: 1;
         color: var(--ux-color-link-on-dark);
     }
-
     .card-icon-img {
         height: var(--ux-space-6);
         width: auto;
     }
-
     .artist-body {
+        // Remplit l'espace restant sous l'en-tête de carte (flex:1 vaut
+        // ici height:100% du corps dans la carte) ; min-height:0 annule
+        // le min-height: calc(100% - 14rem) fragile du global.
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        flex: 1 1 auto;
+        min-height: 0;
         padding: var(--ux-space-4);
         gap: var(--ux-space-3);
     }
-
     .card-title {
         margin: 0;
         font-family: var(--ux-font-display);
@@ -152,18 +187,15 @@
         line-height: var(--ux-line-height-tight);
         color: var(--ux-color-white);
     }
-
     .card-text {
         margin: 0;
         font-size: var(--ux-font-size-sm);
         line-height: var(--ux-line-height-normal);
         color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
-
     .card-actions {
         margin-top: var(--ux-space-2);
     }
-
     // « En savoir plus » : même bouton que partout (.btn-outline-light du DS) ;
     // seule la flèche glisse au survol.
     .artist-link {
@@ -171,7 +203,6 @@
             font-size: var(--ux-font-size-xs);
             transition: transform var(--ux-motion-fast);
         }
-
         &:hover i {
             transform: translateX(var(--ux-space-1));
         }
@@ -182,16 +213,13 @@
     .falling-container {
         width: auto;
     }
-
     .man {
         height: auto;
     }
-
     .man-mask {
         height: 100%;
         width: 7rem;
     }
-
     .middle-content {
         margin-bottom: var(--ux-space-6);
     }
