@@ -34,9 +34,11 @@ export class YoutubeComponent {
   /** Vidéo dont le lecteur embeddé remplace la miniature (null = toutes les miniatures). */
   protected readonly playingId = signal<string | null>(null);
 
-  // Les 6 vidéos les plus récentes de chaque thème sur la chaîne
-  // (@alexisdegraeve5, titres et durées d'origine) ; les autres sont
-  // disponibles sur la chaîne via le bouton « Voir la chaîne YouTube ».
+  // Vidéos réelles de la chaîne (@alexisdegraeve5, titres et durées
+  // d'origine) ; le reste est disponible via « Voir la chaîne YouTube ».
+  // Français : 12 leçons les plus vues. Blender : d'abord les 6 tutoriels
+  // les plus vus (dont la chaussure Louboutin), puis les 6 créations
+  // récentes. Python / Angular : les 6 plus récentes.
   readonly tabs: ChannelTab[] = [
     {
       id: 'francais',
@@ -45,10 +47,16 @@ export class YoutubeComponent {
       videos: [
         { title: '🇫🇷 TOUT, TOUS, TOUTE ou TOUTES ? 🤔 | TOUX, TOUTS… Toutes les différences | A2-B1', youtubeId: 'VYGBZGgxbRc', duration: '15:12' },
         { title: '🇫🇷 VERS ou ENVERS ? 🤔 | Quelle différence ? | Français A2-B1', youtubeId: 'qwSQCNjpONo', duration: '4:40' },
-        { title: '🇫🇷 Les PRÉPOSITIONS DE LIEU en français 📍 | SUR, SOUS, DANS, DEVANT… | A1-A2', youtubeId: 'NhG0gfG1XCE', duration: '5:03' },
         { title: '🇫🇷 PASSÉ COMPOSÉ ou IMPARFAIT ? 🤔 | Comprendre la différence en français', youtubeId: 'l6vq2OpIRHo', duration: '10:25' },
-        { title: 'French B2 🇫🇷 | Les connecteurs logiques (structurer son discours + parler naturellement)', youtubeId: 'HMdMg_mA9Q0', duration: '5:26' },
+        { title: '🇫🇷 Les PRÉPOSITIONS DE LIEU en français 📍 | SUR, SOUS, DANS, DEVANT… | A1-A2', youtubeId: 'NhG0gfG1XCE', duration: '5:03' },
+        { title: 'French Verbs 🇫🇷 | First Group Verbs (-ER) Conjugation Explained (A1)', youtubeId: 'oKQACbiHh2A', duration: '7:22' },
         { title: 'French B2 🇫🇷 | Le Subjonctif expliqué simplement (règles + erreurs)', youtubeId: 'IzmDiBXYmSU', duration: '5:36' },
+        { title: 'French B2 🇫🇷 | L’écologie au quotidien 🌍 (Conseils, cause & conséquence)', youtubeId: 'JjVMw80WqDI', duration: '8:14' },
+        { title: 'French Grammar 🇫🇷 | COD Explained + Agreement Rules (B1)', youtubeId: 'TL7zEaz4R7s', duration: '6:08' },
+        { title: 'French Pronunciation 🇫🇷 | Accents Explained + Easy Guide (A1 Beginners)', youtubeId: 'KK1-vDz3G2o', duration: '10:00' },
+        { title: 'Learn How to Introduce Yourself in French | French A1 Beginner Lesson', youtubeId: 'GnYzrSvJ7Sc', duration: '10:28' },
+        { title: 'Apprendre le français avec Le Petit Prince 🇫🇷 | Lecture, vocabulaire et exercices (A2)', youtubeId: 'JcHgjhGptiA', duration: '9:39' },
+        { title: 'French B2 🇫🇷 | Les connecteurs logiques (structurer son discours + parler naturellement)', youtubeId: 'HMdMg_mA9Q0', duration: '5:26' },
       ],
     },
     {
@@ -56,6 +64,12 @@ export class YoutubeComponent {
       label: 'Blender',
       icon: 'bi-box',
       videos: [
+        { title: 'Blender Quick Tutorial – UV Unwrap a Box in 5 Minutes 📦', youtubeId: 'pfX8Zt1Ws48', duration: '4:05' },
+        { title: 'Blender Tutorial 👠 | Elegant High Heel (Pump) Modeling & Materials', youtubeId: 'tolco0WJPKk', duration: '35:31' },
+        { title: 'Blender Animation Tutorial 🎬 | Bouncing Ball with Squash & Stretch (Beginner)', youtubeId: '_H5hrJr86YU', duration: '6:57' },
+        { title: '💧 Blender Quick Tutorial: Kitchen Sink Water Animation', youtubeId: 'lUjmi-ENz3E', duration: '6:42' },
+        { title: 'Blender Modeling Tutorial 🌱 | Watering Can from Blender Fundamentals', youtubeId: 'PXwaqqW9C70', duration: '50:03' },
+        { title: 'Blender Tutorial 🍌 | Realistic Banana Modeling & Texture Painting', youtubeId: 'DS6sViS65FQ', duration: '21:58' },
         { title: "🏋️‍♂️ Goku's Perfect Squat ⚡ (3D Fan Art)", youtubeId: 'i7kA49uZ5N8', duration: '0:32' },
         { title: '⚡ Mickey Mouse plays hopscotch! 🐭 (Blender 3D Fan Art)', youtubeId: 'V8B-Xi30UNE', duration: '0:27' },
         { title: 'I Created a Flawless 3D Son Goku in Blender! 🐉🔥', youtubeId: 'jxRcCvh6YrU', duration: '0:22' },

@@ -52,10 +52,17 @@
     }
 }
 
+// 2 vignettes par ligne : miniatures plus grandes, comme sur la chaîne.
 .channel-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--ux-space-5);
+}
+
+@media (max-width: 767.98px) {
+    .channel-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 .channel-card {
