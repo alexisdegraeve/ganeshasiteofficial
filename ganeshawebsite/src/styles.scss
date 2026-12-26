@@ -403,14 +403,15 @@
         align-items: center;
         gap: var(--ux-space-1);
         padding: var(--ux-space-1) var(--ux-space-5);
-        border: 0;
+        // Contour blanc : détache le bouton bleu des fonds bleus/gradients.
+        border: var(--ux-border-width-thin) solid var(--ux-color-white);
         border-radius: var(--ux-radius-pill);
         background: var(--ux-color-action);
         color: var(--ux-color-white);
         font-size: var(--ux-font-size-md);
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
-        transition: background-color var(--ux-motion-fast), box-shadow var(--ux-motion-fast), transform var(--ux-motion-fast);
+        transition: background-color var(--ux-motion-fast), border-color var(--ux-motion-fast), box-shadow var(--ux-motion-fast), transform var(--ux-motion-fast);
         &:hover,
         &:focus-visible {
             background: var(--ux-color-action-hover);

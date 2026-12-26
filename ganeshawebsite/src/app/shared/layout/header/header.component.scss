@@ -62,20 +62,9 @@
         }
 
         nav {
-            background-color: transparent;
-            // Fond sur un pseudo-element clipe : le menu deroulant (hors
-            // du rectangle) n'est jamais rogne par le clip-path.
-            &::before {
-                content: '';
-                position: absolute;
-                // Hauteur complete conservee partout ; le fond descend
-                // legerement plus bas a gauche (effet casse), le reste
-                // du bas aligne sur le bas du header.
-                inset: 0 0 calc(var(--ux-space-4) * -1) 0;
-                z-index: -1;
-                background-color: var(--bg-header);
-                clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ux-space-4)), 0 100%);
-            }
+            // Fond foncé rectangulaire, hauteur normale du header
+            // (aucun clip-path, aucun débordement descendant).
+            background-color: var(--bg-header);
         }
 
         .navbar-toggler {

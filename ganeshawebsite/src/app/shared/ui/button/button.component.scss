@@ -32,8 +32,9 @@
   }
 
   // Primaire : pastille bleu Magritte, texte blanc — le bouton unique du site.
+  // Contour blanc pour détacher le bleu des fonds bleus/gradients.
   &--primary {
-    border-color: var(--ux-color-action);
+    border-color: var(--ux-color-white);
     background-color: var(--ux-color-action);
     color: var(--ux-color-white);
     transition:
@@ -44,7 +45,7 @@
       transform var(--ux-motion-fast);
 
     &:hover:not(:disabled) {
-      border-color: var(--ux-color-action-hover);
+      border-color: var(--ux-color-white);
       background-color: var(--ux-color-action-hover);
       box-shadow: var(--ux-shadow-soft);
       transform: translateY(calc(var(--ux-space-1) * -0.25));
@@ -76,12 +77,12 @@
   // Lien-bouton (« En savoir plus », « Visiter ») : même pastille que le
   // primaire, pour un bouton strictement identique partout.
   &--link {
-    border-color: var(--ux-color-action);
+    border-color: var(--ux-color-white);
     background-color: var(--ux-color-action);
     color: var(--ux-color-white);
 
     &:hover:not(:disabled) {
-      border-color: var(--ux-color-action-hover);
+      border-color: var(--ux-color-white);
       background-color: var(--ux-color-action-hover);
       box-shadow: var(--ux-shadow-soft);
       transform: translateY(calc(var(--ux-space-1) * -0.25));
