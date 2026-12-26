@@ -1,0 +1,159 @@
+// Page Musique — alignée sur Artiste / Portfolio / Qui suis-je (fond bleu nuit).
+:host {
+    display: block;
+    --page-heading-color: var(--ux-color-white);
+    --page-heading-shadow: 0 2px 6px color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent);
+}
+
+.general-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: var(--ux-space-7);
+    padding-bottom: var(--ux-space-2);
+}
+
+// Note blanche avec halo doux + respiration poétique.
+.music-note-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.central-icon {
+    font-size: clamp(6rem, 12vw, 10.5rem);
+    line-height: 1;
+    color: var(--ux-color-white);
+    filter: drop-shadow(0 0 1.25rem color-mix(in srgb, var(--ux-color-white) 28%, transparent))
+        drop-shadow(0 0 2.5rem color-mix(in srgb, var(--ux-color-sky-soft) 35%, transparent));
+    animation: musicBreath 5s ease-in-out infinite;
+}
+
+@keyframes musicBreath {
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+        filter: drop-shadow(0 0 1.25rem color-mix(in srgb, var(--ux-color-white) 28%, transparent))
+            drop-shadow(0 0 2.5rem color-mix(in srgb, var(--ux-color-sky-soft) 35%, transparent));
+    }
+    50% {
+        transform: translateY(calc(var(--ux-space-2) * -1)) scale(1.03);
+        filter: drop-shadow(0 0 1.6rem color-mix(in srgb, var(--ux-color-white) 38%, transparent))
+            drop-shadow(0 0 3rem color-mix(in srgb, var(--ux-color-sky-soft) 45%, transparent));
+    }
+}
+
+.middle-content {
+    margin-bottom: var(--ux-space-7);
+}
+
+// Intro : largeur de lecture limitée, texte lisible sur fond nuit.
+.music-intro {
+    max-width: 46rem;
+}
+
+.music-intro-text {
+    font-size: var(--ux-font-size-base);
+    line-height: var(--ux-line-height-relaxed);
+    color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+
+    ::ng-deep strong {
+        color: var(--ux-color-white);
+    }
+
+    ::ng-deep a {
+        color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    }
+}
+
+.space-top-8 {
+    margin-top: var(--ux-space-6);
+}
+
+// Cartes harmonisées Portfolio.
+.music-card {
+    background: var(--ux-color-surface-dark);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+    border-radius: var(--ux-radius-md);
+    box-shadow: var(--ux-shadow-none);
+    overflow: hidden;
+}
+
+.card-media {
+    min-height: 10.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--ux-space-5);
+}
+
+.card-media.instagram {
+    background: linear-gradient(135deg, #8d37a8 0%, #d63a5e 52%, #e86a43 100%);
+}
+
+.card-media.youtube {
+    background: color-mix(in srgb, var(--ux-color-surface-dark) 55%, var(--ux-color-black));
+    border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+}
+
+.circle-icon {
+    font-size: clamp(3.5rem, 6vw, 5rem);
+    line-height: 1;
+}
+
+.instagram .circle-icon {
+    color: var(--ux-color-white);
+}
+
+.youtube .circle-icon {
+    color: #f06a6a;
+}
+
+.music-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ux-space-3);
+    padding: var(--ux-space-5);
+    min-height: 0;
+    flex: 1 1 auto;
+}
+
+.card-title {
+    margin: 0;
+    font-family: var(--ux-font-display);
+    font-size: var(--ux-font-size-lg);
+    line-height: var(--ux-line-height-tight);
+    font-weight: var(--ux-font-weight-semibold);
+    color: var(--ux-color-white);
+}
+
+.card-text {
+    margin: 0;
+    font-size: var(--ux-font-size-sm);
+    line-height: var(--ux-line-height-relaxed);
+    color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
+    flex-grow: 1;
+}
+
+.music-cta {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .general-container {
+        padding-top: var(--ux-space-6);
+    }
+
+    .music-intro {
+        max-width: 100%;
+    }
+
+    .card-media {
+        min-height: 8.5rem;
+    }
+
+    .music-card-body {
+        padding: var(--ux-space-4);
+    }
+}

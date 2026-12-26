@@ -218,7 +218,9 @@
         "youtube": "YouTube - Ganesha Music",
         "resume-youtube": "Subscribe to my YouTube channel for my latest song covers and vocal performances.",
         "insta": "Instagram @alexisdegraeve",
-        "resume-insta": "Check out my covers on Instagram, including Madonna's Frozen, Lana Del Rey's Summertime Sadness, and Emilia's Big Big World."
+        "resume-insta": "Check out my covers on Instagram, including Madonna's Frozen, Lana Del Rey's Summertime Sadness, and Emilia's Big Big World.",
+        "btn-instagram": "View on Instagram",
+        "btn-youtube": "View on YouTube"
     },
     "DESIGNER": {
         "title-unamur": "Université de Namur",

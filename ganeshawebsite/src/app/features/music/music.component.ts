@@ -23,14 +23,16 @@ export class MusicComponent {
       title: 'MUSIC.insta',
       description: 'MUSIC.resume-insta',
       class: 'instagram',
-      href: 'https://www.instagram.com/alexisdegraeve/'
+      href: 'https://www.instagram.com/alexisdegraeve/',
+      ctaKey: 'MUSIC.btn-instagram'
     },
     {
-      icon: 'fa-brands fa-youtube', // Exemple d'icône FontAwesome
+      icon: 'fa-brands fa-youtube',
       title: 'MUSIC.youtube',
       description: 'MUSIC.resume-youtube',
       class: 'youtube',
-      href: 'https://www.youtube.com/@ganeshamusicme657'
+      href: 'https://www.youtube.com/@ganeshamusicme657',
+      ctaKey: 'MUSIC.btn-youtube'
     },
   ];
 
