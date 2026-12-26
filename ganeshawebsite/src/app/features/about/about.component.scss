@@ -16,7 +16,6 @@
 .unamur,
 .chatbot {
     width: 100%;
-    min-height: 9rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -30,7 +29,6 @@
     img {
         width: min(100%, 13rem);
         height: auto;
-        max-height: 4.5rem;
         object-fit: contain;
     }
 }
@@ -40,7 +38,6 @@
     padding: 0;
     img {
         width: 100%;
-        height: 9rem;
         display: block;
         object-fit: cover;
         object-position: center top;
@@ -144,15 +141,9 @@
     -webkit-mask: url('/assets/pipe.png') no-repeat center;
     mask-size: 20rem;
     -webkit-mask-size: 20rem;
-    background: linear-gradient(
-        180deg,
-        color-mix(in srgb, var(--ux-color-pipe) 78%, var(--ux-color-white)) 0%,
-        var(--ux-color-pipe) 38%,
-        color-mix(in srgb, var(--ux-color-pipe) 72%, var(--ux-color-black)) 100%
-    );
+    background: linear-gradient( 180deg, color-mix(in srgb, var(--ux-color-pipe) 78%, var(--ux-color-white)) 0%, var(--ux-color-pipe) 38%, color-mix(in srgb, var(--ux-color-pipe) 72%, var(--ux-color-black)) 100%);
     transform: scale(-1, 1);
-    filter: drop-shadow(0 0.45rem 0.55rem color-mix(in srgb, var(--ux-color-black) 35%, transparent))
-        drop-shadow(0 0.1rem 0.2rem color-mix(in srgb, var(--ux-color-black) 20%, transparent));
+    filter: drop-shadow(0 0.45rem 0.55rem color-mix(in srgb, var(--ux-color-black) 35%, transparent)) drop-shadow(0 0.1rem 0.2rem color-mix(in srgb, var(--ux-color-black) 20%, transparent));
 }
 
 // La fumée part du foyer de la pipe : après le flip scale(-1, 1), le foyer
@@ -350,7 +341,9 @@
 .quote {
     color: var(--ux-color-white);
     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
-    cite { color: var(--ux-color-sky-deep); }
+    cite {
+        color: var(--ux-color-sky-deep);
+    }
 }
 
 .info-top {
@@ -358,7 +351,11 @@
         color: var(--ux-color-white);
         text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
     }
-    p { color: color-mix(in srgb, var(--ux-color-ink) 82%, transparent); }
+    p {
+        color: color-mix(in srgb, var(--ux-color-ink) 82%, transparent);
+    }
     a,
-    .text-warning { color: var(--ux-color-sky-deep); }
+    .text-warning {
+        color: var(--ux-color-sky-deep);
+    }
 }
