@@ -3,14 +3,14 @@
 // Les nuages du bas de page sont ceux du footer du site.
 :host {
     display: block;
-    overflow-x: clip;
-    background: linear-gradient(
-        to bottom,
-        var(--ux-color-sky) 0%,
-        color-mix(in srgb, var(--ux-color-sky) 45%, var(--ux-color-sky-deep)) 24%,
-        var(--ux-color-sky-deep) 58%,
-        var(--ux-color-footer-bg) 100%
-    );
+    //overflow-x: clip;
+    // background: linear-gradient(
+    //     to bottom,
+    //     var(--ux-color-sky) 0%,
+    //     color-mix(in srgb, var(--ux-color-sky) 45%, var(--ux-color-sky-deep)) 24%,
+    //     var(--ux-color-sky-deep) 58%,
+    //     var(--ux-color-footer-bg) 100%
+    // );
     padding-bottom: var(--ux-border-width-thin);
 }
 
@@ -31,12 +31,7 @@
     width: 8.5rem;
     height: 12rem;
     overflow: hidden;
-    background: linear-gradient(
-        to bottom,
-        color-mix(in srgb, var(--ux-color-sky-deep) 72%, var(--ux-color-sky)) 0%,
-        var(--ux-color-sky) 55%,
-        color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-sky)) 100%
-    );
+    background: linear-gradient( to bottom, color-mix(in srgb, var(--ux-color-sky-deep) 72%, var(--ux-color-sky)) 0%, var(--ux-color-sky) 55%, color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-sky)) 100%);
     mask: url('/assets/manglobe.svg') no-repeat center;
     -webkit-mask: url('/assets/manglobe.svg') no-repeat center;
     mask-size: contain;
@@ -58,7 +53,6 @@
     from {
         background-position: 0 32%;
     }
-
     to {
         background-position: -17.5rem 32%;
     }
@@ -81,14 +75,12 @@
 // « » dans le flux avec espace fine insécable (\202F) à l'intérieur.
 .quote {
     margin-left: 0;
-
     &.quote-fr p {
         &:before {
             content: '«\202F';
             position: static;
             margin-left: 0;
         }
-
         &:after {
             content: '\202F»';
         }
@@ -100,7 +92,6 @@
     margin-top: var(--ux-space-8);
     padding-top: var(--ux-space-6);
     border-top: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 14%, transparent);
-
     h2 {
         display: flex;
         align-items: center;
@@ -111,21 +102,18 @@
         font-weight: var(--ux-font-weight-semibold);
         line-height: var(--ux-line-height-tight);
         color: var(--ux-color-white);
-
         i {
             font-size: var(--ux-font-size-md);
             line-height: 1;
             color: var(--ux-color-link-on-dark);
         }
     }
-
     p {
         margin: 0;
         font-size: var(--ux-font-size-md);
         line-height: var(--ux-line-height-relaxed);
         color: color-mix(in srgb, var(--ux-color-white) 90%, transparent);
     }
-
     // Liens compacts des associations (UNICEF, Croix-Rouge, GAIA…).
     a {
         color: var(--ux-color-link-on-dark);
@@ -133,7 +121,6 @@
         text-decoration-color: color-mix(in srgb, var(--ux-color-link-on-dark) 55%, transparent);
         text-underline-offset: 0.18em;
         transition: color var(--ux-motion-fast);
-
         &:hover,
         &:focus-visible {
             color: var(--ux-color-white);
@@ -154,7 +141,6 @@
     mask-size: contain;
     -webkit-mask-size: contain;
     transition: background-color var(--ux-motion-fast);
-
     &:hover {
         background-color: var(--ux-color-link-on-dark);
     }
@@ -171,7 +157,6 @@
         width: 7rem;
         height: 10rem;
     }
-
     .empathy-block {
         margin-top: var(--ux-space-7);
     }
