@@ -51,8 +51,8 @@ export class AboutComponent {
   languages = [
     { name: 'ABOUT.french', level: 'ABOUT.native', stars: 5 },
     { name: 'ABOUT.english', level: 'C1', stars: 4 },
-    { name: 'ABOUT.dutch', level: 'B3.1', stars: 4 },
-    { name: 'ABOUT.spanish', level: 'A1', stars: 1 },
+    { name: 'ABOUT.dutch', level: 'B3.2', stars: 4 },
+    { name: 'ABOUT.spanish', level: 'A2', stars: 1 },
   ];
 
   onImageLoadAlexis() {
