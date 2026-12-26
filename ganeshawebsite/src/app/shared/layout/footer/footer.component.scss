@@ -64,20 +64,102 @@
 }
 
 // Nuages en bas de page, en couches superposées (CSS uniquement, aucune
-// animation). Le conteneur en overflow:hidden empêche tout débordement
-// horizontal / scrollbar parasite.
+// animation). Composition organique : 2 grands nuages très discrets
+// (opacité ~15–25 %, léger flou) plus haut sur les côtés + 3 nuages au
+// sol de tailles/hauteurs variées. Le centre reste dégagé afin de ne pas
+// réduire le contraste derrière le titre Ganesha ni le bouton « Visiter ».
+// Le conteneur en overflow:hidden empêche tout débordement horizontal /
+// scrollbar parasite, et ses images sont clippées au bord supérieur du
+// footer (bottom: 100%) : elles ne le chevauchent jamais.
 .footer-cloud-layer {
     position: absolute;
     bottom: 100%;
     left: 0;
     width: 100%;
-    height: 140px;
+    height: 180px;
     overflow: hidden;
     pointer-events: none;
     img {
         position: absolute;
         height: auto;
         max-width: none;
+    }
+
+    // Arrière-plan : grands nuages diffus, placés plus haut sur les côtés.
+    .cloud-soft {
+        filter: blur(6px);
+    }
+
+    .cloud-soft--left {
+        left: -6%;
+        bottom: 58px;
+        width: 360px;
+        opacity: .20;
+        transform: scaleX(-1);
+    }
+
+    .cloud-soft--right {
+        left: 76%;
+        bottom: 74px;
+        width: 320px;
+        opacity: .17;
+        filter: blur(5px);
+    }
+
+    // Premier plan : nuages au sol, hauteurs variées (bottom plus ou
+    // moins négatif = nuage plus ou moins enfoncé derrière le footer).
+    .cloud-main--left {
+        left: 2%;
+        bottom: -34px;
+        width: 280px;
+        opacity: .82;
+    }
+
+    .cloud-main--center {
+        left: 36%;
+        // Bien enfoncé : le nuage central reste bas, seuls les voiles
+        // latéraux montent — aucun voile derrière le bouton « Visiter ».
+        bottom: -84px;
+        width: 340px;
+        opacity: .95;
+        transform: scaleX(-1);
+    }
+
+    .cloud-main--right {
+        left: 67%;
+        bottom: -20px;
+        width: 250px;
+        opacity: .75;
+    }
+}
+
+// Mobile (< 768px) : nuages secondaires masqués (les 2 grands voiles
+// latéraux et le nuage central), seul un léger encadrement subsiste
+// en bas, réduit en hauteur pour ne pas empiéter sur le contenu
+// au-dessus du footer. La couche reste clippée au-dessus du footer.
+@media (max-width: 767.98px) {
+    .footer-cloud-layer {
+        height: 84px;
+
+        .cloud-soft,
+        .cloud-main--center {
+            display: none;
+        }
+
+        .cloud-main--left {
+            left: -12%;
+            bottom: -28px;
+            width: 170px;
+            opacity: .70;
+        }
+
+        .cloud-main--right {
+            left: auto;
+            right: -10%;
+            bottom: -22px;
+            width: 160px;
+            opacity: .65;
+        }
     }
 }
 
