@@ -1,7 +1,20 @@
 @use 'sass:math';
 @use 'sass:string';
+// app-root est inline par défaut et sans hauteur : la chaîne
+// html/body (100 %) -> wrapper (% / vh) était coupée à ce niveau,
+// d'où un footer mal ancré en bas de page sur desktop.
+// En bloc + pleine hauteur, le wrapper flex peut jouer son rôle.
+:host {
+    display: block;
+    min-height: 100%;
+}
+
 .content {
-    flex-grow: 1;
+    // Page courte : grandit pour pousser le footer tout en bas.
+    // Page longue : shrink désactivé, le contenu détermine la hauteur
+    // et le footer suit naturellement en bas de page (avec le wrapper
+    // en min-vh-100, plus de débordement hors du conteneur).
+    flex: 1 0 auto;
 }
 
 .stars {

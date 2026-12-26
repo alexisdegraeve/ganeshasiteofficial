@@ -113,7 +113,10 @@
         left: 36%;
         // Bien enfoncé : le nuage central reste bas, seuls les voiles
         // latéraux montent — aucun voile derrière le bouton « Visiter ».
-        bottom: -84px;
+        // bottom limité (-48px < hauteur du footer) : l'image ne doit
+        // jamais dépasser sous le footer, sinon Chrome l'inclut dans
+        // la zone scrollable et crée une bande de ~32px sous le footer.
+        bottom: -48px;
         width: 340px;
         opacity: .95;
         transform: scaleX(-1);
