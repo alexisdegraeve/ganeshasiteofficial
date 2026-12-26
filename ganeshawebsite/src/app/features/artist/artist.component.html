@@ -19,7 +19,7 @@
 <div class="container py-4">
     <div class="title-quote">
         <app-page-header [title]="'MENU.artist'" [back]="'/welcome'"></app-page-header>
-        <blockquote class="quote" [class.quote-fr]="currentLang === 'fr'">
+        <blockquote class="quote">
             @if (translationsLoaded) {
             <p>{{ 'ARTIST.citation' | translate }}</p>
             } @if (!translationsLoaded) {

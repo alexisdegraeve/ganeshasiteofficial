@@ -1,39 +1,27 @@
 ﻿@use '../../../styles.scss';
-// Fond bleu ciel uniforme sur toute la page (la baniere animee s'y fond) ;
-// textes directs en bleu profond pour rester lisibles sur le clair.
-// Contraste (theme Jour, sur --ux-color-sky) : blanc = 2,08:1 (illisible),
-// bleu nuit --ux-color-sky-deep = 5,77:1, --ux-color-ink = 8,6:1.
+// Fond bleu ciel uniforme sur toute la page (la baniere animee s'y fond).
+// En-tête de page : mêmes variables que Portfolio (la référence) —
+// titre blanc + ombre bleu profond, retour/chevron par défaut du
+// composant page-header (blanc 60 %, survol bleu ciel).
 :host {
     display: block;
     background: var(--ux-color-sky);
-    --page-heading-color: var(--ux-color-sky-deep);
-    --page-heading-shadow: 0 1px 0 color-mix(in srgb, var(--ux-color-white) 45%, transparent);
-    --page-header-back-color: var(--ux-color-sky-deep);
-    --page-header-back-hover-color: var(--ux-color-ink);
+    --page-heading-color: var(--ux-color-white);
+    --page-heading-shadow: 0 2px 6px color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent);
     padding-bottom: var(--ux-border-width-thin);
 }
 
+// Citation : même style que Portfolio (référence) — texte blanc,
+// ombre bleu profond, auteur en bleu nuit ; guillemets, police et
+// position des pseudo-éléments viennent du .quote global, comme sur
+// Portfolio. Seul écart conservé : margin-left:0, pour garder la
+// citation sur le même axe gauche que le titre et la grille 2x2.
 .quote {
-    // Même axe gauche que le titre et la grille (le global .quote ajoute
-    // margin: 1rem, qui décalait la citation de 16px vers la droite).
     margin-left: 0;
     color: var(--ux-color-white);
     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
     cite {
         color: var(--ux-color-sky-deep);
-    }
-    // Français : guillemets « » dans le flux, avec espace fine insécable
-    // (\202F) à l'intérieur, comme l'exige la typographie française —
-    // au lieu des “ ” anglais du global (.quote p:before en absolute).
-    &.quote-fr p {
-        &:before {
-            content: '«\202F';
-            position: static;
-            margin-left: 0;
-        }
-        &:after {
-            content: '\202F»';
-        }
     }
 }
 
