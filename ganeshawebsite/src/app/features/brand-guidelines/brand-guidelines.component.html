@@ -16,12 +16,12 @@
   <p class="page-intro">{{ 'BRAND_GUIDELINES.intro' | translate }}</p>
 
   <nav class="section-nav" [attr.aria-label]="'BRAND_GUIDELINES.navLabel' | translate">
-    <a class="section-nav__link" href="#bg-colors">{{ 'BRAND_GUIDELINES.sections.colors' | translate }}</a>
-    <a class="section-nav__link" href="#bg-typography">{{ 'BRAND_GUIDELINES.sections.typography' | translate }}</a>
-    <a class="section-nav__link" href="#bg-tokens">{{ 'BRAND_GUIDELINES.sections.tokens' | translate }}</a>
-    <a class="section-nav__link" href="#bg-logos">{{ 'BRAND_GUIDELINES.sections.logos' | translate }}</a>
-    <a class="section-nav__link" href="#bg-components">{{ 'BRAND_GUIDELINES.sections.components' | translate }}</a>
-    <a class="section-nav__link" href="#bg-stationery">{{ 'BRAND_GUIDELINES.sections.stationery' | translate }}</a>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-colors')">{{ 'BRAND_GUIDELINES.sections.colors' | translate }}</button>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-typography')">{{ 'BRAND_GUIDELINES.sections.typography' | translate }}</button>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-tokens')">{{ 'BRAND_GUIDELINES.sections.tokens' | translate }}</button>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-logos')">{{ 'BRAND_GUIDELINES.sections.logos' | translate }}</button>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-components')">{{ 'BRAND_GUIDELINES.sections.components' | translate }}</button>
+    <button type="button" class="section-nav__link" (click)="scrollTo('bg-stationery')">{{ 'BRAND_GUIDELINES.sections.stationery' | translate }}</button>
   </nav>
 
   <!-- Colors -->

@@ -79,12 +79,16 @@
 }
 
 .section-nav__link {
+    appearance: none;
+    background: none;
+    border: 0;
     color: color-mix(in srgb, var(--ux-color-white) 78%, transparent);
     font-size: var(--ux-font-size-sm);
     font-weight: var(--ux-font-weight-medium);
     text-decoration: none;
     padding: var(--ux-space-1) 0;
     border-bottom: var(--ux-border-width-thin) solid transparent;
+    cursor: pointer;
     transition: color var(--ux-motion-fast), border-color var(--ux-motion-fast);
     &:hover,
     &:focus-visible {

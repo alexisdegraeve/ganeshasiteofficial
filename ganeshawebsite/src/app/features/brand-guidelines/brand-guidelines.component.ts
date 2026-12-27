@@ -112,6 +112,13 @@ export class BrandGuidelinesComponent {
     }
   }
 
+  scrollTo(sectionId: string): void {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
   contrastLabel(hex: string): string {
     const ratioWhite = this.contrastRatio(hex, '#FFFFFF');
     const ratioInk = this.contrastRatio(hex, '#101820');
