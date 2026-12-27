@@ -97,7 +97,7 @@
         "title-digital-draw": "Illustrations Vectorielles",
         "desc-workshop-illustrator": "Création d’icônes et de dessins vectoriels — un mélange de compétence technique et de créativité.",
         "title-games": "Games",
-        "desc-games": "En tant que designer et développeur, je crée des jeux interactifs avec un design soigné, responsives sur tous les appareils. Technologies: Angular et ReactJS pour garantir des performances élevées et une expérience fluide.",
+        "desc-games": "En tant que designer et développeur, je crée des jeux interactifs avec un design soigné, responsive sur tous les appareils. Technologies: Angular et ReactJS pour garantir des performances élevées et une expérience fluide.",
         "title-architecture": "Architecture",
         "desc-architecture": "Découvrez nos magnifiques projets architecturaux.",
         "title-businesscards": "Cartes de visite",
@@ -200,6 +200,111 @@
         "christmas-shop": {
             "title": "Xmas Shop",
             "description": "<p>Vitrine e-commerce fictive de décorations de Noël, bilingue (FR / EN), entièrement côté navigateur sans backend.</p><ul><li>Angular (standalone + signals), catalogue JSON, panier et session en localStorage</li><li>Formulaires de connexion, ajout de produit et contact (mailto)</li></ul>"
+        }
+    },
+    "BRAND_GUIDELINES": {
+        "back": "Retour au portfolio",
+        "download": "Télécharger",
+        "intro": "Un socle de design sobre et réutilisable : couleurs, typographie, tokens et composants pour garder une interface cohérente, lisible et facile à faire évoluer.",
+        "navLabel": "Sections des brand guidelines",
+        "eyebrow": {
+            "foundations": "Fondations",
+            "identity": "Identité",
+            "system": "Système"
+        },
+        "sections": {
+            "colors": "Couleurs",
+            "typography": "Typographie",
+            "tokens": "Espacements & rayons",
+            "logos": "Logos",
+            "components": "Composants",
+            "stationery": "Carte de visite"
+        },
+        "colors": {
+            "lead": "Palette Magritte du projet : des teintes calmes, un contraste maîtrisé et des rôles sémantiques clairs.",
+            "primary": "Marque & action",
+            "surfaces": "Surfaces",
+            "textAndUi": "Texte & UI",
+            "copy": "Copier",
+            "copied": "Copié",
+            "usage": {
+                "skyDeep": "Fond principal, titres, ancrage",
+                "action": "Boutons, liens d'action",
+                "sky": "Accent, focus, liens sur fond sombre",
+                "white": "Surface claire, texte sur fond sombre",
+                "surfaceDark": "Cartes sur fond animé",
+                "cloud": "Fond doux, respiration",
+                "surfaceSoft": "Surfaces secondaires, chips",
+                "footerBg": "Fond du footer",
+                "ink": "Texte principal",
+                "muted": "Texte secondaire",
+                "skySoft": "Bordures, séparateurs doux",
+                "sun": "Accent chaud ponctuel"
+            }
+        },
+        "typography": {
+            "lead": "Une hiérarchie simple, lisible, basée sur Segoe UI pour l'interface et Merriweather pour les citations.",
+            "sampleH1": "Concevoir des interfaces claires",
+            "sampleH2": "Un système cohérent",
+            "sampleH3": "Titre de section",
+            "sampleBody": "Le design system pose des bases communes : couleurs, espacements, typographie et composants. Il aide à concevoir plus vite tout en gardant une expérience nette et fiable.",
+            "sampleQuote": "Ceci n'est pas seulement une belle interface.",
+            "sampleSmall": "Libellé, métadonnée ou texte d'aide"
+        },
+        "tokens": {
+            "lead": "Une échelle courte et régulière pour garder des rythmes visuels cohérents.",
+            "spacing": "Espacements",
+            "radius": "Rayons"
+        },
+        "logos": {
+            "lead": "Variantes du logo Ganesha selon le contexte. Utiliser la version la plus lisible et laisser respirer le marquage.",
+            "horizontal": "Version horizontale",
+            "vertical": "Version verticale",
+            "favicon": "Favicon / icône",
+            "variantLight": "Fond clair",
+            "variantSoft": "Fond doux",
+            "variantDark": "Fond sombre",
+            "variantPrimary": "Version principale",
+            "variantAlt": "Variante",
+            "variantDarkAlt": "Sombre (alt.)",
+            "variantMono": "Monochrome",
+            "variantMonoAlt": "Monochrome (alt.)",
+            "faviconUsage": "Usage petit format (onglet, avatar)",
+            "altHorizontal": "Logo Ganesha horizontal",
+            "altVertical": "Logo Ganesha vertical",
+            "altFavicon": "Favicon Ganesha",
+            "rulesTitle": "Règles d'usage",
+            "doTitle": "À faire",
+            "dontTitle": "À éviter",
+            "do1": "Conserver une zone de protection autour du logo.",
+            "do2": "Utiliser un fond offrant un contraste suffisant.",
+            "do3": "Respecter les proportions et la taille minimale de lisibilité.",
+            "dont1": "Ne pas déformer, faire pivoter ou recolorer arbitrairement.",
+            "dont2": "Ne pas poser le logo sur un fond chargé ou peu contrasté.",
+            "dont3": "Ne pas ajouter d'effets (ombre portée, contour, dégradé)."
+        },
+        "components": {
+            "lead": "Quelques composants clés du portfolio, présentés avec leurs états pour documenter le comportement UI.",
+            "buttons": "Boutons",
+            "badges": "Badges / pilules",
+            "card": "Carte",
+            "stateDefault": "Défaut",
+            "stateHover": "Survol",
+            "stateFocus": "Focus",
+            "stateDisabled": "Désactivé",
+            "primary": "Action principale",
+            "secondary": "Action secondaire",
+            "examples": "Exemples",
+            "cardTitle": "Titre de carte",
+            "cardText": "Un texte court pour décrire un projet, un cas UX ou une fonctionnalité, avec une hiérarchie claire.",
+            "cardLink": "Voir le projet"
+        },
+        "stationery": {
+            "lead": "Déclinaison print sobre, alignée sur la palette et le logo du système.",
+            "front": "Recto",
+            "back": "Verso",
+            "frontAlt": "Carte de visite Ganesha — recto",
+            "backAlt": "Carte de visite Ganesha — verso"
         }
     },
     "GAMES": {

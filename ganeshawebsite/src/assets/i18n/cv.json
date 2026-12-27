@@ -5,7 +5,7 @@
         "nl": "Mijn Loopbaan"
     },
     "aboutMe": {
-        "fr": "Passionné par le design graphique et la technologie, je suis spécialisé en UX/UI Design, créant des expériences centrées utilisateur, pixel-perfect et responsives. Mon travail combine esthétique, fonctionnalité et utilisabilité.",
+        "fr": "Passionné par le design graphique et la technologie, je suis spécialisé en UX/UI Design, créant des expériences centrées utilisateur, pixel-perfect et responsive. Mon travail combine esthétique, fonctionnalité et utilisabilité.",
         "en": "Passionate about graphic design and technology, I specialize in UX/UI Design with a focus on creating user-centered, pixel-perfect, and responsive experiences.",
         "nl": "Passie voor grafisch ontwerp en technologie, gespecialiseerd in UX/UI Design met focus op gebruiksvriendelijke, pixel-perfecte en responsieve ervaringen."
     },
@@ -48,7 +48,7 @@
             "company": "EXTIA (Client: VERITY)",
             "role": "Frontend Developer & UX/UI Designer",
             "description": {
-                "fr": "Contribué aux applications Ores et EasyConso en tant que UX/UI Designer et Frontend Developer. Création de mockups UI, interfaces responsives et visualisation de données.",
+                "fr": "Contribué aux applications Ores et EasyConso en tant que UX/UI Designer et Frontend Developer. Création de mockups UI, interfaces responsive et visualisation de données.",
                 "en": "Contributed to Ores and EasyConso applications as UX/UI Designer and Frontend Developer. Created UI mockups, responsive interfaces, and data visualization.",
                 "nl": "Bijgedragen aan Ores en EasyConso applicaties als UX/UI Designer en Frontend Developer. UI mockups gemaakt, responsieve interfaces en datavisualisatie."
             },
@@ -72,7 +72,7 @@
             "company": "CTG",
             "role": "Frontend Developer (Web) & UX/UI Designer",
             "description": {
-                "fr": "Création d’interfaces pixel-perfect et responsives pour le dashboard IHB Railroad. Intégration UI/UX avec Figma, Zeplin, Adobe XD.",
+                "fr": "Création d’interfaces pixel-perfect et responsive pour le dashboard IHB Railroad. Intégration UI/UX avec Figma, Zeplin, Adobe XD.",
                 "en": "Created pixel-perfect, responsive interfaces for IHB Railroad dashboard. Integrated UI/UX with Figma, Zeplin, Adobe XD.",
                 "nl": "Pixel-perfect, responsieve interfaces ontworpen voor IHB Railroad dashboard. UI/UX geïntegreerd met Figma, Zeplin, Adobe XD."
             },

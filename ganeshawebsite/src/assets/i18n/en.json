@@ -202,6 +202,111 @@
             "description": "<p>A fictional Christmas decoration e-commerce showcase, bilingual (FR / EN), running entirely in the browser with no backend.</p><ul><li>Angular (standalone + signals), static JSON catalog, cart and session in localStorage</li><li>Login, add-product and contact forms (mailto)</li></ul>"
         }
     },
+    "BRAND_GUIDELINES": {
+        "back": "Back to portfolio",
+        "download": "Download",
+        "intro": "A calm, reusable design foundation: colors, typography, tokens, and components that keep the interface consistent, readable, and easy to evolve.",
+        "navLabel": "Brand guidelines sections",
+        "eyebrow": {
+            "foundations": "Foundations",
+            "identity": "Identity",
+            "system": "System"
+        },
+        "sections": {
+            "colors": "Colors",
+            "typography": "Typography",
+            "tokens": "Spacing & radii",
+            "logos": "Logos",
+            "components": "Components",
+            "stationery": "Business card"
+        },
+        "colors": {
+            "lead": "The project's Magritte palette: calm tones, controlled contrast, and clear semantic roles.",
+            "primary": "Brand & action",
+            "surfaces": "Surfaces",
+            "textAndUi": "Text & UI",
+            "copy": "Copy",
+            "copied": "Copied",
+            "usage": {
+                "skyDeep": "Main background, headings, anchor",
+                "action": "Buttons, action links",
+                "sky": "Accent, focus, links on dark backgrounds",
+                "white": "Light surface, text on dark backgrounds",
+                "surfaceDark": "Cards on animated background",
+                "cloud": "Soft background, breathing room",
+                "surfaceSoft": "Secondary surfaces, chips",
+                "footerBg": "Footer background",
+                "ink": "Primary text",
+                "muted": "Secondary text",
+                "skySoft": "Borders, soft dividers",
+                "sun": "Occasional warm accent"
+            }
+        },
+        "typography": {
+            "lead": "A simple, readable hierarchy based on Segoe UI for interface text and Merriweather for quotes.",
+            "sampleH1": "Designing clear interfaces",
+            "sampleH2": "A consistent system",
+            "sampleH3": "Section title",
+            "sampleBody": "The design system sets shared foundations: colors, spacing, typography, and components. It helps ship faster while keeping the experience clear and reliable.",
+            "sampleQuote": "This is not just a pretty interface.",
+            "sampleSmall": "Label, metadata, or helper text"
+        },
+        "tokens": {
+            "lead": "A short, regular scale to keep visual rhythm consistent.",
+            "spacing": "Spacing",
+            "radius": "Radii"
+        },
+        "logos": {
+            "lead": "Ganesha logo variants by context. Use the most legible version and keep clear space around the mark.",
+            "horizontal": "Horizontal version",
+            "vertical": "Vertical version",
+            "favicon": "Favicon / icon",
+            "variantLight": "Light background",
+            "variantSoft": "Soft background",
+            "variantDark": "Dark background",
+            "variantPrimary": "Primary version",
+            "variantAlt": "Alternate",
+            "variantDarkAlt": "Dark (alt.)",
+            "variantMono": "Monochrome",
+            "variantMonoAlt": "Monochrome (alt.)",
+            "faviconUsage": "Small-size use (tab, avatar)",
+            "altHorizontal": "Ganesha horizontal logo",
+            "altVertical": "Ganesha vertical logo",
+            "altFavicon": "Ganesha favicon",
+            "rulesTitle": "Usage rules",
+            "doTitle": "Do",
+            "dontTitle": "Don't",
+            "do1": "Keep clear space around the logo.",
+            "do2": "Use a background with sufficient contrast.",
+            "do3": "Preserve proportions and minimum legible size.",
+            "dont1": "Do not stretch, rotate, or recolor arbitrarily.",
+            "dont2": "Do not place the logo on busy or low-contrast backgrounds.",
+            "dont3": "Do not add effects (drop shadow, outline, gradient)."
+        },
+        "components": {
+            "lead": "A few key portfolio components, shown with their states to document UI behavior.",
+            "buttons": "Buttons",
+            "badges": "Badges / pills",
+            "card": "Card",
+            "stateDefault": "Default",
+            "stateHover": "Hover",
+            "stateFocus": "Focus",
+            "stateDisabled": "Disabled",
+            "primary": "Primary action",
+            "secondary": "Secondary action",
+            "examples": "Examples",
+            "cardTitle": "Card title",
+            "cardText": "A short text describing a project, a UX case, or a feature, with clear hierarchy.",
+            "cardLink": "View project"
+        },
+        "stationery": {
+            "lead": "A sober print application, aligned with the system palette and logo.",
+            "front": "Front",
+            "back": "Back",
+            "frontAlt": "Ganesha business card — front",
+            "backAlt": "Ganesha business card — back"
+        }
+    },
     "GAMES": {
         "native-banner": "Native code",
         "GanopolyDeal": {

@@ -202,6 +202,111 @@
             "description": "<p>Een fictieve e-commerce etalage voor kerstdecoratie, tweetalig (FR / EN), volledig in de browser zonder backend.</p><ul><li>Angular (standalone + signals), statische JSON-catalogus, winkelmand en sessie in localStorage</li><li>Login-, producttoevoeg- en contactformulier (mailto)</li></ul>"
         }
     },
+    "BRAND_GUIDELINES": {
+        "back": "Terug naar portfolio",
+        "download": "Downloaden",
+        "intro": "Een sober, herbruikbaar designfundament: kleuren, typografie, tokens en componenten die de interface consistent, leesbaar en eenvoudig uitbreidbaar houden.",
+        "navLabel": "Secties van de brand guidelines",
+        "eyebrow": {
+            "foundations": "Fundamenten",
+            "identity": "Identiteit",
+            "system": "Systeem"
+        },
+        "sections": {
+            "colors": "Kleuren",
+            "typography": "Typografie",
+            "tokens": "Spacing & radius",
+            "logos": "Logo's",
+            "components": "Componenten",
+            "stationery": "Visitekaartje"
+        },
+        "colors": {
+            "lead": "Het Magritte-palet van het project: rustige tinten, gecontroleerd contrast en duidelijke semantische rollen.",
+            "primary": "Merk & actie",
+            "surfaces": "Oppervlakken",
+            "textAndUi": "Tekst & UI",
+            "copy": "Kopiëren",
+            "copied": "Gekopieerd",
+            "usage": {
+                "skyDeep": "Hoofdachtergrond, titels, anker",
+                "action": "Knoppen, actielinks",
+                "sky": "Accent, focus, links op donkere achtergrond",
+                "white": "Licht oppervlak, tekst op donkere achtergrond",
+                "surfaceDark": "Kaarten op geanimeerde achtergrond",
+                "cloud": "Zachte achtergrond, rust",
+                "surfaceSoft": "Secundaire oppervlakken, chips",
+                "footerBg": "Footer-achtergrond",
+                "ink": "Primaire tekst",
+                "muted": "Secundaire tekst",
+                "skySoft": "Randen, zachte scheidingslijnen",
+                "sun": "Warm accentpunt"
+            }
+        },
+        "typography": {
+            "lead": "Een eenvoudige, leesbare hiërarchie op basis van Segoe UI voor interface-tekst en Merriweather voor citaten.",
+            "sampleH1": "Heldere interfaces ontwerpen",
+            "sampleH2": "Een consistent systeem",
+            "sampleH3": "Sectietitel",
+            "sampleBody": "Het designsysteem legt gedeelde fundamenten vast: kleuren, spacing, typografie en componenten. Zo kan je sneller bouwen met een duidelijke en betrouwbare ervaring.",
+            "sampleQuote": "Dit is niet zomaar een mooie interface.",
+            "sampleSmall": "Label, metadata of helptekst"
+        },
+        "tokens": {
+            "lead": "Een korte, regelmatige schaal voor een consistent visueel ritme.",
+            "spacing": "Spacing",
+            "radius": "Radius"
+        },
+        "logos": {
+            "lead": "Ganesha-logovarianten per context. Gebruik de meest leesbare versie en laat voldoende vrije ruimte rond het logo.",
+            "horizontal": "Horizontale versie",
+            "vertical": "Verticale versie",
+            "favicon": "Favicon / icoon",
+            "variantLight": "Lichte achtergrond",
+            "variantSoft": "Zachte achtergrond",
+            "variantDark": "Donkere achtergrond",
+            "variantPrimary": "Primaire versie",
+            "variantAlt": "Variant",
+            "variantDarkAlt": "Donker (alt.)",
+            "variantMono": "Monochroom",
+            "variantMonoAlt": "Monochroom (alt.)",
+            "faviconUsage": "Gebruik op klein formaat (tabblad, avatar)",
+            "altHorizontal": "Horizontaal Ganesha-logo",
+            "altVertical": "Verticaal Ganesha-logo",
+            "altFavicon": "Ganesha-favicon",
+            "rulesTitle": "Gebruiksregels",
+            "doTitle": "Wel",
+            "dontTitle": "Niet",
+            "do1": "Houd voldoende vrije ruimte rond het logo.",
+            "do2": "Gebruik een achtergrond met voldoende contrast.",
+            "do3": "Behoud de verhoudingen en minimale leesbare grootte.",
+            "dont1": "Het logo niet vervormen, draaien of willekeurig herkleuren.",
+            "dont2": "Het logo niet op een drukke of laag-contrast achtergrond plaatsen.",
+            "dont3": "Geen effecten toevoegen ( slagschaduw, outline, verloop)."
+        },
+        "components": {
+            "lead": "Enkele kerncomponenten van het portfolio, met hun states om het UI-gedrag te documenteren.",
+            "buttons": "Knoppen",
+            "badges": "Badges / pills",
+            "card": "Kaart",
+            "stateDefault": "Standaard",
+            "stateHover": "Hover",
+            "stateFocus": "Focus",
+            "stateDisabled": "Uitgeschakeld",
+            "primary": "Primaire actie",
+            "secondary": "Secundaire actie",
+            "examples": "Voorbeelden",
+            "cardTitle": "Kaarttitel",
+            "cardText": "Een korte tekst die een project, UX-case of functie beschrijft, met een duidelijke hiërarchie.",
+            "cardLink": "Project bekijken"
+        },
+        "stationery": {
+            "lead": "Een sobere printtoepassing, afgestemd op het palet en het logo van het systeem.",
+            "front": "Voorkant",
+            "back": "Achterkant",
+            "frontAlt": "Ganesha-visitekaartje — voorkant",
+            "backAlt": "Ganesha-visitekaartje — achterkant"
+        }
+    },
     "GAMES": {
         "native-banner": "Native code",
         "GanopolyDeal": {
