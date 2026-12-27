@@ -29,6 +29,15 @@ interface PortfolioCategory {
 export class PortfolioComponent {
   categories: PortfolioCategory[] = [
     {
+      // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.
+      title: 'PORTFOLIO.title-ia-builder-lab',
+      description: 'PORTFOLIO.desc-ia-builder-lab',
+      image: 'assets/img/portfolio/preview/ia_builder.png',
+      linkInternal: '/ia-builder',
+      imageLoaded: false,
+      badge: 'ai-builder'
+    },
+    {
       title: 'PORTFOLIO.title-games',
       description: 'PORTFOLIO.desc-games',
       image: 'assets/img/portfolio/preview/games.png',
@@ -116,15 +125,6 @@ export class PortfolioComponent {
       image: 'assets/img/portfolio/preview/marco_vigna.png',
       link: 'http://www.vigna2024.ganesha.ovh/',
       imageLoaded: false
-    },
-    {
-      // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.
-      title: 'PORTFOLIO.title-ia-builder-lab',
-      description: 'PORTFOLIO.desc-ia-builder-lab',
-      image: 'assets/img/portfolio/preview/ia_builder.png',
-      linkInternal: '/ia-builder',
-      imageLoaded: false,
-      badge: 'ai-builder'
     }
   ];
 
