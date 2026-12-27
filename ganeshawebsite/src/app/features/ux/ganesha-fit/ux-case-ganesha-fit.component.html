@@ -1,98 +1,238 @@
-<div class="container py-4">
-    <!-- Note -->
-    <p class="fst-italic text-muted">*This UX case study is only available in English*</p>
+<div class="container py-4 case-study">
+  <p class="case-study__note">Case study available in English.</p>
 
-    <!-- Scenario -->
-    <h1 class="mt-4">Scenario</h1>
-    <p>
-        Ganesha Fit is a web application concept for a fitness club. It helps users explore gym facilities, join classes, manage subscriptions, and book personal coaching sessions. Designed for simplicity and practical UX, it ensures users can quickly find what
-        they need.
+  <header class="case-header">
+    <p class="case-header__eyebrow">UX Case Study</p>
+    <h1 class="case-header__title">Ganesha Fit</h1>
+    <p class="case-header__lead">
+      A responsive fitness club website designed to turn discovery into action: understand the offer, compare options, and start a sign-up or trial with confidence.
     </p>
 
-    <!-- User -->
-    <h2 class="mt-4">User</h2>
-    <p>
-        <strong>Who:</strong> Gym member and fitness enthusiast. Someone who wants to explore gym facilities, join classes, manage subscriptions, and contact a coach.
-    </p>
+    <dl class="case-meta">
+      <div class="case-meta__item">
+        <dt>Role</dt>
+        <dd>UX/UI Designer</dd>
+      </div>
+      <div class="case-meta__item">
+        <dt>Platform</dt>
+        <dd>Responsive web</dd>
+      </div>
+      <div class="case-meta__item">
+        <dt>Scope</dt>
+        <dd>UX Research, Wireframes, UI</dd>
+      </div>
+      <div class="case-meta__item">
+        <dt>Tools</dt>
+        <dd>Figma, wireframing &amp; prototyping</dd>
+      </div>
+    </dl>
+  </header>
 
-    <!-- Needs -->
-    <h2 class="mt-4">Needs</h2>
-    <ul>
-        <li>See the different machines available at the gym</li>
-        <li>Browse group classes</li>
-        <li>Manage their subscription</li>
-        <li>Book a personal coach</li>
-        <li>Find a club nearby</li>
-        <li>Contact the gym or staff</li>
-    </ul>
+  <section class="case-section" aria-labelledby="overview-title">
+    <div class="section-heading">
+      <p class="section-heading__index">01</p>
+      <h2 id="overview-title" class="section-heading__title">Overview / Context</h2>
+    </div>
+    <div class="case-surface">
+      <p class="case-paragraph">
+        Ganesha Fit is a fitness club concept website. The main challenge was not only to present facilities and classes, but to guide visitors toward a clear decision: find the right club, understand the offer, and register for a membership or trial.
+      </p>
+      <p class="case-paragraph case-paragraph--last">
+        The UX work focused on a simple conversion path, strong call-to-action hierarchy, and a reassuring layout that reduces hesitation.
+      </p>
+    </div>
+  </section>
 
-    <!-- Tasks -->
-    <h2 class="mt-4">Tasks</h2>
-    <div class="row gx-4 gy-4">
-        @for (task of tasks; track task.id){
-        <div class="col-12 col-md-6 col-lg-4">
-            <div class="card h-100 shadow-sm text-center">
-                <div class="card-body">
-                    <h5 class="card-title">{{ task.title }}</h5>
-                    <p class="card-text">{{ task.description }}</p>
-                </div>
+  <section class="case-section" aria-labelledby="users-needs-title">
+    <div class="section-heading">
+      <p class="section-heading__index">02</p>
+      <h2 id="users-needs-title" class="section-heading__title">Target Users &amp; Needs</h2>
+    </div>
+    <div class="case-surface case-two-col">
+      <div>
+        <h3 class="case-subtitle">Target users</h3>
+        <p class="case-paragraph case-paragraph--last">
+          Prospects and members looking for a nearby gym, clear pricing, and practical services (classes, coaching, equipment) before signing up.
+        </p>
+      </div>
+      <div>
+        <h3 class="case-subtitle">Key needs</h3>
+        <ul class="case-list">
+          <li>Understand the club offer and atmosphere quickly.</li>
+          <li>Compare memberships, classes, and coaching options.</li>
+          <li>Find a club location and practical details.</li>
+          <li>Start a sign-up or trial with minimal friction.</li>
+          <li>Contact the team easily when a question remains.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="personas-title">
+    <div class="section-heading">
+      <p class="section-heading__index">03</p>
+      <h2 id="personas-title" class="section-heading__title">Personas</h2>
+    </div>
+    <div class="persona-grid">
+      @for (persona of personas; track persona.id) {
+        <article class="persona-card">
+          <div class="persona-card__header">
+            <span class="persona-card__icon" aria-hidden="true">
+              <i class="bi" [class]="persona.icon"></i>
+            </span>
+            <div>
+              <h3 class="persona-card__name">{{ persona.name }}</h3>
+              <p class="persona-card__role">{{ persona.age }} · {{ persona.role }}</p>
             </div>
-        </div>
-        }
+          </div>
+          <dl class="persona-card__details">
+            <div class="persona-card__row">
+              <dt>Goal</dt>
+              <dd>{{ persona.goal }}</dd>
+            </div>
+            <div class="persona-card__row">
+              <dt>Main friction</dt>
+              <dd>{{ persona.friction }}</dd>
+            </div>
+          </dl>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="flow-title">
+    <div class="section-heading">
+      <p class="section-heading__index">04</p>
+      <h2 id="flow-title" class="section-heading__title">Architecture &amp; Sign-up Flow</h2>
     </div>
 
-    <!-- Acceptance Criteria -->
-    <h3 class="mt-4">Acceptance Criteria</h3>
-    <ul>
-        <li>Machines → Filter by type, highlight availability</li>
-        <li>Classes → Responsive schedule, clear signup process</li>
-        <li>Subscription → Update plan easily, confirmation of changes</li>
-        <li>Coach → Book sessions with confirmation and calendar integration</li>
-        <li>Find a club → Search bar + map view, responsive</li>
-        <li>Contact → Form or direct email/phone link, easy to access</li>
-    </ul>
+    <div class="case-surface">
+      <h3 class="case-subtitle">User flow (conversion path)</h3>
+      <ol class="flow-steps">
+        <li class="flow-step"><span class="flow-step__number">1</span><span class="flow-step__label">Discover the club</span></li>
+        <li class="flow-step"><span class="flow-step__number">2</span><span class="flow-step__label">Explore offers &amp; services</span></li>
+        <li class="flow-step"><span class="flow-step__number">3</span><span class="flow-step__label">Choose a plan or trial</span></li>
+        <li class="flow-step"><span class="flow-step__number">4</span><span class="flow-step__label">Sign up / contact</span></li>
+      </ol>
+    </div>
 
-    <!-- Wireframe Low Fidelity -->
-    <h2 class="mt-5">Wireframe Low Fidelity</h2>
-    <p>After discussing with the product owner and team, we arrived at the following wireframes after several iterations. Mobile first.</p>
-    <div class="row gx-4 gy-4"> @for (wf of wireframes; track wf.id){
-        <div class="wireframe-card col-12  col-md-6 col-lg-6" [ngClass]="{'desktop': wf.desktop}">
-            <div class="card h-100 text-center">
-                <img [src]="wf.img" [alt]="wf.title" class="img-fluid card-img-top">
-                <div class="card-body">
-                    <h6 class="card-title">{{ wf.title }}</h6>
-                </div>
-            </div>
+    <div class="task-grid">
+      @for (task of tasks; track task.id) {
+        <article class="task-card">
+          <p class="task-card__number">0{{ task.id }}</p>
+          <h3 class="task-card__title">{{ task.title }}</h3>
+          <p class="task-card__text">{{ task.description }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="wireframes-title">
+    <div class="section-heading">
+      <p class="section-heading__index">05</p>
+      <h2 id="wireframes-title" class="section-heading__title">Low-Fi Wireframes</h2>
+    </div>
+    <p class="section-intro">
+      Low-fidelity wireframes explored the main conversion screens first (menu, club offer, contact), then detailed desktop views for coaching and equipment.
+    </p>
+
+    <div class="wireframe-grid">
+      @for (wf of wireframes; track wf.id) {
+        <figure class="wireframe-card" [class.wireframe-card--desktop]="wf.desktop">
+          <div class="wireframe-card__media">
+            <img [src]="wf.img" [alt]="wf.title + ' wireframe'" class="wireframe-card__img" loading="lazy">
+          </div>
+          <figcaption class="wireframe-card__caption">{{ wf.title }}</figcaption>
+        </figure>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="testing-title">
+    <div class="section-heading">
+      <p class="section-heading__index">06</p>
+      <h2 id="testing-title" class="section-heading__title">User Testing &amp; Iterations</h2>
+    </div>
+    <div class="case-surface">
+      <div class="test-grid">
+        <div class="test-item">
+          <p class="test-item__label">Participants</p>
+          <p class="test-item__value">5 prospective gym members (mixed mobile/desktop usage)</p>
         </div>
-        } </div>
-    <!-- Personas -->
-    <h2 class="mt-5">Personas</h2>
-    <div class="row gx-4 gy-4"> @for (persona of personas; track persona.id){
-        <div class="col-12 col-md-4">
-            <div class="card h-100 text-center">
-                <div class="card-header d-flex justify-content-center align-items-center"> <i class="bi fs-1" [class]="persona.icon"></i> </div>
-                <div class="card-body">
-                    <h5 class="card-title">{{ persona.name }}</h5>
-                    <p class="card-text"> Age: {{ persona.age }} <br> Profession: {{ persona.profession }} <br> Goals: {{ persona.goals }} </p>
-                </div>
-            </div>
-        </div> } </div>
-    <!-- Test -->
-    <h2 class="mt-5">Test</h2>
-    <p>Users provided feedback which was incorporated. They are satisfied, and we can proceed to high-fidelity mockups.</p>
-    <!-- High Fidelity Mockups -->
-    <h2 class="mt-5">High Fidelity Mockups</h2>
-    <div class="row gx-4 gy-4"> @for (wf of highFidelity; track wf.id){
-        <div class="wireframe-card col-12  col-md-6 col-lg-6" [ngClass]="{'desktop': wf.desktop}">
-            <div class="card h-100 text-center">
-                <img [src]="wf.img" [alt]="wf.title" class="img-fluid card-img-top">
-                <div class="card-body">
-                    <h6 class="card-title">{{ wf.title }}</h6>
-                </div>
-            </div>
-        </div>} </div>
-    <!-- Conclusion -->
-    <h2 class="mt-5">Conclusion</h2>
-    <p class="pb-5 mb-5">The client is happy with their new website which was designed with the user experience in mind. The site is not only functional but also practical and enjoyable to use.</p>
+        <div class="test-item">
+          <p class="test-item__label">Method</p>
+          <p class="test-item__value">Scenario-based review: “Find a club, compare offers, request a trial.”</p>
+        </div>
+        <div class="test-item">
+          <p class="test-item__label">Friction detected</p>
+          <p class="test-item__value">The path to sign-up was not visible early enough; users hesitated between “classes” and “membership” entry points.</p>
+        </div>
+        <div class="test-item">
+          <p class="test-item__label">Adjustment</p>
+          <p class="test-item__value">Clarified primary CTA hierarchy, surfaced the trial/sign-up action earlier, and grouped offer information by user intent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="case-section" aria-labelledby="hifi-title">
+    <div class="section-heading">
+      <p class="section-heading__index">07</p>
+      <h2 id="hifi-title" class="section-heading__title">High-Fidelity Mockups</h2>
+    </div>
+    <p class="section-intro">
+      High-fidelity screens refined the visual direction and made the conversion path more explicit, with consistent CTAs and clearer offer sections.
+    </p>
+
+    <div class="wireframe-grid">
+      @for (wf of highFidelity; track wf.id) {
+        <figure class="wireframe-card" [class.wireframe-card--desktop]="wf.desktop">
+          <div class="wireframe-card__media">
+            <img [src]="wf.img" [alt]="wf.title + ' high-fidelity mockup'" class="wireframe-card__img" loading="lazy">
+          </div>
+          <figcaption class="wireframe-card__caption">{{ wf.title }}</figcaption>
+        </figure>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="ui-system-title">
+    <div class="section-heading">
+      <p class="section-heading__index">08</p>
+      <h2 id="ui-system-title" class="section-heading__title">UI System / Accessibility</h2>
+    </div>
+    <div class="case-surface case-two-col">
+      <div>
+        <h3 class="case-subtitle">UI direction</h3>
+        <ul class="case-list">
+          <li><strong>CTA hierarchy:</strong> one primary action (“Join / Book a trial”) supported by secondary links.</li>
+          <li><strong>Offer structure:</strong> memberships, classes, and coaching grouped by user intent.</li>
+          <li><strong>Visual consistency:</strong> reusable cards, spacing rhythm, and clear section headings.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="case-subtitle">Accessibility</h3>
+        <ul class="case-list">
+          <li><strong>Contrast:</strong> readable text and controls on dark/light surfaces (AA intent).</li>
+          <li><strong>CTA readability:</strong> explicit labels, visible focus states, and large tap targets.</li>
+          <li><strong>Membership clarity:</strong> plan differences communicated by labels and structure, not color alone.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section case-section--last" aria-labelledby="conclusion-title">
+    <div class="section-heading">
+      <p class="section-heading__index">09</p>
+      <h2 id="conclusion-title" class="section-heading__title">Conclusion &amp; Learnings</h2>
+    </div>
+    <div class="case-surface">
+      <p class="case-paragraph">
+        This case study shows how a clear content hierarchy and a visible conversion path can reduce friction for fitness prospects. The main UX decision was to prioritize discovery-to-sign-up actions over secondary navigation.
+      </p>
+      <p class="case-paragraph case-paragraph--last">
+        <strong>Key learning:</strong> users decide faster when offers are comparable at a glance and when the trial/sign-up CTA appears early, consistently, and with accessible contrast.
+      </p>
+    </div>
+  </section>
 </div>

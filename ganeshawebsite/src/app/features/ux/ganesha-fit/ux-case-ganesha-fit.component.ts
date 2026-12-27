@@ -5,9 +5,23 @@ interface Persona {
   id: number;
   name: string;
   age: number;
-  profession: string;
-  goals: string;
+  role: string;
+  goal: string;
+  friction: string;
   icon: string;
+}
+
+interface WireframeItem {
+  id: number;
+  title: string;
+  img: string;
+  desktop?: boolean;
+}
+
+interface TaskItem {
+  id: number;
+  title: string;
+  description: string;
 }
 
 @Component({
@@ -18,56 +32,58 @@ interface Persona {
   styleUrl: './ux-case-ganesha-fit.component.scss'
 })
 export class UxCaseGaneshaFitComponent {
-  personas: Persona[] = [
+  readonly personas: Persona[] = [
     {
       id: 1,
       name: 'Alex',
       age: 28,
-      profession: 'Software Engineer',
-      goals: 'Wants to maintain fitness and join group classes',
+      role: 'Software Engineer',
+      goal: 'Stay active with flexible classes near home.',
+      friction: 'Needs to compare clubs and schedules quickly before committing.',
       icon: 'bi-person-circle'
     },
     {
       id: 2,
       name: 'Sophie',
       age: 34,
-      profession: 'Marketing Manager',
-      goals: 'Looking for personal coaching and nutrition advice',
+      role: 'Marketing Manager',
+      goal: 'Find coaching and a plan adapted to her routine.',
+      friction: 'Subscription options feel unclear when pricing is not structured.',
       icon: 'bi-person-circle'
     },
     {
       id: 3,
       name: 'John',
       age: 42,
-      profession: 'Freelancer',
-      goals: 'Interested in flexible membership and finding nearby clubs',
+      role: 'Freelancer',
+      goal: 'Join a nearby club with a no-pressure trial.',
+      friction: 'Hesitates when the sign-up path feels long or ambiguous.',
       icon: 'bi-person-circle'
     }
   ];
 
-  // Images / wireframes
-  wireframes = [
-    { id:1, title: 'Menu', img: 'assets/img/ux/ganesha-fit/wireframe-menu.png' },
-    { id:2, title: 'Club', img: 'assets/img/ux//ganesha-fit/wireframe-club.png' },
-    { id:3, title: 'Contact', img: 'assets/img/ux//ganesha-fit/wireframe-contact.png' },
-    { id:4, title: 'Coaching', img: 'assets/img/ux//ganesha-fit/wireframe-coaching.png', desktop: true },
-    { id:5, title: 'Machines', img: 'assets/img/ux//ganesha-fit/wireframe-machines.png', desktop: true }
+  readonly wireframes: WireframeItem[] = [
+    { id: 1, title: 'Menu', img: 'assets/img/ux/ganesha-fit/wireframe-menu.png' },
+    { id: 2, title: 'Club', img: 'assets/img/ux/ganesha-fit/wireframe-club.png' },
+    { id: 3, title: 'Contact', img: 'assets/img/ux/ganesha-fit/wireframe-contact.png' },
+    { id: 4, title: 'Coaching', img: 'assets/img/ux/ganesha-fit/wireframe-coaching.png', desktop: true },
+    { id: 5, title: 'Machines', img: 'assets/img/ux/ganesha-fit/wireframe-machines.png', desktop: true }
   ];
 
-  highFidelity = [
-    { id:1, title: 'Menu', img: 'assets/img/ux/ganesha-fit/high-menu.png' },
-    { id:2, title: 'Club', img: 'assets/img/ux//ganesha-fit/high-club.png' },
-    { id:3, title: 'Contact', img: 'assets/img/ux//ganesha-fit/high-contact.png' },
-    { id:4, title: 'Coaching', img: 'assets/img/ux//ganesha-fit/high-coaching.png', desktop: true },
-    { id:5, title: 'Machines', img: 'assets/img/ux//ganesha-fit/high-machines.png', desktop: true }
+  readonly highFidelity: WireframeItem[] = [
+    { id: 1, title: 'Menu', img: 'assets/img/ux/ganesha-fit/high-menu.png' },
+    { id: 2, title: 'Club', img: 'assets/img/ux/ganesha-fit/high-club.png' },
+    { id: 3, title: 'Contact', img: 'assets/img/ux/ganesha-fit/high-contact.png' },
+    { id: 4, title: 'Coaching', img: 'assets/img/ux/ganesha-fit/high-coaching.png', desktop: true },
+    { id: 5, title: 'Machines', img: 'assets/img/ux/ganesha-fit/high-machines.png', desktop: true }
   ];
 
-  tasks = [
-      {id:1, title:'Explore machines', description:'List of machines, descriptions, usage tips'},
-      {id:2, title:'Browse classes', description:'Schedule, class info, sign up / cancel'},
-      {id:3, title:'Manage subscription', description:'View plan, upgrade/downgrade, payment info'},
-      {id:4, title:'Book a coach', description:'List available coaches, book session, calendar integration'},
-      {id:5, title:'Find a club', description:'Search clubs by location, map, details'},
-      {id:6, title:'Contact', description:'Contact form, email, phone, chat option'}
-    ]
+  readonly tasks: TaskItem[] = [
+    { id: 1, title: 'Discover the club', description: 'Understand the offer, facilities, and atmosphere at a glance.' },
+    { id: 2, title: 'Compare offers', description: 'Review classes, coaching, and membership options by need.' },
+    { id: 3, title: 'Find a nearby club', description: 'Locate a club and check practical information quickly.' },
+    { id: 4, title: 'Book a coach', description: 'Choose a coach and request a session with minimal effort.' },
+    { id: 5, title: 'Start sign-up / trial', description: 'Complete a short, clear registration or trial request flow.' },
+    { id: 6, title: 'Contact the team', description: 'Reach the club through a visible and accessible contact path.' }
+  ];
 }
