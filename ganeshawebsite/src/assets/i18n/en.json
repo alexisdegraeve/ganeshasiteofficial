@@ -122,7 +122,14 @@
         "btn-explore": "Explore",
         "btn-download": "Download",
         "btn-viewgallery": "View Gallery",
-        "btn-view": "View"
+        "btn-view": "View",
+        "title-ia-builder-lab": "AI Builder Lab",
+        "desc-ia-builder-lab": "AI prototype space: games and web experiences deployed on subdomains (Christmas showcase, mini-games and experiments).",
+        "badge-native": "Native code",
+        "badge-ai-assisted": "AI-assisted",
+        "badge-ai-builder": "AI Builder",
+        "link-3d-live": "View the mesh in real time",
+        "archive-pdf-link": "Download my PDF portfolio (company archives)"
     },
     "ABOUT": {
         "university": "University of Namur",

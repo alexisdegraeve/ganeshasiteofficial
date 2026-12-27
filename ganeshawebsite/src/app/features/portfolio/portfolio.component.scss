@@ -1,4 +1,4 @@
-﻿@use '../../../styles/tokens' as *;
+@use '../../../styles/tokens' as *;
 // Fond bleu ciel uniforme sur toute la page (la banniere lune s'y fond) ;
 // cartes opaques sombres : texte blanc toujours lisible.
 :host {
@@ -59,6 +59,88 @@
 .card-img-top {
     height: 12.5rem;
     object-fit: cover;
+}
+
+
+.portfolio-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: var(--ux-space-5);
+}
+
+.portfolio-badge {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    padding: var(--ux-space-1) var(--ux-space-3);
+    border-radius: var(--ux-radius-pill);
+    font-size: var(--ux-font-size-xs);
+    font-weight: var(--ux-font-weight-medium);
+    letter-spacing: var(--ux-letter-spacing-wide);
+    line-height: var(--ux-line-height-tight);
+    color: color-mix(in srgb, var(--ux-color-white) 80%, transparent);
+    background: color-mix(in srgb, var(--ux-color-black) 35%, transparent);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 14%, transparent);
+    white-space: nowrap;
+}
+
+.portfolio-badge--ai-assisted {
+    border-color: color-mix(in srgb, var(--ux-color-info) 35%, transparent);
+}
+
+.portfolio-badge--ai-builder {
+    border-color: color-mix(in srgb, var(--ux-color-accent) 35%, transparent);
+}
+
+.portfolio-inline-link {
+    align-self: flex-start;
+    font-size: var(--ux-font-size-sm);
+    color: var(--ux-color-link-on-dark);
+    text-decoration: none;
+    border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-link-on-dark) 45%, transparent);
+    transition: color var(--ux-motion-fast), border-color var(--ux-motion-fast);
+    margin-top: calc(var(--ux-space-2) * -1);
+
+    &:hover,
+    &:focus-visible {
+        color: var(--ux-color-white);
+        border-bottom-color: color-mix(in srgb, var(--ux-color-white) 55%, transparent);
+    }
+}
+
+.portfolio-archive-banner {
+    margin-top: var(--ux-space-6);
+    padding-top: var(--ux-space-4);
+    border-top: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 10%, transparent);
+    display: flex;
+    justify-content: center;
+}
+
+.portfolio-archive-banner__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ux-space-2);
+    color: color-mix(in srgb, var(--ux-color-white) 72%, transparent);
+    font-size: var(--ux-font-size-sm);
+    text-decoration: none;
+    padding: var(--ux-space-2) var(--ux-space-3);
+    border-radius: var(--ux-radius-sm);
+    border: var(--ux-border-width-thin) solid transparent;
+    transition: color var(--ux-motion-fast), border-color var(--ux-motion-fast), background-color var(--ux-motion-fast);
+
+    &:hover,
+    &:focus-visible {
+        color: var(--ux-color-white);
+        border-color: color-mix(in srgb, var(--ux-color-white) 16%, transparent);
+        background: color-mix(in srgb, var(--ux-color-white) 4%, transparent);
+    }
+}
+
+.portfolio-archive-banner__icon {
+    display: inline-flex;
+    align-items: center;
+    opacity: 0.85;
 }
 
 // Boutons des cartes Portfolio : alignés à gauche (pas centrés).
@@ -185,7 +267,7 @@
     align-items: center;
     justify-content: center;
     background-color: color-mix(in srgb, var(--ux-color-black) 90%, transparent);
-    border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 8%, transparent);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 12%, transparent);
 }
 
 .portfolio-body {

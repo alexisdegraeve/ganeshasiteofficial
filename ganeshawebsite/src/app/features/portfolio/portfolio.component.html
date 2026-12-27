@@ -29,7 +29,7 @@
       <!-- Card Template -->
       @for (category of categories; track category; let i = $index) {
         <div class="col-md-4 ">
-          <div class="card h-100 shadow ">
+          <div class="card h-100 shadow portfolio-card">
             <!-- Placeholder while image is loading -->
             @if (!category.imageLoaded ) {
               <div class="placeholder-glow ">
@@ -41,13 +41,21 @@
               <img [hidden]="!category.imageLoaded " [src]="category.image " [class]="category.class" class="card-img-top " [alt]="category.title " (load)="onImageLoad(i) ">
             </div>
             <div class="card-body flex-grow-1 portfolio-body">
+              <div class="portfolio-card-top">
+                <span class="portfolio-badge" [class.portfolio-badge--native]="category.badge === 'native'" [class.portfolio-badge--ai-assisted]="category.badge === 'ai-assisted'" [class.portfolio-badge--ai-builder]="category.badge === 'ai-builder'">
+                  {{ ('PORTFOLIO.badge-' + category.badge) | translate }}
+                </span>
+              </div>
               <h5 class="card-title " [innerHTML]="(category.title | translate) "></h5>
               <p class="card-text " [innerHTML]="(category.description | translate) "></p>
+              @if (category.title === 'PORTFOLIO.title-3D') {
+                <a class="portfolio-inline-link" routerLink="/3d-live">{{ 'PORTFOLIO.link-3d-live' | translate }}</a>
+              }
               @if (!category.imageLoaded ) {
                 <div class="skeleton skeleton-button btn btn-outline-light mt-3 mb-4"></div>
               }
               @if (category.gallery ) {
-                <button [hidden]="!category.imageLoaded " class="btn btn-outline-light mt-3 mb-4 " data-bs-toggle="modal " data-bs-target="#galleryModal " (click)="loadGallery(category) " [innerHTML]="( 'PORTFOLIO.btn-viewgallery' | translate) ">
+                <button [hidden]="!category.imageLoaded " class="btn btn-outline-light mt-3 mb-4 " data-bs-toggle="modal " data-bs-target="#galleryModal " (click)="loadGallery(category) " [innerHTML]="( 'PORTFOLIO.btn-visit' | translate) ">
                 </button>
               }
               @if (category.linkInternal ) {
@@ -58,14 +66,20 @@
                 <a [hidden]="!category.imageLoaded " [href]="category.link " class="btn btn-outline-light mt-3 mb-4" target="_blank " [innerHTML]="( 'PORTFOLIO.btn-visit' | translate) ">
                 </a>
               }
-              @if (category.download ) {
-                <a [hidden]="!category.imageLoaded " [href]="category.download " class="btn btn-outline-light mt-3 mb-4" download [innerHTML]="( 'PORTFOLIO.btn-download' | translate) ">
-                </a>
-              }
             </div>
           </div>
         </div>
       }
+    </div>
+
+    <!-- Lien secondaire (hors grille) : archive PDF entreprises -->
+    <div class="portfolio-archive-banner">
+      <a class="portfolio-archive-banner__link" href="assets/pdf/portfolio_adg.pdf" download>
+        <span class="portfolio-archive-banner__icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+        </span>
+        <span>{{ 'PORTFOLIO.archive-pdf-link' | translate }}</span>
+      </a>
     </div>
   </div>
   <!-- Modal for Gallery -->

@@ -122,7 +122,14 @@
         "btn-explore": "Explore",
         "btn-download": "Downloaden",
         "btn-viewgallery": "Galerij bekijken",
-        "btn-view": "Bekijken"
+        "btn-view": "Bekijken",
+        "title-ia-builder-lab": "AI Builder Lab",
+        "desc-ia-builder-lab": "AI-prototyperuimte: games en webervaringen op subdomeinen (kerstvitrine, mini-games en experimenten).",
+        "badge-native": "Native code",
+        "badge-ai-assisted": "AI-ondersteund",
+        "badge-ai-builder": "AI Builder",
+        "link-3d-live": "Bekijk de mesh in realtime",
+        "archive-pdf-link": "Download mijn PDF-portfolio (bedrijfsarchief)"
     },
     "ABOUT": {
         "university": "Universiteit van Namen",
