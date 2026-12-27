@@ -131,7 +131,7 @@ export class PortfolioComponent {
       // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.
       title: 'PORTFOLIO.title-ia-builder-lab',
       description: 'PORTFOLIO.desc-ia-builder-lab',
-      image: 'assets/img/portfolio/preview/digital_creation.png',
+      image: 'assets/img/portfolio/preview/ia_builder.png',
       linkInternal: '/ia-builder',
       imageLoaded: false,
       badge: 'ai-builder'
