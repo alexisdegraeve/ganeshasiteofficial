@@ -65,6 +65,23 @@
   line-height: var(--ux-line-height-relaxed);
 }
 
+.card-text p {
+  margin: 0 0 var(--ux-space-2) 0;
+}
+
+.card-text ul {
+  margin: 0;
+  padding-left: var(--ux-space-4);
+}
+
+.card-text li {
+  margin-bottom: var(--ux-space-1);
+}
+
+.card-text li:last-child {
+  margin-bottom: 0;
+}
+
 .ia-builder-card__meta {
   margin: 0 0 var(--ux-space-2) 0;
   font-size: var(--ux-font-size-xs);

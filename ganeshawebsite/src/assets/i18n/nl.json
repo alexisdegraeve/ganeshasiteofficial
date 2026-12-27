@@ -203,41 +203,42 @@
         }
     },
     "GAMES": {
+        "native-banner": "100% native, handgemaakte code (geen generatieve AI in code/gameplay)",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
-            "description": "<p>Ganopoly Deal is een strategisch kaartspel geïnspireerd op Monopoly, volledig ontworpen en ontwikkeld door mij.</p><ul><li>Design en UX/UI zelf gemaakt (Figma → implementatie)</li><li>Ontwikkeld met Angular 21 en Bootstrap 5</li><li>Gemiddelde AI voor computergestuurde tegenstanders</li><li>Responsief en mobielvriendelijk</li></ul>"
+            "description": "<p>Strategisch kaartspel geïnspireerd op Monopoly.</p><ul><li>Angular 21, Bootstrap 5, UX/UI-traject Figma → implementatie</li><li>AI-tegenstanders (gemiddelde moeilijkheid), mobiel responsive</li></ul>"
         },
         "GaneshaBattlefield": {
             "title": "Ganesha Battlefield",
-            "description": "<p>Ganesha Battlefield is een strategisch Zeeslag-spel, volledig door mij ontworpen en ontwikkeld.</p><ul><li>Design en UX/UI door mijzelf gemaakt (Figma → implementatie)</li><li>Ontwikkeld met Angular 21 en Bootstrap 5</li><li>Middelmatige AI die de scheepsposities ongeveer analyseert</li><li>Responsive en mobielvriendelijk</li></ul>"
+            "description": "<p>Tactisch Zeeslag-spel met beurten.</p><ul><li>Angular 21, Bootstrap 5, UX/UI-design Figma → implementatie</li><li>AI met benaderende positie-inschatting van schepen, mobiel responsive</li></ul>"
         },
         "GaneshaSudoku": {
             "title": "Ganesha Sudoku",
-            "description": "Een volledige Sudoku-game, volledig ontworpen en ontwikkeld door mijzelf met React 19.2, ViteJS en Chakra-UI. De puzzels worden gegenereerd met een backtracking-algoritme. Design en UX/UI door mijzelf gemaakt. Mobielvriendelijk. Veel plezier!"
+            "description": "<p>Volledige Sudoku met rastergeneratie via backtracking.</p><ul><li>React 19.2, Vite, Chakra UI, maatwerk design & UX/UI</li><li>Mobielvriendelijk</li></ul>"
         },
         "GaneshaFour": {
             "title": "Ganesha Four",
-            "description": "Een vernieuwde versie van Vier op een Rij, ontwikkeld met Angular 19 en Bootstrap 5.3.3. Design en animaties door mij ontworpen. Compatibel met smartphones. Good Game!"
+            "description": "<p>Vier op een rij herwerkt met eigen animaties.</p><ul><li>Angular 19, Bootstrap 5.3.3, eigen UI & animaties</li><li>Responsive op smartphone</li></ul>"
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
-            "description": "Het klassieke OXO-spel, volledig ontworpen en ontwikkeld met ReactJS 19. Smartphone-vriendelijk, snel en leuk. Veel speelplezier!"
+            "description": "<p>Boter-kaas-en-eieren (OXO) voor snelle potjes.</p><ul><li>React 19, maatwerk UI</li><li>Mobielvriendelijk</li></ul>"
         },
         "LangCards": {
             "title": "Ganesha - Lang Cards",
-            "description": "Een flashcardspel om talen te leren, waaronder Nederlands (niveau B 2.4), Spaans (beginnersniveau) en Engels (gevorderd niveau). Een leuke en speelse manier om je woordenschat te versterken!"
+            "description": "<p>Meertalige flashcards gericht op woordenschat.</p><ul><li>Nederlands (B2.4), Spaans (beginner), Engels (gevorderd)</li><li>Speelse en responsive aanpak</li></ul>"
         },
         "Gano": {
-            "title": "Gano - Parodie van Uno",
-            "description": "Een leuk kaartspel geïnspireerd op Uno, ontworpen en ontwikkeld met Angular 19 en Bootstrap. <strong>Nu beschikbaar op Tablet en Smartphone!</strong> Ik heb het ontwerp volledig vernieuwd voor een nog betere ervaring. Veel plezier! <em>GG (Good Game)!</em>"
+            "title": "Gano - Uno-parodie",
+            "description": "<p>Kaartspel geïnspireerd op Uno, met vernieuwde interface.</p><ul><li>Angular 19, Bootstrap</li><li>Geoptimaliseerd voor tablets & smartphones</li></ul>"
         },
         "Champion": {
-            "title": "QPUC 4 op een Rij",
-            "description": "Het spel is beschikbaar in het Frans en geïnspireerd op het beroemde 'Question pour un Champion'. Ontwikkeld met ReactJS 19 en Vite, en maakt gebruik van Bootstrap voor een responsieve en soepele ervaring. Je kunt het ook op je smartphone spelen!"
+            "title": "QPUC 4 op een rij",
+            "description": "<p>Quiz geïnspireerd op Questions pour un champion (FR).</p><ul><li>React 19, Vite, Bootstrap</li><li>Mobiel responsive</li></ul>"
         },
         "EscapeGame": {
-            "title": "Escape Game - Super Mario Thema",
-            "description": "Een chatbot in een escape game met een Super Mario-thema, volledig ontwikkeld door mij als onderdeel van mijn Master's thesis in Computer Science. <strong>Ik ben afgestudeerd met lof.</strong> Het is onlangs geüpgraded naar Angular 19, geoptimaliseerd voor smartphones en herontworpen met behulp van Bootstrap om een responsieve en soepele ervaring op elk apparaat te garanderen."
+            "title": "Escape Game - Super Mario-thema",
+            "description": "<p>Narratieve escape-game-chatbot gemaakt in het kader van mijn masterthesis in de informatica (diploma behaald met onderscheiding).</p><ul><li>Super Mario-thema, geüpdatet naar Angular 19</li><li>Bootstrap-redesign, mobiel responsive</li></ul>"
         },
         "play": "SPELEN!",
         "github": "GitHub"

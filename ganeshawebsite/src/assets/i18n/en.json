@@ -203,41 +203,42 @@
         }
     },
     "GAMES": {
+        "native-banner": "100% native, handcrafted code (no generative AI in code/gameplay)",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
-            "description": "<p>Ganopoly Deal is a strategic card game inspired by Monopoly, fully designed and developed by me.</p><ul><li>Design and UX/UI crafted by myself (Figma → implementation)</li><li>Developed with Angular 21 and Bootstrap 5</li><li>Medium difficulty AI for computer opponents</li><li>Responsive and mobile-friendly</li></ul>"
+            "description": "<p>Strategic card game inspired by Monopoly.</p><ul><li>Angular 21, Bootstrap 5, UX/UI journey Figma → implementation</li><li>AI opponents (medium difficulty), mobile-responsive</li></ul>"
         },
         "GaneshaBattlefield": {
             "title": "Ganesha Battlefield",
-            "description": "<p>Ganesha Battlefield is a strategy Battleship game, fully designed and developed by me.</p><ul><li>Design and UX/UI crafted by myself (Figma → implementation)</li><li>Developed with Angular 21 and Bootstrap 5</li><li>Computer AI with medium difficulty, analyzes approximate ship positions</li><li>Responsive and mobile-friendly</li></ul>"
+            "description": "<p>Tactical turn-based Battleship game.</p><ul><li>Angular 21, Bootstrap 5, UX/UI design Figma → implementation</li><li>AI with approximate ship-position estimation, mobile-responsive</li></ul>"
         },
         "GaneshaSudoku": {
             "title": "Ganesha Sudoku",
-            "description": "A full Sudoku game, entirely designed and developed by me using React 19.2, ViteJS, and Chakra-UI. Puzzle grids are generated with a backtracking algorithm. Design and UX/UI crafted by myself. Mobile-friendly. Enjoy the game!"
+            "description": "<p>Complete Sudoku with backtracking grid generation.</p><ul><li>React 19.2, Vite, Chakra UI, custom design & UX/UI</li><li>Mobile-friendly</li></ul>"
         },
         "GaneshaFour": {
             "title": "Ganesha Four",
-            "description": "A fresh take on Connect Four, developed using Angular 19 and Bootstrap 5.3.3. Design and animations crafted by me. Mobile-friendly. Good Game!"
+            "description": "<p>Connect Four reimagined with dedicated animations.</p><ul><li>Angular 19, Bootstrap 5.3.3, custom UI & animations</li><li>Smartphone-responsive</li></ul>"
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
-            "description": "The classic OXO game, fully designed and developed using ReactJS 19. Mobile-friendly, fast, and fun. Good game!"
+            "description": "<p>Tic-tac-toe (OXO) built for quick matches.</p><ul><li>React 19, custom UI</li><li>Mobile-friendly</li></ul>"
         },
         "LangCards": {
             "title": "Ganesha - Lang Cards",
-            "description": "A flashcard game to help you learn languages, including Dutch (level B 2.4), Spanish (beginner level), and English (advanced level). A fun and engaging way to improve your vocabulary while having fun!"
+            "description": "<p>Multilingual flashcards focused on vocabulary.</p><ul><li>Dutch (B2.4), Spanish (beginner), English (advanced)</li><li>Playful, responsive approach</li></ul>"
         },
         "Gano": {
-            "title": "Gano - Parody of Uno",
-            "description": "A fun card game inspired by Uno, designed and developed with Angular 19 and Bootstrap. <strong>Now available on Tablet and Smartphone!</strong> I’ve completely revamped the design for an even better experience. Have fun! <em>GG (Good Game)!</em>"
+            "title": "Gano - Uno Parody",
+            "description": "<p>Card game inspired by Uno, with a redesigned interface.</p><ul><li>Angular 19, Bootstrap</li><li>Optimized for tablets & smartphones</li></ul>"
         },
         "Champion": {
             "title": "QPUC 4 in a Row",
-            "description": "The game is available in French and inspired by the famous 'Question pour un Champion'. Developed using ReactJS 19 and Vite, it also uses Bootstrap for a responsive and smooth experience. You can also play it on your smartphone!"
+            "description": "<p>Quiz inspired by Questions pour un champion (FR).</p><ul><li>React 19, Vite, Bootstrap</li><li>Mobile-responsive</li></ul>"
         },
         "EscapeGame": {
             "title": "Escape Game - Super Mario Theme",
-            "description": "A chatbot in an escape game with a Super Mario theme, developed as part of my Master's thesis in Computer Science. <strong>I graduated with honors.</strong> It has recently been upgraded to Angular 19, optimized for smartphones, and redesigned using Bootstrap to ensure a responsive and smooth experience on any device."
+            "description": "<p>Narrative escape-game chatbot created as part of my Master's thesis in Computer Science (graduated with honors).</p><ul><li>Super Mario theme, upgraded to Angular 19</li><li>Bootstrap redesign, mobile-responsive</li></ul>"
         },
         "play": "PLAY!",
         "github": "GitHub"

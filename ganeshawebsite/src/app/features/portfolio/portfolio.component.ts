@@ -16,7 +16,7 @@ interface PortfolioCategory {
   gallery?: string[];
   class?: string;
   imageLoaded: boolean;
-  badge: PortfolioBadge;
+  badge?: PortfolioBadge;
 }
 
 @Component({
@@ -42,8 +42,7 @@ export class PortfolioComponent {
       image: 'assets/img/portfolio/preview/graphical_chart.png',
       linkInternal: '/brandguidelines',
       class: '',
-      imageLoaded: false,
-      badge: 'ai-assisted'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-uxcases',
@@ -58,56 +57,49 @@ export class PortfolioComponent {
       description: 'PORTFOLIO.desc-workshop-draw',
       image: 'assets/img/portfolio/preview/drawing.png',
       linkInternal: '/draw',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-3D',
       description: 'PORTFOLIO.desc-3D',
       image: 'assets/img/portfolio/preview/3d.png',
       linkInternal: '/gallery3D',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-digital-draw',
       description: 'PORTFOLIO.desc-workshop-illustrator',
       image: 'assets/img/portfolio/preview/vector.png',
       linkInternal: '/illustrator',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-mockups',
       description: 'PORTFOLIO.desc-mockups',
       image: 'assets/img/portfolio/preview/highmockup.png',
       linkInternal: '/mockups',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-workshop-photoshop',
       description: 'PORTFOLIO.desc-workshop-photoshop',
       image: 'assets/img/portfolio/preview/digital_creation.png',
       linkInternal: '/photoshop',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-workshop-indesign',
       description: 'PORTFOLIO.desc-workshop-indesign',
       image: 'assets/img/portfolio/preview/publications.png',
       linkInternal: '/indesign',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-architecture',
       description: 'PORTFOLIO.desc-architecture',
       image: 'assets/img/portfolio/preview/architecture.png',
       linkInternal: '/galleryarch',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-businesscards',
@@ -116,16 +108,14 @@ export class PortfolioComponent {
       gallery: [
         'assets/img/card_visit_bert.jpg',
       ],
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       title: 'PORTFOLIO.title-marcovigna',
       description: 'PORTFOLIO.desc-marcovigna',
       image: 'assets/img/portfolio/preview/marco_vigna.png',
       link: 'http://www.vigna2024.ganesha.ovh/',
-      imageLoaded: false,
-      badge: 'native'
+      imageLoaded: false
     },
     {
       // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.

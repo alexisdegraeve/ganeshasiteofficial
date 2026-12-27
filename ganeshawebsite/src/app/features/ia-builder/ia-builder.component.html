@@ -1,4 +1,4 @@
-﻿<div class="container py-4">
+<div class="container py-4">
   <app-page-header [title]="'IA_BUILDER.page-title'" [back]="'/portfolio'"></app-page-header>
 
   <div class="ia-builder-intro">
@@ -24,7 +24,7 @@
           <div class="card-body">
             <p class="ia-builder-card__meta">{{ 'IA_BUILDER.directed-by' | translate }}</p>
             <h5 class="card-title">{{ project.title | translate }}</h5>
-            <p class="card-text" [innerHTML]="(project.description | translate)"></p>
+            <div class="card-text" [innerHTML]="(project.description | translate)"></div>
           </div>
           <div class="card-footer d-flex">
             <a [href]="project.playUrl" class="btn btn-outline-light ia-builder-play" target="_blank" [ngClass]="{ 'disabled': !project.playUrl }" [attr.aria-disabled]="!project.playUrl ? 'true' : null" role="button">

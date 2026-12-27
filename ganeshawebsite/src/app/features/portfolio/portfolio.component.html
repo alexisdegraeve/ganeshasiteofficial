@@ -42,9 +42,11 @@
             </div>
             <div class="card-body flex-grow-1 portfolio-body">
               <div class="portfolio-card-top">
-                <span class="portfolio-badge" [class.portfolio-badge--native]="category.badge === 'native'" [class.portfolio-badge--ai-assisted]="category.badge === 'ai-assisted'" [class.portfolio-badge--ai-builder]="category.badge === 'ai-builder'">
-                  {{ ('PORTFOLIO.badge-' + category.badge) | translate }}
-                </span>
+                @if (category.badge) {
+                  <span class="portfolio-badge" [class.portfolio-badge--native]="category.badge === 'native'" [class.portfolio-badge--ai-assisted]="category.badge === 'ai-assisted'" [class.portfolio-badge--ai-builder]="category.badge === 'ai-builder'">
+                    {{ ('PORTFOLIO.badge-' + category.badge) | translate }}
+                  </span>
+                }
               </div>
               <h5 class="card-title " [innerHTML]="(category.title | translate) "></h5>
               <p class="card-text " [innerHTML]="(category.description | translate) "></p>

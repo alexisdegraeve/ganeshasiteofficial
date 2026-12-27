@@ -1,4 +1,42 @@
-﻿img.battlefield.card-img-top {
+.games-native-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ux-space-2);
+    margin: 0 0 var(--ux-space-5) 0;
+    padding: var(--ux-space-2) var(--ux-space-4);
+    border-radius: var(--ux-radius-pill);
+    font-size: var(--ux-font-size-sm);
+    font-weight: var(--ux-font-weight-medium);
+    color: color-mix(in srgb, var(--ux-color-white) 86%, transparent);
+    background: color-mix(in srgb, var(--ux-color-black) 28%, transparent);
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 14%, transparent);
+}
+
+.games-native-banner__dot {
+    width: var(--ux-space-2);
+    height: var(--ux-space-2);
+    border-radius: 50%;
+    background: var(--ux-color-sky-soft);
+    flex-shrink: 0;
+}
+
+.card-text p {
+    margin: 0 0 var(--ux-space-2) 0;
+}
+
+.card-text ul {
+    margin: 0;
+    padding-left: var(--ux-space-4);
+}
+
+.card-text li {
+    margin-bottom: var(--ux-space-1);
+}
+
+.card-text li:last-child {
+    margin-bottom: 0;
+}
+img.battlefield.card-img-top {
     object-fit: contain !important;
     background: linear-gradient(180deg, #018fcf, #027bb3);
 }
