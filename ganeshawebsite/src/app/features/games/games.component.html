@@ -1,9 +1,6 @@
 <div class="container py-4">
     <app-page-header [title]="'PORTFOLIO.title-games'" [back]="'/portfolio'"></app-page-header>
-    <p class="games-native-banner">
-        <span aria-hidden="true"></span> {{ 'GAMES.native-banner' | translate }}
-    </p>
-    <div class="row g-4">
+  <div class="row g-4">
         <!-- Génération dynamique des cartes de jeux -->
         @for (game of games; track game; let i = $index) {
         <div class="col-md-4">

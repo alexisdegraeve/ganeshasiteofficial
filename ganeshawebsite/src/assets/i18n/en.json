@@ -203,7 +203,7 @@
         }
     },
     "GAMES": {
-        "native-banner": "100% native, handcrafted code (no generative AI in code/gameplay)",
+        "native-banner": "Native code",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
             "description": "<p>Strategic card game inspired by Monopoly.</p><ul><li>Angular 21, Bootstrap 5, UX/UI journey Figma → implementation</li><li>AI opponents (medium difficulty), mobile-responsive</li></ul>"
