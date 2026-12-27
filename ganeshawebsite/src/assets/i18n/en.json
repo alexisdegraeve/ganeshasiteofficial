@@ -191,15 +191,15 @@
         "github": "View code on GitHub",
         "pokemon-uno": {
             "title": "Pokémon UNO",
-            "description": "A UNO game reimagined with a Pokémon vibe. I led the project (game design, rules, visual direction) with AI as a development accelerator."
+            "description": "<p>A UNO card game reworked in the Pokémon universe. Play with 2 human players on the same screen or 1 human against 3 bots, with custom names, persistent best scores, and simple end-of-game animations.</p><ul><li>Angular 22, strict TypeScript, custom CSS, no backend</li><li>Local TypeScript game engine, localStorage scores, FR / EN</li></ul>"
         },
-        "ganopoly": {
-            "title": "Ganopoly",
-            "description": "A Monopoly-style game redesigned in my own universe. I directed the mechanics, visual identity, and integration, using AI to iterate faster."
+        "wonderland-deal": {
+            "title": "Wonderland Deal",
+            "description": "<p>A whimsical card game inspired by Alice in Wonderland and Monopoly Deal mechanics. Features large interactive 3D-flipping cards and a reactive game engine running 100% in the browser.</p><ul><li>Angular 22, Signals, standalone components, strict TypeScript</li><li>UX/UI direction and development piloted with OpenCode AI</li></ul>"
         },
         "christmas-shop": {
-            "title": "Christmas Showcase",
-            "description": "A fictional Christmas decoration shop website built with Angular. UX/UI design, content, and development were directed by me with AI assistance."
+            "title": "Xmas Shop",
+            "description": "<p>A fictional Christmas decoration e-commerce showcase, bilingual (FR / EN), running entirely in the browser with no backend.</p><ul><li>Angular (standalone + signals), static JSON catalog, cart and session in localStorage</li><li>Login, add-product and contact forms (mailto)</li></ul>"
         }
     },
     "GAMES": {

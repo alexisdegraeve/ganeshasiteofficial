@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Pokemon UNO thumbnail">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a2e"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff5f6d"/>
+      <stop offset="100%" stop-color="#c81d25"/>
+    </linearGradient>
+    <linearGradient id="yellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066"/>
+      <stop offset="100%" stop-color="#f4b400"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5dade2"/>
+      <stop offset="100%" stop-color="#1f6fb2"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#58d68d"/>
+      <stop offset="100%" stop-color="#1e8449"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="650" cy="90" r="140" fill="#e3350d" opacity="0.12"/>
+  <circle cx="120" cy="420" r="160" fill="#ffcb05" opacity="0.10"/>
+
+  <!-- Cards -->
+  <g filter="url(#shadow)">
+    <g transform="translate(210,120) rotate(-18 90 130)">
+      <rect x="0" y="0" rx="18" ry="18" width="180" height="260" fill="#f7f7f7"/>
+      <rect x="10" y="10" rx="12" ry="12" width="160" height="240" fill="url(#red)"/>
+      <ellipse cx="90" cy="130" rx="62" ry="95" fill="none" stroke="#fff" stroke-width="6" opacity="0.9"/>
+      <text x="90" y="152" font-family="Arial Black, Arial, sans-serif" font-size="86" font-weight="900" fill="#fff" text-anchor="middle">7</text>
+    </g>
+    <g transform="translate(320,95) rotate(0 90 130)">
+      <rect x="0" y="0" rx="18" ry="18" width="180" height="260" fill="#f7f7f7"/>
+      <rect x="10" y="10" rx="12" ry="12" width="160" height="240" fill="url(#yellow)"/>
+      <ellipse cx="90" cy="130" rx="62" ry="95" fill="none" stroke="#fff" stroke-width="6" opacity="0.9"/>
+      <circle cx="90" cy="130" r="38" fill="none" stroke="#fff" stroke-width="8"/>
+      <circle cx="90" cy="130" r="10" fill="#fff"/>
+      <line x1="52" y1="130" x2="128" y2="130" stroke="#fff" stroke-width="8"/>
+    </g>
+    <g transform="translate(430,120) rotate(18 90 130)">
+      <rect x="0" y="0" rx="18" ry="18" width="180" height="260" fill="#f7f7f7"/>
+      <rect x="10" y="10" rx="12" ry="12" width="160" height="240" fill="url(#blue)"/>
+      <ellipse cx="90" cy="130" rx="62" ry="95" fill="none" stroke="#fff" stroke-width="6" opacity="0.9"/>
+      <text x="90" y="152" font-family="Arial Black, Arial, sans-serif" font-size="72" font-weight="900" fill="#fff" text-anchor="middle">UNO</text>
+    </g>
+  </g>
+
+  <!-- Pokeball accent -->
+  <g transform="translate(640,350)">
+    <circle cx="0" cy="0" r="58" fill="#f5f5f5"/>
+    <path d="M-58 0 A58 58 0 0 1 58 0 L-58 0 Z" fill="#e3350d"/>
+    <rect x="-58" y="-8" width="116" height="16" fill="#2b2b2b"/>
+    <circle cx="0" cy="0" r="20" fill="#f5f5f5" stroke="#2b2b2b" stroke-width="8"/>
+    <circle cx="0" cy="0" r="8" fill="#fff" stroke="#9aa0a6" stroke-width="2"/>
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#2b2b2b" stroke-width="6"/>
+  </g>
+
+  <!-- Title -->
+  <text x="400" y="445" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">POKÉMON UNO</text>
+  <text x="400" y="478" font-family="Arial, sans-serif" font-size="20" fill="#d7deea" text-anchor="middle" letter-spacing="4">CARD GAME • ANGULAR • AI-BUILT</text>
+</svg>

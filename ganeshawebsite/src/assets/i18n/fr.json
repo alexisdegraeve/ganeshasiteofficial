@@ -191,15 +191,15 @@
         "github": "Voir le code sur GitHub",
         "pokemon-uno": {
             "title": "Pokémon UNO",
-            "description": "Jeu de UNO revisité avec une ambiance Pokémon. Projet piloté par moi (game design, règles, direction visuelle) avec l'IA en accélérateur de développement."
+            "description": "<p>Jeu de UNO revisité dans l'univers Pokémon. Jouable à 2 sur le même écran ou en solo contre 3 bots, avec noms personnalisés, meilleurs scores persistants et animations de fin de partie.</p><ul><li>Angular 22, TypeScript strict, CSS sur mesure, sans backend</li><li>Moteur de jeu local (TypeScript), scores en localStorage, FR / EN</li></ul>"
         },
-        "ganopoly": {
-            "title": "Ganopoly",
-            "description": "Jeu de type Monopoly repensé avec mon univers. J'ai dirigé la mécanique, l'identité visuelle et l'intégration, en m'appuyant sur l'IA pour itérer plus vite."
+        "wonderland-deal": {
+            "title": "Wonderland Deal",
+            "description": "<p>Jeu de cartes fantaisiste inspiré d'Alice au pays des merveilles et des mécaniques de Monopoly Deal. Cartes interactives avec effets 3D et moteur de jeu réactif 100 % côté client.</p><ul><li>Angular 22, Signals, composants standalone, TypeScript strict</li><li>Direction UX/UI et développement pilotés avec OpenCode AI</li></ul>"
         },
         "christmas-shop": {
-            "title": "Vitrine de Noël",
-            "description": "Site vitrine fictif de vente de décorations de Noël, réalisé en Angular. Conception UX/UI, contenu et développement pilotés par moi avec assistance IA."
+            "title": "Xmas Shop",
+            "description": "<p>Vitrine e-commerce fictive de décorations de Noël, bilingue (FR / EN), entièrement côté navigateur sans backend.</p><ul><li>Angular (standalone + signals), catalogue JSON, panier et session en localStorage</li><li>Formulaires de connexion, ajout de produit et contact (mailto)</li></ul>"
         }
     },
     "GAMES": {

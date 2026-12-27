@@ -191,15 +191,15 @@
         "github": "Code bekijken op GitHub",
         "pokemon-uno": {
             "title": "Pokémon UNO",
-            "description": "Een UNO-spel in een Pokémon-jasje. Ik stuurde het project aan (game design, regels, visuele richting) met AI als ontwikkelversneller."
+            "description": "<p>Een UNO-kaartspel in een Pokémon-universum. Speel met 2 spelers op hetzelfde scherm of solo tegen 3 bots, met aangepaste namen, persistente beste scores en eenvoudige eindanimaties.</p><ul><li>Angular 22, strikte TypeScript, custom CSS, geen backend</li><li>Lokale TypeScript-game-engine, scores in localStorage, FR / EN</li></ul>"
         },
-        "ganopoly": {
-            "title": "Ganopoly",
-            "description": "Een Monopoly-achtig spel herwerkt in mijn eigen universum. Ik stuurde de mechanics, visuele identiteit en integratie aan, met AI om sneller te itereren."
+        "wonderland-deal": {
+            "title": "Wonderland Deal",
+            "description": "<p>Een speels kaartspel geïnspireerd op Alice in Wonderland en de mechanics van Monopoly Deal. Grote interactieve kaarten met 3D-flip en een reactieve game-engine die 100% in de browser draait.</p><ul><li>Angular 22, Signals, standalone componenten, strikte TypeScript</li><li>UX/UI-regie en ontwikkeling aangestuurd met OpenCode AI</li></ul>"
         },
         "christmas-shop": {
-            "title": "Kerstvitrine",
-            "description": "Een fictieve webshop-vitrine voor kerstdecoratie, gebouwd met Angular. UX/UI, inhoud en ontwikkeling werden door mij aangestuurd met AI-ondersteuning."
+            "title": "Xmas Shop",
+            "description": "<p>Een fictieve e-commerce etalage voor kerstdecoratie, tweetalig (FR / EN), volledig in de browser zonder backend.</p><ul><li>Angular (standalone + signals), statische JSON-catalogus, winkelmand en sessie in localStorage</li><li>Login-, producttoevoeg- en contactformulier (mailto)</li></ul>"
         }
     },
     "GAMES": {

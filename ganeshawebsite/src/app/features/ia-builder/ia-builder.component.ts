@@ -17,28 +17,28 @@ export class IaBuilderComponent {
     {
       title: 'IA_BUILDER.pokemon-uno.title',
       description: 'IA_BUILDER.pokemon-uno.description',
-      image: 'assets/img/uno-ganesha.png', // TODO: Remplacer par une capture du Pokemon UNO
-      class: 'project-contain',
-      playUrl: '', // TODO: URL du jeu Pokemon UNO (ex: https://pokemon-uno.ganesha.ovh)
-      githubUrl: '', // TODO: URL du repo GitHub Pokemon UNO
+      image: 'assets/img/ia-builder/pokemon-uno.svg',
+      class: 'project-cover',
+      playUrl: 'http://uno-pokemon.ganesha.ovh/',
+      githubUrl: 'https://github.com/alexisdegraeve/unopokemon',
       imageLoaded: false
     },
     {
-      title: 'IA_BUILDER.ganopoly.title',
-      description: 'IA_BUILDER.ganopoly.description',
-      image: 'assets/img/logo-ganopoly-deal.svg', // TODO: Remplacer par une capture du Ganopoly
-      class: 'project-contain ganopoly',
-      playUrl: '', // TODO: URL du jeu Ganopoly
-      githubUrl: '', // TODO: URL du repo GitHub Ganopoly
+      title: 'IA_BUILDER.wonderland-deal.title',
+      description: 'IA_BUILDER.wonderland-deal.description',
+      image: 'assets/img/ia-builder/wonderland-deal.svg',
+      class: 'project-cover',
+      playUrl: 'https://ganesha.ovh/games/wonderland-deal',
+      githubUrl: 'https://github.com/alexisdegraeve/wonderland-deal',
       imageLoaded: false
     },
     {
       title: 'IA_BUILDER.christmas-shop.title',
       description: 'IA_BUILDER.christmas-shop.description',
-      image: 'assets/img/portfolio/preview/digital_creation.png', // TODO: Remplacer par une capture du site vitrine de Noël
+      image: 'assets/img/ia-builder/xmas-shop.svg',
       class: 'project-cover',
-      playUrl: '', // TODO: URL du site vitrine de Noël (sous-domaine OVH)
-      githubUrl: '', // TODO: URL du repo GitHub vitrine de Noël
+      playUrl: 'http://xmas-shop.ganesha.ovh/',
+      githubUrl: 'https://github.com/alexisdegraeve/xmas-shop',
       imageLoaded: false
     }
   ];

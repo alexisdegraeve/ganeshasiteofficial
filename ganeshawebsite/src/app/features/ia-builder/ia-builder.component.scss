@@ -47,10 +47,6 @@
   background: color-mix(in srgb, var(--ux-color-black) 35%, transparent);
 }
 
-.project-contain.ganopoly {
-  background: color-mix(in srgb, var(--ux-color-sky-deep) 75%, var(--ux-color-black));
-}
-
 .project-cover {
   object-fit: cover !important;
 }
