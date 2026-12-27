@@ -1,29 +1,45 @@
 <div class="container py-4">
-  <app-page-header [title]="'UX_CASES.title' | translate" [back]="'/portfolio'">
+  <app-page-header [title]="'UX_CASES.title'" [back]="'/portfolio'">
   </app-page-header>
 
   <p class="lead ux-desc">
     {{ 'UX_CASES.desc' | translate }}
   </p>
 
-  <div class="row">
-    @for (item of uxCases; track item) {
-      <div class="col-lg-4 col-md-6 mb-4">
-        <div class="card h-100 ux-case-card">
-          <div class="card-body artist-body">
-            @if (item.icon) {
-              <i [class]="item.icon" class="ux-icon" aria-hidden="true"></i>
-            }
-            <h5 class="card-title" [innerHTML]="item.titleKey | translate"></h5>
-            <p class="card-text" [innerHTML]="item.subTitleKey | translate"></p>
-            @if (item.route) {
-              <a [routerLink]="item.route" class="btn btn-outline-light ux-link">
-                <span>{{ 'ARTIST.btn-know-more' | translate }}</span>
+  <div class="row g-4 ux-grid">
+    @for (item of uxCases; track item.route) {
+      <div class="col-md-6">
+        <a class="ux-case-card-link" [routerLink]="item.route">
+          <article class="card h-100 ux-case-card">
+            <div class="ux-case-card__preview" [class]="'ux-case-card__preview ux-case-card__preview--' + item.accent">
+              @if (item.image) {
+                <img class="ux-case-card__image" [src]="item.image" [alt]="item.imageAltKey | translate" loading="lazy">
+              } @else {
+                <div class="ux-case-card__placeholder" aria-hidden="true">
+                  <span class="ux-case-card__placeholder-mark"></span>
+                  <span class="ux-case-card__placeholder-label">{{ item.titleKey | translate }}</span>
+                </div>
+              }
+            </div>
+
+            <div class="card-body ux-case-card__body">
+              <div class="ux-case-card__meta">
+                <span class="ux-tag ux-tag--category">{{ item.categoryKey | translate }}</span>
+                @for (tagKey of item.tagKeys; track tagKey) {
+                  <span class="ux-tag">{{ tagKey | translate }}</span>
+                }
+              </div>
+
+              <h2 class="card-title ux-case-card__title">{{ item.titleKey | translate }}</h2>
+              <p class="card-text ux-case-card__text">{{ item.descriptionKey | translate }}</p>
+
+              <span class="ux-case-card__cta">
+                <span>{{ 'UX_CASES.readCase' | translate }}</span>
                 <i class="bi bi-arrow-right" aria-hidden="true"></i>
-              </a>
-            }
-          </div>
-        </div>
+              </span>
+            </div>
+          </article>
+        </a>
       </div>
     }
   </div>

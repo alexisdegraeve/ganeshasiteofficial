@@ -444,22 +444,47 @@
     },
     "UX_CASES": {
         "title": "Études de cas UX",
-        "desc": "Sélectionnez une étude de cas pour découvrir mon analyse détaillée du processus UX/UI.",
-        "ganeshaSudoku": {
-            "title": "Game Ganesha Sudoku",
-            "subtitle": "Expérience utilisateur du Sudoku interactif"
+        "desc": "Quatre projets concrets qui montrent ma démarche UX/UI : comprendre le besoin, structurer l'expérience et livrer une interface claire.",
+        "readCase": "Lire l'étude de cas",
+        "categories": {
+            "webApp": "Web App",
+            "website": "Site web",
+            "game": "Jeu"
         },
-        "ganeshaBattlefield": {
-            "title": "Game Ganesha Battlefield",
-            "subtitle": "Expérience utilisateur du Battlefield"
-        },
-        "ganeshaFit": {
-            "title": "Ganesha Fit",
-            "subtitle": "Conception d'un site web pour un concept de salle de sport, du wireframe à la présentation finale"
+        "tags": {
+            "ia": "Architecture de l'info",
+            "wireframes": "Wireframes",
+            "ui": "UI",
+            "userJourney": "Parcours utilisateur",
+            "ergonomics": "Ergonomie",
+            "responsive": "Responsive",
+            "visualHierarchy": "Hiérarchie visuelle",
+            "feedback": "Feedback",
+            "gameUx": "Game UX"
         },
         "ganeshaMusic": {
             "title": "Ganesha Music",
-            "subtitle": "Conception d’une plateforme de streaming musical responsive, des wireframes UX aux maquettes haute fidélité"
+            "subtitle": "Conception d'une plateforme de streaming musical responsive, des wireframes UX aux maquettes haute fidélité",
+            "description": "Rendre la découverte et l'écoute fluides sur une plateforme de streaming. Architecture de l'information, wireframes et UI haute fidélité responsive.",
+            "imageAlt": "Aperçu du projet Ganesha Music"
+        },
+        "ganeshaFit": {
+            "title": "Ganesha Fit",
+            "subtitle": "Conception d'un site web pour un concept de salle de sport, du wireframe à la présentation finale",
+            "description": "Clarifier l'offre d'une salle de sport et simplifier l'inscription. Parcours utilisateur, wireframes et direction UI cohérente.",
+            "imageAlt": "Aperçu du projet Ganesha Fit"
+        },
+        "ganeshaSudoku": {
+            "title": "Game Ganesha Sudoku",
+            "subtitle": "Expérience utilisateur du Sudoku interactif",
+            "description": "Rendre la saisie rapide et lisible sur mobile comme sur desktop. Ergonomie des interactions, états de jeu clairs et interface épurée.",
+            "imageAlt": "Aperçu du jeu Ganesha Sudoku"
+        },
+        "ganeshaBattlefield": {
+            "title": "Game Ganesha Battlefield",
+            "subtitle": "Expérience utilisateur du Battlefield",
+            "description": "Permettre une lecture immédiate du plateau et des actions. Hiérarchie visuelle, feedback clair et expérience joueur fluide.",
+            "imageAlt": "Aperçu du jeu Ganesha Battlefield"
         }
     },
     "UX_CASE_GANESHA_SUDOKU": {

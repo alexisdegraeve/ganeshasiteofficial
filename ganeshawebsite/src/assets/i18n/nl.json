@@ -443,23 +443,48 @@
         ]
     },
     "UX_CASES": {
-        "title": "UX‑case‑studies",
-        "desc": "Selecteer een case study om mijn diepgaande UX/UI‑proces en analyse te bekijken.",
-        "ganeshaSudoku": {
-            "title": "Game Ganesha Sudoku",
-            "subtitle": "De gebruikerservaring van de interactieve Sudoku"
+        "title": "UX-cases",
+        "desc": "Vier concrete projecten die mijn UX/UI-aanpak tonen: de behoefte begrijpen, de ervaring structureren en een heldere interface opleveren.",
+        "readCase": "Case study lezen",
+        "categories": {
+            "webApp": "Web App",
+            "website": "Website",
+            "game": "Game"
         },
-        "ganeshaBattlefield": {
-            "title": "Game Ganesha Battlefield",
-            "subtitle": "De gebruikerservaring van Battlefield"
-        },
-        "ganeshaFit": {
-            "title": "Ganesha Fit",
-            "subtitle": "Ontwerp van een website voor een fitnessconcept, van wireframe tot eindpresentatie"
+        "tags": {
+            "ia": "Informatiearchitectuur",
+            "wireframes": "Wireframes",
+            "ui": "UI",
+            "userJourney": "Gebruikersflow",
+            "ergonomics": "Ergonomie",
+            "responsive": "Responsive",
+            "visualHierarchy": "Visuele hiërarchie",
+            "feedback": "Feedback",
+            "gameUx": "Game UX"
         },
         "ganeshaMusic": {
             "title": "Ganesha Music",
-            "subtitle": "Ontwerp van een responsief muziekstreamingplatform, van UX-wireframes tot high-fidelity mockups"
+            "subtitle": "Ontwerp van een responsief muziekstreamingplatform, van UX-wireframes tot high-fidelity mockups",
+            "description": "Muziek ontdekken en beluisteren vlot maken op een streamingplatform. Informatiearchitectuur, wireframes en responsieve high-fidelity UI.",
+            "imageAlt": "Preview van project Ganesha Music"
+        },
+        "ganeshaFit": {
+            "title": "Ganesha Fit",
+            "subtitle": "Ontwerp van een website voor een fitnessconcept, van wireframe tot eindpresentatie",
+            "description": "Het aanbod van een fitnessclub verduidelijken en inschrijven vereenvoudigen. Gebruikersflow, wireframes en een coherente UI-richting.",
+            "imageAlt": "Preview van project Ganesha Fit"
+        },
+        "ganeshaSudoku": {
+            "title": "Game Ganesha Sudoku",
+            "subtitle": "Gebruikerservaring van interactieve Sudoku",
+            "description": "Invoer snel en leesbaar maken op zowel mobiel als desktop. Duidelijke spelstatussen, ergonomische interacties en een sobere interface.",
+            "imageAlt": "Preview van spel Ganesha Sudoku"
+        },
+        "ganeshaBattlefield": {
+            "title": "Game Ganesha Battlefield",
+            "subtitle": "Gebruikerservaring van Battlefield",
+            "description": "Spelers het bord en acties in één oogopslag laten lezen. Sterke visuele hiërarchie, duidelijke feedback en een vlottere game-ervaring.",
+            "imageAlt": "Preview van spel Ganesha Battlefield"
         }
     },
     "UX_CASE_GANESHA_SUDOKU": {
