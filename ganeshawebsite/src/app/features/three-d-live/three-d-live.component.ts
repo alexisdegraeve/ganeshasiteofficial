@@ -23,9 +23,7 @@ export class ThreeDLiveComponent implements OnDestroy {
     { name: 'San Goku', url: 'assets/img/3d/meshes/goku.glb' },
     { name: 'Gaultier - Divine', url: 'assets/img/3d/meshes/gaultier_divine.glb' },
     { name: 'Gaultier - Le Male', url: 'assets/img/3d/meshes/gaultier_le_male.glb' },
-    { name: 'Duck', url: 'assets/img/3d/meshes/Duck.glb' },
-    { name: 'Damaged Helmet', url: 'assets/img/3d/meshes/DamagedHelmet.glb' },
-    { name: 'Robot Expressive', url: 'assets/img/3d/meshes/RobotExpressive.glb' },
+    { name: 'Duck', url: 'assets/img/3d/meshes/Duck.glb' }
   ];
 
   readonly index = signal(0);
