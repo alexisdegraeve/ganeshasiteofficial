@@ -17,7 +17,7 @@ export class IaBuilderComponent {
     {
       title: 'IA_BUILDER.pokemon-uno.title',
       description: 'IA_BUILDER.pokemon-uno.description',
-      image: 'assets/img/ia-builder/pokemon-uno.svg',
+      image: 'assets/img/ia-builder/pokemon-uno.png',
       class: 'project-cover',
       playUrl: 'http://uno-pokemon.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/unopokemon',
@@ -26,7 +26,7 @@ export class IaBuilderComponent {
     {
       title: 'IA_BUILDER.wonderland-deal.title',
       description: 'IA_BUILDER.wonderland-deal.description',
-      image: 'assets/img/ia-builder/wonderland-deal.svg',
+      image: 'assets/img/ia-builder/wonderland-deal.png',
       class: 'project-cover',
       playUrl: 'https://ganesha.ovh/games/wonderland-deal',
       githubUrl: 'https://github.com/alexisdegraeve/wonderland-deal',
@@ -35,7 +35,7 @@ export class IaBuilderComponent {
     {
       title: 'IA_BUILDER.christmas-shop.title',
       description: 'IA_BUILDER.christmas-shop.description',
-      image: 'assets/img/ia-builder/xmas-shop.svg',
+      image: 'assets/img/ia-builder/xmas-shop.png',
       class: 'project-cover',
       playUrl: 'http://xmas-shop.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/xmas-shop',
