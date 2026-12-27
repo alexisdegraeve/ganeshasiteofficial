@@ -21,6 +21,7 @@ export class ThreeDLiveComponent implements OnDestroy {
 
   readonly models: LiveModel[] = [
     { name: 'San Goku', url: 'assets/img/3d/meshes/goku.glb' },
+    { name: 'Goldorak', url: 'assets/img/3d/meshes/goldorak.glb' },
     { name: 'Gaultier - Divine', url: 'assets/img/3d/meshes/gaultier_divine.glb' },
     { name: 'Gaultier - Le Male', url: 'assets/img/3d/meshes/gaultier_le_male.glb' },
     { name: 'Duck', url: 'assets/img/3d/meshes/Duck.glb' }
