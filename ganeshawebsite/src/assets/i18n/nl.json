@@ -123,11 +123,11 @@
         "btn-download": "Downloaden",
         "btn-viewgallery": "Galerij bekijken",
         "btn-view": "Bekijken",
-        "title-ia-builder-lab": "AI Builder Lab",
-        "desc-ia-builder-lab": "AI-prototyperuimte: games en webervaringen op subdomeinen (kerstvitrine, mini-games en experimenten).",
+        "title-ia-builder-lab": "Projecten met AI als copiloot",
+        "desc-ia-builder-lab": "Web- en gameprojecten die ik heb ontworpen en aangestuurd met AI als copiloot: art direction, UX, development en iteraties.",
         "badge-native": "Native code",
         "badge-ai-assisted": "AI-ondersteund",
-        "badge-ai-builder": "AI Builder",
+        "badge-ai-builder": "AI-copiloot",
         "link-3d-live": "Bekijk de mesh in realtime",
         "archive-pdf-link": "Download mijn PDF-portfolio (bedrijfsarchief)"
     },
@@ -180,6 +180,27 @@
         "error": "Het model kon niet worden geladen.",
         "prev": "Vorige",
         "next": "Volgende"
+    },
+    "IA_BUILDER": {
+        "page-title": "Projecten met AI als copiloot",
+        "intro": "Deze projecten werden door mij ontworpen en aangestuurd, van idee tot oplevering. Ik gebruik AI als copiloot om de productie te versnellen, terwijl ik de regie behoud over art direction, UX, technische keuzes en codekwaliteit.",
+        "tools-label": "AI-tools:",
+        "tools": "GitHub Copilot, OpenAI, DeepSeek (en andere modellen naargelang de behoefte).",
+        "directed-by": "Ontworpen & aangestuurd door Alexis",
+        "view-project": "Bekijken / Spelen",
+        "github": "Code bekijken op GitHub",
+        "pokemon-uno": {
+            "title": "Pokémon UNO",
+            "description": "Een UNO-spel in een Pokémon-jasje. Ik stuurde het project aan (game design, regels, visuele richting) met AI als ontwikkelversneller."
+        },
+        "ganopoly": {
+            "title": "Ganopoly",
+            "description": "Een Monopoly-achtig spel herwerkt in mijn eigen universum. Ik stuurde de mechanics, visuele identiteit en integratie aan, met AI om sneller te itereren."
+        },
+        "christmas-shop": {
+            "title": "Kerstvitrine",
+            "description": "Een fictieve webshop-vitrine voor kerstdecoratie, gebouwd met Angular. UX/UI, inhoud en ontwikkeling werden door mij aangestuurd met AI-ondersteuning."
+        }
     },
     "GAMES": {
         "GanopolyDeal": {

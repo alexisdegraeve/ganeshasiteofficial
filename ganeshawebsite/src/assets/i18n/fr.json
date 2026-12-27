@@ -123,11 +123,11 @@
         "btn-download": "Télécharger",
         "btn-viewgallery": "Voir la galerie",
         "btn-view": "Voir",
-        "title-ia-builder-lab": "IA Builder Lab",
-        "desc-ia-builder-lab": "Espace de prototypes IA : jeux et expériences web déployés en sous-domaines (vitrine de Noël, mini-jeux et expérimentations).",
+        "title-ia-builder-lab": "Projets pilotés par l'IA",
+        "desc-ia-builder-lab": "Projets web et jeux conçus et dirigés par moi avec l'IA comme copilote : direction artistique, UX, développement et itérations.",
         "badge-native": "Code natif",
         "badge-ai-assisted": "Assisté par IA",
-        "badge-ai-builder": "IA Builder",
+        "badge-ai-builder": "IA en copilote",
         "link-3d-live": "Voir le mesh en temps réel",
         "archive-pdf-link": "Télécharger mon portfolio PDF (archives entreprises)"
     },
@@ -180,6 +180,27 @@
         "error": "Le modèle n'a pas pu se charger.",
         "prev": "Précédent",
         "next": "Suivant"
+    },
+    "IA_BUILDER": {
+        "page-title": "Projets pilotés par l'IA",
+        "intro": "Ces projets ont été conçus et dirigés par moi, de l'idée à la réalisation. J'utilise l'IA comme copilote pour accélérer la production, tout en gardant la main sur la direction artistique, l'UX, les choix techniques et la qualité du code.",
+        "tools-label": "Outils IA :",
+        "tools": "GitHub Copilot, OpenAI, DeepSeek (et autres modèles selon les besoins).",
+        "directed-by": "Conçu & dirigé par Alexis",
+        "view-project": "Voir / Jouer",
+        "github": "Voir le code sur GitHub",
+        "pokemon-uno": {
+            "title": "Pokémon UNO",
+            "description": "Jeu de UNO revisité avec une ambiance Pokémon. Projet piloté par moi (game design, règles, direction visuelle) avec l'IA en accélérateur de développement."
+        },
+        "ganopoly": {
+            "title": "Ganopoly",
+            "description": "Jeu de type Monopoly repensé avec mon univers. J'ai dirigé la mécanique, l'identité visuelle et l'intégration, en m'appuyant sur l'IA pour itérer plus vite."
+        },
+        "christmas-shop": {
+            "title": "Vitrine de Noël",
+            "description": "Site vitrine fictif de vente de décorations de Noël, réalisé en Angular. Conception UX/UI, contenu et développement pilotés par moi avec assistance IA."
+        }
     },
     "GAMES": {
         "GanopolyDeal": {

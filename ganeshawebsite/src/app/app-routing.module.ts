@@ -13,6 +13,7 @@ import { BusinessCardComponent } from './features/galleries/business-card/busine
 import { MockupsComponent } from './features/galleries/mockups/mockups.component';
 import { WelcomeComponent } from './features/home/welcome.component';
 import { GamesComponent } from './features/games/games.component';
+import { IaBuilderComponent } from './features/ia-builder/ia-builder.component';
 import { DesignerComponent } from './features/designer/designer.component';
 import { MusicComponent } from './features/music/music.component';
 import { AnimalComponent } from './features/galleries/animal/animal.component';
@@ -41,6 +42,7 @@ const routes: Routes = [
   { path: 'businessCard', component: BusinessCardComponent },
   { path: 'mockups', component: MockupsComponent },
   { path: 'games', component: GamesComponent },
+  { path: 'ia-builder', component: IaBuilderComponent },
   { path: 'about', component: AboutComponent },
   { path: 'contact', component: ContactComponent },
   { path: 'designer', component: DesignerComponent },

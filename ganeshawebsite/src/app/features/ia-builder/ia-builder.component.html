@@ -1,0 +1,41 @@
+﻿<div class="container py-4">
+  <app-page-header [title]="'IA_BUILDER.page-title'" [back]="'/portfolio'"></app-page-header>
+
+  <div class="ia-builder-intro">
+    <p class="ia-builder-intro__lead">{{ 'IA_BUILDER.intro' | translate }}</p>
+    <p class="ia-builder-intro__tools">
+      <span class="ia-builder-intro__label">{{ 'IA_BUILDER.tools-label' | translate }}</span>
+      {{ 'IA_BUILDER.tools' | translate }}
+    </p>
+  </div>
+
+  <div class="row g-4">
+    @for (project of projects; track project; let i = $index) {
+      <div class="col-md-4">
+        <div class="card shadow h-100 ia-builder-card">
+          @if (!project.imageLoaded) {
+            <div class="placeholder-glow">
+              <div class="placeholder rounded" style="width: 100%; height: 200px;"></div>
+            </div>
+          }
+          <div class="img-container" [hidden]="!project.imageLoaded">
+            <img [hidden]="!project.imageLoaded" [src]="project.image" class="card-img-top {{ project.class }}" [alt]="project.title" (load)="onImageLoad(i)">
+          </div>
+          <div class="card-body">
+            <p class="ia-builder-card__meta">{{ 'IA_BUILDER.directed-by' | translate }}</p>
+            <h5 class="card-title">{{ project.title | translate }}</h5>
+            <p class="card-text" [innerHTML]="(project.description | translate)"></p>
+          </div>
+          <div class="card-footer d-flex">
+            <a [href]="project.playUrl" class="btn btn-outline-light ia-builder-play" target="_blank" [ngClass]="{ 'disabled': !project.playUrl }" [attr.aria-disabled]="!project.playUrl ? 'true' : null" role="button">
+              {{ 'IA_BUILDER.view-project' | translate }}
+            </a>
+            <a [href]="project.githubUrl" class="btn btn-outline-light ms-auto" target="_blank" [ngClass]="{ 'disabled': !project.githubUrl }" [attr.aria-disabled]="!project.githubUrl ? 'true' : null" title="{{ 'IA_BUILDER.github' | translate }}" role="button">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

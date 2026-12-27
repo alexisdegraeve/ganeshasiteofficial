@@ -123,11 +123,11 @@
         "btn-download": "Download",
         "btn-viewgallery": "View Gallery",
         "btn-view": "View",
-        "title-ia-builder-lab": "AI Builder Lab",
-        "desc-ia-builder-lab": "AI prototype space: games and web experiences deployed on subdomains (Christmas showcase, mini-games and experiments).",
+        "title-ia-builder-lab": "AI-Piloted Projects",
+        "desc-ia-builder-lab": "Web and game projects designed and directed by me with AI as a copilot: art direction, UX, development, and iterations.",
         "badge-native": "Native code",
         "badge-ai-assisted": "AI-assisted",
-        "badge-ai-builder": "AI Builder",
+        "badge-ai-builder": "AI copilot",
         "link-3d-live": "View the mesh in real time",
         "archive-pdf-link": "Download my PDF portfolio (company archives)"
     },
@@ -180,6 +180,27 @@
         "error": "The model could not be loaded.",
         "prev": "Previous",
         "next": "Next"
+    },
+    "IA_BUILDER": {
+        "page-title": "AI-Piloted Projects",
+        "intro": "These projects were designed and directed by me, from idea to delivery. I use AI as a copilot to speed up production while keeping full control over art direction, UX, technical choices, and code quality.",
+        "tools-label": "AI tools:",
+        "tools": "GitHub Copilot, OpenAI, DeepSeek (and other models depending on the need).",
+        "directed-by": "Designed & directed by Alexis",
+        "view-project": "View / Play",
+        "github": "View code on GitHub",
+        "pokemon-uno": {
+            "title": "Pokémon UNO",
+            "description": "A UNO game reimagined with a Pokémon vibe. I led the project (game design, rules, visual direction) with AI as a development accelerator."
+        },
+        "ganopoly": {
+            "title": "Ganopoly",
+            "description": "A Monopoly-style game redesigned in my own universe. I directed the mechanics, visual identity, and integration, using AI to iterate faster."
+        },
+        "christmas-shop": {
+            "title": "Christmas Showcase",
+            "description": "A fictional Christmas decoration shop website built with Angular. UX/UI design, content, and development were directed by me with AI assistance."
+        }
     },
     "GAMES": {
         "GanopolyDeal": {

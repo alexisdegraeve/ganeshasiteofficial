@@ -1,4 +1,4 @@
-﻿import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -128,12 +128,11 @@ export class PortfolioComponent {
       badge: 'native'
     },
     {
-      // TODO: Remplacer les URLs placeholders par les vrais sous-domaines OVH (2 jeux + vitrine de Noël).
-      // TODO: Ajouter une image de preview dédiée (ex: assets/img/portfolio/preview/ia-builder-lab.png).
+      // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.
       title: 'PORTFOLIO.title-ia-builder-lab',
       description: 'PORTFOLIO.desc-ia-builder-lab',
-      image: 'assets/img/portfolio/preview/ia-builder-lab.png',
-      link: '#', // TODO: URL principale IA Builder Lab (landing ou sous-domaine principal)
+      image: 'assets/img/portfolio/preview/digital_creation.png',
+      linkInternal: '/ia-builder',
       imageLoaded: false,
       badge: 'ai-builder'
     }
