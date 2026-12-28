@@ -1,5 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { RouterModule } from '@angular/router';
 
 interface PlayerProfile {
   id: number;
@@ -31,7 +32,7 @@ interface TestFinding {
 
 @Component({
   selector: 'app-ux-case-ganesha-battlefield',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './ux-case-ganesha-battlefield.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./ux-case-ganesha-battlefield.component.scss']

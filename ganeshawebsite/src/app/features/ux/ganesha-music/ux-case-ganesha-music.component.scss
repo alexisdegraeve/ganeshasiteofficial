@@ -11,6 +11,28 @@
   padding-bottom: var(--ux-space-7);
 }
 
+.case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ux-space-2);
+  margin-bottom: var(--ux-space-4);
+  font-size: var(--ux-font-size-sm);
+  font-weight: var(--ux-font-weight-medium);
+  color: color-mix(in srgb, var(--ux-color-white) 72%, transparent);
+  text-decoration: none;
+  transition: color var(--ux-motion-fast);
+
+  .bi {
+    font-size: var(--ux-font-size-md);
+    line-height: 1;
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--ux-color-sky);
+  }
+}
+
 .case-study__note {
   margin: 0 0 var(--ux-space-4);
   font-size: var(--ux-font-size-xs);
@@ -404,3 +426,4 @@
     max-height: 22rem;
   }
 }
+

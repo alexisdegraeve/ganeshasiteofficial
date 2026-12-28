@@ -1,5 +1,6 @@
 ﻿import { CommonModule } from '@angular/common';
 import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { RouterModule } from '@angular/router';
 
 interface Persona {
   id: number;
@@ -27,7 +28,7 @@ interface TaskItem {
 
 @Component({
   selector: 'app-ux-case-ganesha-music',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './ux-case-ganesha-music.component.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './ux-case-ganesha-music.component.scss'
