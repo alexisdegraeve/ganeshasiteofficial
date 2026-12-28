@@ -608,33 +608,38 @@
 }
 
 .ds-btn-primary {
-    background-color: var(--ux-color-action);
-    border-color: var(--ux-color-action);
-    color: var(--ux-color-white);
+    background-color: var(--btn-primary-bg);
+    border-color: var(--btn-primary-border);
+    color: var(--btn-primary-color);
     &:hover,
     &.is-hover-demo {
-        background-color: var(--ux-color-action-hover);
-        border-color: var(--ux-color-action-hover);
-        color: var(--ux-color-white);
+        background-color: var(--btn-primary-bg-hover);
+        border-color: var(--btn-primary-border-hover);
+        color: var(--btn-primary-color);
+        box-shadow: var(--btn-primary-shadow-hover);
     }
     &:focus-visible,
     &.is-focus-demo {
-        box-shadow: var(--ux-shadow-focus);
-        outline: none;
+        outline: var(--btn-focus-outline-width) solid var(--btn-focus-outline-color);
+        outline-offset: var(--btn-focus-outline-offset);
+        box-shadow: none;
     }
     &:disabled {
-        opacity: var(--ux-opacity-disabled);
+        opacity: var(--btn-disabled-opacity);
     }
 }
 
 .btn.btn-outline-light.is-hover-demo {
-    background-color: color-mix(in srgb, var(--ux-color-white) 12%, transparent);
-    color: var(--ux-color-white);
+    background-color: var(--btn-primary-bg-hover);
+    border-color: var(--btn-primary-border-hover);
+    color: var(--btn-primary-color);
+    box-shadow: var(--btn-primary-shadow-hover);
 }
 
 .btn.is-focus-demo {
-    box-shadow: var(--ux-shadow-focus);
-    outline: none;
+    outline: var(--btn-focus-outline-width) solid var(--btn-focus-outline-color);
+    outline-offset: var(--btn-focus-outline-offset);
+    box-shadow: none;
 }
 
 .ds-badge {

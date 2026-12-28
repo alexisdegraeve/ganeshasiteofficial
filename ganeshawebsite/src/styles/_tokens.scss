@@ -94,6 +94,37 @@ $ux-shadow-soft: 0 2px 8px rgba(16, 24, 32, 0.08) !default;
 $ux-shadow-focus: 0 0 0 3px rgba(106, 187, 249, 0.35) !default;
 $ux-opacity-disabled: 0.55 !default;
 
+// Boutons (pilule verre) — système global
+$btn-radius: $ux-radius-pill !default;
+$btn-min-height: 2.75rem !default; // ~44px tactile
+$btn-padding-x: 1.25rem !default;
+$btn-padding-y: 0.5rem !default;
+$btn-gap: $ux-space-2 !default;
+$btn-font-size: $ux-font-size-md !default;
+$btn-font-weight: $ux-font-weight-semibold !default;
+$btn-border-width: $ux-border-width-thin !default;
+$btn-transition: background-color $ux-motion-fast, border-color $ux-motion-fast, color $ux-motion-fast, box-shadow $ux-motion-fast, transform $ux-motion-fast !default;
+
+$btn-primary-bg: rgba(46, 94, 142, 0.42) !default;
+$btn-primary-bg-hover: rgba(46, 94, 142, 0.58) !default;
+$btn-primary-border: rgba(255, 255, 255, 0.55) !default;
+$btn-primary-border-hover: rgba(255, 198, 0, 0.85) !default; // rappel jaune/or du "a" de Ganesha
+$btn-primary-color: $color-white !default;
+$btn-primary-shadow-hover: 0 0 0 1px rgba(255, 198, 0, 0.2), 0 6px 16px rgba(0, 0, 0, 0.18) !default;
+$btn-primary-backdrop: blur(8px) !default;
+
+$btn-secondary-bg: rgba(15, 38, 66, 0.18) !default;
+$btn-secondary-bg-hover: rgba(15, 38, 66, 0.3) !default;
+$btn-secondary-border: rgba(255, 255, 255, 0.3) !default;
+$btn-secondary-border-hover: rgba(255, 198, 0, 0.6) !default;
+$btn-secondary-color: $color-white !default;
+$btn-secondary-shadow-hover: 0 0 0 1px rgba(255, 198, 0, 0.14) !default;
+
+$btn-focus-outline-color: $color-3 !default; // doré net
+$btn-focus-outline-width: 2px !default;
+$btn-focus-outline-offset: 3px !default;
+$btn-disabled-opacity: 0.5 !default;
+
 :root {
   --ux-color-sky: var(--color-blue-sky, #{$color-blue-sky});
   --ux-color-sky-deep: var(--color-blue-deep, #{$color-blue-deep});
@@ -161,4 +192,31 @@ $ux-opacity-disabled: 0.55 !default;
   --ux-shadow-soft: #{$ux-shadow-soft};
   --ux-shadow-focus: #{$ux-shadow-focus};
   --ux-opacity-disabled: #{$ux-opacity-disabled};
+
+  --btn-radius: #{$btn-radius};
+  --btn-min-height: #{$btn-min-height};
+  --btn-padding-x: #{$btn-padding-x};
+  --btn-padding-y: #{$btn-padding-y};
+  --btn-gap: #{$btn-gap};
+  --btn-font-size: #{$btn-font-size};
+  --btn-font-weight: #{$btn-font-weight};
+  --btn-border-width: #{$btn-border-width};
+  --btn-transition: #{$btn-transition};
+  --btn-primary-bg: #{$btn-primary-bg};
+  --btn-primary-bg-hover: #{$btn-primary-bg-hover};
+  --btn-primary-border: #{$btn-primary-border};
+  --btn-primary-border-hover: #{$btn-primary-border-hover};
+  --btn-primary-color: #{$btn-primary-color};
+  --btn-primary-shadow-hover: #{$btn-primary-shadow-hover};
+  --btn-primary-backdrop: #{$btn-primary-backdrop};
+  --btn-secondary-bg: #{$btn-secondary-bg};
+  --btn-secondary-bg-hover: #{$btn-secondary-bg-hover};
+  --btn-secondary-border: #{$btn-secondary-border};
+  --btn-secondary-border-hover: #{$btn-secondary-border-hover};
+  --btn-secondary-color: #{$btn-secondary-color};
+  --btn-secondary-shadow-hover: #{$btn-secondary-shadow-hover};
+  --btn-focus-outline-color: #{$btn-focus-outline-color};
+  --btn-focus-outline-width: #{$btn-focus-outline-width};
+  --btn-focus-outline-offset: #{$btn-focus-outline-offset};
+  --btn-disabled-opacity: #{$btn-disabled-opacity};
 }

@@ -396,35 +396,88 @@
         overflow: hidden;
     }
     
-    // Bouton unique du site (« Visiter », « En savoir plus »…) :
-    // pastille bleu Magritte, texte blanc, hauteur contenue, hover doux.
-    .btn-outline-light {
+    // Système boutons global (pilule verre) :
+    // primaire = CTA principal, secondaire = action discrète, card action = CTA sur cartes.
+    .btn-ganesha-primary,
+    .btn-ganesha-secondary,
+    .btn-outline-light,
+    .btn-primary,
+    .btn-secondary {
         display: inline-flex;
         align-items: center;
-        gap: var(--ux-space-1);
-        padding: var(--ux-space-1) var(--ux-space-5);
-        // Contour blanc : détache le bouton bleu des fonds bleus/gradients.
-        border: var(--ux-border-width-thin) solid var(--ux-color-white);
-        border-radius: var(--ux-radius-pill);
-        background: var(--ux-color-action);
-        color: var(--ux-color-white);
-        font-size: var(--ux-font-size-md);
-        font-weight: var(--ux-font-weight-semibold);
+        justify-content: center;
+        gap: var(--btn-gap);
+        min-height: var(--btn-min-height);
+        padding: var(--btn-padding-y) var(--btn-padding-x);
+        border-width: var(--btn-border-width);
+        border-style: solid;
+        border-radius: var(--btn-radius);
+        font-size: var(--btn-font-size);
+        font-weight: var(--btn-font-weight);
         line-height: var(--ux-line-height-tight);
-        transition: background-color var(--ux-motion-fast), border-color var(--ux-motion-fast), box-shadow var(--ux-motion-fast), transform var(--ux-motion-fast);
-        &:hover,
+        text-decoration: none;
+        cursor: pointer;
+        transition: var(--btn-transition);
+        -webkit-backdrop-filter: var(--btn-primary-backdrop);
+        backdrop-filter: var(--btn-primary-backdrop);
+
         &:focus-visible {
-            background: var(--ux-color-action-hover);
-            color: var(--ux-color-white);
-            box-shadow: var(--ux-shadow-soft);
-            transform: translateY(calc(var(--ux-space-1) * -0.25));
+            outline: var(--btn-focus-outline-width) solid var(--btn-focus-outline-color);
+            outline-offset: var(--btn-focus-outline-offset);
+            box-shadow: none;
         }
-        &:focus-visible {
-            outline: none;
-            box-shadow: var(--ux-shadow-focus);
+
+        &:disabled,
+        &.disabled,
+        &[aria-disabled='true'] {
+            opacity: var(--btn-disabled-opacity);
+            cursor: not-allowed;
+            box-shadow: none;
+            transform: none;
+            -webkit-backdrop-filter: none;
+            backdrop-filter: none;
         }
     }
-    
+
+    .btn-ganesha-primary,
+    .btn-outline-light,
+    .btn-primary {
+        background-color: var(--btn-primary-bg);
+        border-color: var(--btn-primary-border);
+        color: var(--btn-primary-color);
+        text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+
+        &:hover:not(:disabled):not(.disabled):not([aria-disabled='true']),
+        &:active:not(:disabled):not(.disabled):not([aria-disabled='true']) {
+            background-color: var(--btn-primary-bg-hover);
+            border-color: var(--btn-primary-border-hover);
+            color: var(--btn-primary-color);
+            box-shadow: var(--btn-primary-shadow-hover);
+        }
+    }
+
+    .btn-ganesha-secondary,
+    .btn-secondary {
+        background-color: var(--btn-secondary-bg);
+        border-color: var(--btn-secondary-border);
+        color: var(--btn-secondary-color);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+
+        &:hover:not(:disabled):not(.disabled):not([aria-disabled='true']),
+        &:active:not(:disabled):not(.disabled):not([aria-disabled='true']) {
+            background-color: var(--btn-secondary-bg-hover);
+            border-color: var(--btn-secondary-border-hover);
+            color: var(--btn-secondary-color);
+            box-shadow: var(--btn-secondary-shadow-hover);
+        }
+    }
+
+    // Action sur cartes : même hiérarchie primaire, centrage/placement géré par le contexte.
+    .btn-card-action {
+        @extend .btn-ganesha-primary;
+    }
+
     // Boutons de cartes centrés (plus alignés à droite).
     .card-body .btn-outline-light {
         margin-inline: auto;

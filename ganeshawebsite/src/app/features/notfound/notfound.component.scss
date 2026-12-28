@@ -27,22 +27,7 @@ h1 {
     color: var(--ux-color-white);
 }
 
-/* Bouton outline pour un design plus lǸger */
-
-.btn-outline-light {
-    border-color: var(--ux-color-white);
-    color: var(--ux-color-white);
-    padding: var(--ux-space-3) var(--ux-space-5);
-    font-size: 1.1rem;
-    border-radius: var(--ux-radius-pill);
-    transition: all 0.3s ease-in-out;
-}
-
-.btn-outline-light:hover {
-    background-color: var(--ux-color-white);
-    color: var(--ux-color-sky-deep);
-    border-color: var(--ux-color-sky-deep);
-}
+/* Bouton : utilise le système global (pilule verre). */
 
 /* Position du contenu, alignement vers le haut */
 
