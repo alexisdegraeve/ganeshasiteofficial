@@ -9,6 +9,18 @@
     padding-bottom: var(--ux-border-width-thin);
 }
 
+.general-container {
+    position: relative;
+    overflow: visible;
+    padding-block: 4rem 5rem; // laisse de la place au halo en bas sans le couper
+}
+
+.moon {
+    margin-inline: auto;
+    overflow: visible; // permet au halo externe de respirer
+    // ... garde tes styles de lune et de couronne
+}
+
 // .quote {
 //     color: var(--ux-color-white);
 //     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
@@ -61,7 +73,6 @@
     object-fit: cover;
 }
 
-
 .portfolio-card-top {
     display: flex;
     align-items: center;
@@ -102,7 +113,6 @@
     border-bottom: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-link-on-dark) 45%, transparent);
     transition: color var(--ux-motion-fast), border-color var(--ux-motion-fast);
     margin-top: calc(var(--ux-space-2) * -1);
-
     &:hover,
     &:focus-visible {
         color: var(--ux-color-white);
@@ -129,7 +139,6 @@
     border-radius: var(--ux-radius-sm);
     border: var(--ux-border-width-thin) solid transparent;
     transition: color var(--ux-motion-fast), border-color var(--ux-motion-fast), background-color var(--ux-motion-fast);
-
     &:hover,
     &:focus-visible {
         color: var(--ux-color-white);
@@ -218,47 +227,82 @@
 }
 
 .moon {
-    background: color-mix(in srgb, var(--ux-color-white) 92%, var(--ux-color-sky-soft));
-    height: 10.5rem; // réduit d'environ 30 % (au lieu de 15rem)
-    width: 10.5rem;
-    border-radius: 50%;
-    // Halo plus diffus et doux
-    box-shadow: 0 0 2.5rem color-mix(in srgb, var(--ux-color-white) 25%, transparent);
-    overflow: hidden;
     position: relative;
+    width: 10.5rem;
+    height: 10.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    // Volume sphérique : lumière en haut à droite, ombre douce en bas à gauche
+    background: radial-gradient( circle at 65% 35%, #ffffff 0%, color-mix(in srgb, var(--ux-color-white) 90%, var(--ux-color-sky-soft)) 45%, color-mix(in srgb, var(--ux-color-sky-soft) 55%, #b8c9de) 78%, color-mix(in srgb, var(--ux-color-sky-deep) 60%, #7a93b0) 100%);
+    // Ombrage interne + halo lumineux multi-couches
+    box-shadow: inset -1.4rem -1rem 2.4rem color-mix(in srgb, var(--ux-color-sky-deep) 42%, transparent), inset 0.5rem 0.5rem 1.2rem color-mix(in srgb, var(--ux-color-white) 65%, transparent), 0 0 1.8rem color-mix(in srgb, var(--ux-color-white) 55%, transparent), 0 0 4.5rem color-mix(in srgb, var(--ux-color-sky-soft) 45%, transparent), 0 0 8rem color-mix(in srgb, var(--ux-color-sky-soft) 22%, transparent);
+    animation: moon-corona 14s ease-in-out infinite;
+    isolation: isolate;
+    // Fine lueur atmosphérique / couronne interne
+    &::before {
+        content: '';
+        position: absolute;
+        inset: -2px;
+        border-radius: 50%;
+        background: radial-gradient( circle at 50% 50%, transparent 62%, color-mix(in srgb, var(--ux-color-white) 35%, transparent) 100%);
+        pointer-events: none;
+        z-index: 2;
+    }
 }
 
 .eclipse {
-    height: 10.5rem;
-    width: 10.5rem;
-    // Remplace le noir pur par le bleu nuit de ton ciel pour fondre le masque
-    background: var(--ux-color-sky-deep);
-    border-radius: 50%;
     position: absolute;
-    top: 0;
-    left: 100%;
-    opacity: 0;
-    // Adoucit légèrement le bord pour éviter l'effet "rond découpé"
-    filter: blur(2px) drop-shadow(0 0 var(--ux-space-4) color-mix(in srgb, var(--ux-color-sky-deep) 80%, transparent));
-    animation: eclipsemove 15s ease-in-out infinite;
+    top: -4%;
+    left: 0;
+    width: 108%;
+    height: 108%;
+    border-radius: 50%;
+    // Cœur sombre bleu nuit + bord légèrement bleuté/atmosphérique
+    background: radial-gradient( circle at 50% 50%, color-mix(in srgb, var(--ux-color-sky-deep) 96%, #020617) 68%, var(--ux-color-sky-deep) 88%, color-mix(in srgb, var(--ux-color-sky-soft) 35%, transparent) 100%);
+    // Effet "anneau de lumière" / pénombre autour du disque d'ombre
+    box-shadow: 0 0 1.4rem color-mix(in srgb, var(--ux-color-sky-deep) 95%, transparent), 0 0 2.6rem color-mix(in srgb, var(--ux-color-sky-soft) 35%, transparent);
+    filter: blur(1.5px);
+    transform: translateX(115%);
+    animation: eclipsemove 14s ease-in-out infinite;
+    z-index: 1;
 }
 
 @keyframes eclipsemove {
     0% {
-        transform: translateX(-100%);
+        transform: translateX(115%);
         opacity: 0;
     }
-    45% {
-        transform: translateX(-200%);
-        opacity: 0.65;
+    12% {
+        opacity: 1;
     }
+    // Passage progressif devant la lune
+    45% {
+        transform: translateX(-4%);
+        opacity: 1;
+    }
+    // Courte pause au pic de l'éclipse (effet dramatique)
     55% {
-        transform: translateX(-250%);
+        transform: translateX(-4%);
+        opacity: 1;
+    }
+    88% {
         opacity: 1;
     }
     100% {
-        transform: translateX(-300%);
-        opacity: 1;
+        transform: translateX(-115%);
+        opacity: 0;
+    }
+}
+
+@keyframes moon-corona {
+    0%,
+    100% {
+        box-shadow: inset -1.4rem -1rem 2.4rem color-mix(in srgb, var(--ux-color-sky-deep) 42%, transparent), inset 0.5rem 0.5rem 1.2rem color-mix(in srgb, var(--ux-color-white) 65%, transparent), 0 0 1.8rem color-mix(in srgb, var(--ux-color-white) 45%, transparent), 0 0 4.5rem color-mix(in srgb, var(--ux-color-sky-soft) 35%, transparent), 0 0 8rem color-mix(in srgb, var(--ux-color-sky-soft) 18%, transparent);
+    }
+    // Au moment de la totalité : halo plus intense et plus spectaculaire
+    48%,
+    52% {
+        box-shadow: inset -1.4rem -1rem 2.4rem color-mix(in srgb, var(--ux-color-sky-deep) 55%, transparent), inset 0.5rem 0.5rem 1.2rem color-mix(in srgb, var(--ux-color-white) 40%, transparent), 0 0 2.6rem color-mix(in srgb, var(--ux-color-white) 85%, transparent), 0 0 6.5rem color-mix(in srgb, var(--ux-color-sky-soft) 70%, transparent), 0 0 11rem color-mix(in srgb, #ffd23f 22%, transparent);
     }
 }
 
