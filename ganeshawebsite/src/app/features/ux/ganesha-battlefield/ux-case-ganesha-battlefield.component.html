@@ -1,42 +1,228 @@
-<div class="container px-5 py-4">
+﻿<div class="container py-4 case-study">
+  <p class="case-study__note">Case study available in English.</p>
 
-  <!-- Scenario -->
-  <h1 class="mt-4">Scenario</h1>
-  <p [innerHTML]="'UX_CASE_GANESHA_BATTLEFIELD.intro' | translate">
-  </p>
+  <header class="case-header">
+    <p class="case-header__eyebrow">UX Case Study · Game UX / UI</p>
+    <h1 class="case-header__title">Ganesha Battlefield</h1>
+    <p class="case-header__lead">
+      A tactical Battleship-style game interface designed to keep a dense board readable, make every turn state obvious, and deliver immediate feedback under pressure.
+    </p>
 
-  <div class="timeline-simplified">
-    @for (item of timeline; track item) {
-      <div class="mb-4">
-        <h2 class="timeline-title" [innerHTML]="item.titleKey | translate"></h2>
-        <p class="timeline-desc" [innerHTML]="item.descKey | translate"></p>
+    <dl class="case-meta">
+      <div class="case-meta__item">
+        <dt>Role</dt>
+        <dd>UX/UI Designer &amp; Front-End Developer</dd>
       </div>
-    }
-  </div>
+      <div class="case-meta__item">
+        <dt>Platforms</dt>
+        <dd>Mobile &amp; desktop (responsive web)</dd>
+      </div>
+      <div class="case-meta__item">
+        <dt>Scope</dt>
+        <dd>Game UX, HUD/UI design, feedback system</dd>
+      </div>
+      <div class="case-meta__item">
+        <dt>Tech / Tools</dt>
+        <dd>Angular, TypeScript, SCSS, Figma</dd>
+      </div>
+    </dl>
 
-  <!-- Maquettes section -->
-  <section class="mockups-section mt-5">
-    <h2 class="mockups-title">{{ 'UX_CASE_GANESHA_BATTLEFIELD.mockups.title' | translate }}</h2>
-    <p class="mockups-desc">{{ 'UX_CASE_GANESHA_BATTLEFIELD.mockups.desc' | translate }}</p>
+    <a class="case-cta" [href]="gameLink" target="_blank" rel="noopener noreferrer">
+      Play the live game
+      <span class="case-cta__arrow" aria-hidden="true">↗</span>
+    </a>
+  </header>
 
-    <div class="row g-4">
-      @for (mock of mockups; track mock) {
-        <div class="col-12 col-md-6">
-          <div class="card h-100 text-center">
-            <img [src]="mock.thumb" [alt]="mock.alt | translate" class="img-fluid card-img-top">
-            <div class="card-body">
-              <h6 class="card-title">{{ mock.label | translate }}</h6>
-            </div>
-          </div>
-        </div>
-      }
+  <section class="case-section" aria-labelledby="problem-title">
+    <div class="section-heading">
+      <p class="section-heading__index">01</p>
+      <h2 id="problem-title" class="section-heading__title">UX problem</h2>
     </div>
-
-    <div class="d-flex justify-content-end mt-4">
-      <a role="button" [href]="gameLink" target="_blank" class="btn btn-lg btn-danger open-game-btn" rel="noopener noreferrer">
-        {{ 'UX_CASE_GANESHA_BATTLEFIELD.openGameBtn' | translate }}
-      </a>
+    <div class="case-surface case-two-col">
+      <div>
+        <h3 class="case-subtitle">Avoid visual overload</h3>
+        <p class="case-paragraph case-paragraph--last">
+          A Battleship interface combines two grids, fleet status, turn logic, and action controls in the same view. Without a strong hierarchy, players spend their attention <strong>decoding the interface</strong> instead of making tactical decisions. The layout had to separate information by role: where to look, where to act, what just happened.
+        </p>
+      </div>
+      <div>
+        <h3 class="case-subtitle">Make the board state readable at a glance</h3>
+        <p class="case-paragraph case-paragraph--last">
+          In a turn-based game, every second of ambiguity creates friction. The UX goal was to make three questions answerable instantly: <strong>Is it my turn?</strong> <strong>What was the result of the last shot?</strong> <strong>Which ships are still in play?</strong> This drove the HUD structure, feedback states, and action grouping.
+        </p>
+      </div>
     </div>
   </section>
 
+  <section class="case-section" aria-labelledby="players-title">
+    <div class="section-heading">
+      <p class="section-heading__index">02</p>
+      <h2 id="players-title" class="section-heading__title">Players &amp; needs</h2>
+    </div>
+    <div class="persona-grid">
+      @for (profile of playerProfiles; track profile.id) {
+        <article class="persona-card">
+          <div class="persona-card__header">
+            <span class="persona-card__icon" aria-hidden="true">
+              <i class="bi" [class]="profile.icon"></i>
+            </span>
+            <div>
+              <h3 class="persona-card__name">{{ profile.name }}</h3>
+              <p class="persona-card__role">{{ profile.level }}</p>
+            </div>
+          </div>
+          <dl class="persona-card__details">
+            <div class="persona-card__row">
+              <dt>Context</dt>
+              <dd>{{ profile.context }}</dd>
+            </div>
+            <div class="persona-card__row">
+              <dt>Need</dt>
+              <dd>{{ profile.need }}</dd>
+            </div>
+            <div class="persona-card__row">
+              <dt>Pain point</dt>
+              <dd>{{ profile.painPoint }}</dd>
+            </div>
+          </dl>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="hud-title">
+    <div class="section-heading">
+      <p class="section-heading__index">03</p>
+      <h2 id="hud-title" class="section-heading__title">HUD architecture &amp; gameplay loop</h2>
+    </div>
+    <p class="section-intro">
+      The interface is built around a short, repeatable loop — <em>scan, aim, fire, read feedback</em>. Each HUD zone has one job, so the player can move through the loop without searching for information.
+    </p>
+
+    <div class="task-grid">
+      @for (zone of hudZones; track zone.id) {
+        <article class="task-card">
+          <p class="task-card__number">0{{ zone.id }}</p>
+          <h3 class="task-card__title">{{ zone.title }}</h3>
+          <p class="task-card__text">{{ zone.description }}</p>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="wireframes-title">
+    <div class="section-heading">
+      <p class="section-heading__index">04</p>
+      <h2 id="wireframes-title" class="section-heading__title">Wireframes / screen breakdown</h2>
+    </div>
+    <div class="case-surface case-surface--spaced-bottom">
+      <h3 class="case-subtitle">Screen reading order</h3>
+      <ol class="flow-steps">
+        <li class="flow-steps__item"><span class="flow-steps__marker" aria-hidden="true">1</span><span class="flow-steps__text"><strong>Status first</strong> — the turn/phase indicator tells the player what is possible right now.</span></li>
+        <li class="flow-steps__item"><span class="flow-steps__marker" aria-hidden="true">2</span><span class="flow-steps__text"><strong>Board focus</strong> — the active grid gets visual priority; the secondary grid stays readable but quieter.</span></li>
+        <li class="flow-steps__item"><span class="flow-steps__marker" aria-hidden="true">3</span><span class="flow-steps__text"><strong>Action decision</strong> — primary controls are grouped near the context of use, not scattered around the screen.</span></li>
+        <li class="flow-steps__item"><span class="flow-steps__marker" aria-hidden="true">4</span><span class="flow-steps__text"><strong>Immediate feedback</strong> — the result appears on the impacted cell and in the game state, closing the loop.</span></li>
+      </ol>
+    </div>
+
+    <div class="wireframe-grid wireframe-grid--three">
+      @for (screen of wireframeScreens; track screen.id) {
+        <figure class="wireframe-card">
+          <div class="wireframe-card__media">
+            <img [src]="screen.img" [alt]="screen.title" class="wireframe-card__img" loading="lazy">
+          </div>
+          <figcaption class="wireframe-card__caption">
+            <span class="wireframe-card__title">{{ screen.title }}</span>
+            <span class="wireframe-card__note">{{ screen.note }}</span>
+          </figcaption>
+        </figure>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="testing-title">
+    <div class="section-heading">
+      <p class="section-heading__index">05</p>
+      <h2 id="testing-title" class="section-heading__title">Playtests &amp; iterations</h2>
+    </div>
+    <div class="case-surface">
+      <div class="test-grid">
+        @for (finding of testFindings; track finding.label) {
+          <div class="test-item">
+            <p class="test-item__label">{{ finding.label }}</p>
+            <p class="test-item__value">{{ finding.value }}</p>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="final-ui-title">
+    <div class="section-heading">
+      <p class="section-heading__index">06</p>
+      <h2 id="final-ui-title" class="section-heading__title">Final interface</h2>
+    </div>
+    <p class="section-intro">
+      The final UI reduces cognitive load by giving each visual signal a single purpose: position for ownership, contrast for priority, and distinct markers for game outcomes.
+    </p>
+
+    <div class="case-surface case-surface--spaced-bottom">
+      <ul class="case-list case-list--columns">
+        <li><strong>Board/unit contrast:</strong> the player grid and target grid use clear visual separation so ship ownership is never ambiguous.</li>
+        <li><strong>Action hierarchy:</strong> the primary combat action stands out; secondary actions remain available without competing for attention.</li>
+        <li><strong>Immediate feedback:</strong> hit, miss, and sunk outcomes appear directly on the board, reducing the need to interpret a text log.</li>
+        <li><strong>Readable in play:</strong> spacing, labels, and state markers keep the interface scannable during fast turn-by-turn decisions.</li>
+      </ul>
+    </div>
+
+    <div class="wireframe-grid">
+      @for (screen of finalScreens; track screen.id) {
+        <figure class="wireframe-card">
+          <div class="wireframe-card__media">
+            <img [src]="screen.img" [alt]="screen.title" class="wireframe-card__img" loading="lazy">
+          </div>
+          <figcaption class="wireframe-card__caption">
+            <span class="wireframe-card__title">{{ screen.title }}</span>
+            <span class="wireframe-card__note">{{ screen.note }}</span>
+          </figcaption>
+        </figure>
+      }
+    </div>
+  </section>
+
+  <section class="case-section" aria-labelledby="accessibility-title">
+    <div class="section-heading">
+      <p class="section-heading__index">07</p>
+      <h2 id="accessibility-title" class="section-heading__title">Accessibility</h2>
+    </div>
+    <div class="case-surface case-two-col">
+      <div>
+        <h3 class="case-subtitle">Not color alone</h3>
+        <p class="case-paragraph case-paragraph--last">
+          Camps and cell states are differentiated by <strong>shape, icon/marker, position, and labels</strong> in addition to color. A hit, miss, or sunk state remains identifiable when color perception is limited, and the two boards are distinguished by layout and headings, not just tint.
+        </p>
+      </div>
+      <div>
+        <h3 class="case-subtitle">Focusable, readable controls</h3>
+        <p class="case-paragraph case-paragraph--last">
+          Interactive controls keep visible <strong>focus states</strong> for keyboard use and sufficient contrast on the dark blue background. Touch targets and spacing are sized to limit misfires on mobile, which is critical in a grid-based game.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section case-section--last" aria-labelledby="conclusion-title">
+    <div class="section-heading">
+      <p class="section-heading__index">08</p>
+      <h2 id="conclusion-title" class="section-heading__title">Conclusion &amp; learnings</h2>
+    </div>
+    <div class="case-surface">
+      <p class="case-paragraph">
+        The key takeaway: in an information-rich game, <strong>hierarchy is part of the mechanic</strong>. When status, board ownership, and feedback compete visually, players lose confidence in their actions. Grouping actions, isolating turn state, and giving each outcome a distinct marker made the gameplay loop faster and calmer.
+      </p>
+      <p class="case-paragraph case-paragraph--last">
+        This project reinforced a practical Game UX rule: reduce the interpretation cost before adding more visual effects. A readable HUD improves both performance and enjoyment, especially on small screens.
+      </p>
+    </div>
+  </section>
 </div>
