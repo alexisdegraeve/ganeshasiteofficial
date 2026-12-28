@@ -17,7 +17,7 @@ export class GamesComponent {
      {
       title: 'GAMES.GanopolyDeal.title',  // Clé de traduction
       description: 'GAMES.GanopolyDeal.description',  // Clé de traduction
-      image: 'assets/img/logo-ganopoly-deal.svg',
+      image: 'assets/img/ganopoly-deal.jpg',
       class: 'ganopolydeal',
       playUrl: 'https://www.ganopolydeal.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/ganopolydeal',
@@ -26,7 +26,7 @@ export class GamesComponent {
      {
       title: 'GAMES.GaneshaBattlefield.title',  // Clé de traduction
       description: 'GAMES.GaneshaBattlefield.description',  // Clé de traduction
-      image: 'assets/img/ganesha_battleship.png',
+      image: 'assets/img/ganesha_battleship.jpg',
       class: 'battlefield',
       playUrl: 'https://www.battleship.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/ganeshabattleship',
@@ -35,7 +35,7 @@ export class GamesComponent {
     {
       title: 'GAMES.GaneshaSudoku.title',  // Clé de traduction
       description: 'GAMES.GaneshaSudoku.description',  // Clé de traduction
-      image: 'assets/img/ganesha_sudoku.png',
+      image: 'assets/img/ganesha_sudoku.jpg',
       playUrl: 'https://sudoku.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/ganeshasudoku',
       imageLoaded: false
