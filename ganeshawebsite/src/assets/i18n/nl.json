@@ -311,11 +311,11 @@
         "native-banner": "Native code",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
-            "description": "<p>Strategisch kaartspel geïnspireerd op Monopoly.</p><ul><li>Angular 21, Bootstrap 5, UX/UI-traject Figma → implementatie</li><li>AI-tegenstanders (gemiddelde moeilijkheid), mobiel responsive</li></ul>"
+            "description": "<p>Strategisch kaartspel geïnspireerd op Monopoly.</p><ul><li>Angular 22, Bootstrap 5, UX/UI-traject Figma → implementatie</li><li>AI-tegenstanders (gemiddelde moeilijkheid), mobiel responsive</li><li>Vernieuwd design en bugfixes</li></ul>"
         },
         "GaneshaBattlefield": {
             "title": "Ganesha Battlefield",
-            "description": "<p>Tactisch Zeeslag-spel met beurten.</p><ul><li>Angular 21, Bootstrap 5, UX/UI-design Figma → implementatie</li><li>AI met benaderende positie-inschatting van schepen, mobiel responsive</li></ul>"
+            "description": "<p>Tactisch Zeeslag-spel met beurten.</p><ul><li>Angular 22, UX/UI-design Figma → implementatie</li><li>AI met benaderende positie-inschatting van schepen, mobiel responsive</li><li>Vernieuwd design en bugfixes</li></ul>"
         },
         "GaneshaSudoku": {
             "title": "Ganesha Sudoku",
@@ -327,11 +327,11 @@
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
-            "description": "<p>Boter-kaas-en-eieren (OXO) voor snelle potjes.</p><ul><li>React 19, maatwerk UI</li><li>Mobielvriendelijk</li></ul>"
+            "description": "<p>Boter-kaas-en-eieren (OXO) voor snelle potjes.</p><ul><li>React 19, Vite, Bootstrap 5, maatwerk UI</li><li>Mobielvriendelijk, vernieuwd design en bugfixes</li></ul>"
         },
         "LangCards": {
             "title": "Ganesha - Lang Cards",
-            "description": "<p>Meertalige flashcards gericht op woordenschat.</p><ul><li>Nederlands (B2.4), Spaans (beginner), Engels (gevorderd)</li><li>Speelse en responsive aanpak</li></ul>"
+            "description": "<p>Meertalige flashcards gericht op woordenschat.</p><ul><li>Angular 22, Bootstrap 5, ngx-translate</li><li>Nederlands (B2.4), Spaans (beginner), Engels (gevorderd)</li><li>Vernieuwd design en bugfixes</li></ul>"
         },
         "Gano": {
             "title": "Gano - Uno-parodie",

@@ -311,11 +311,11 @@
         "native-banner": "Native code",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
-            "description": "<p>Strategic card game inspired by Monopoly.</p><ul><li>Angular 21, Bootstrap 5, UX/UI journey Figma → implementation</li><li>AI opponents (medium difficulty), mobile-responsive</li></ul>"
+            "description": "<p>Strategic card game inspired by Monopoly.</p><ul><li>Angular 22, Bootstrap 5, UX/UI journey Figma → implementation</li><li>AI opponents (medium difficulty), mobile-responsive</li><li>Refreshed design and bug fixes</li></ul>"
         },
         "GaneshaBattlefield": {
             "title": "Ganesha Battlefield",
-            "description": "<p>Tactical turn-based Battleship game.</p><ul><li>Angular 21, Bootstrap 5, UX/UI design Figma → implementation</li><li>AI with approximate ship-position estimation, mobile-responsive</li></ul>"
+            "description": "<p>Tactical turn-based Battleship game.</p><ul><li>Angular 22, UX/UI design Figma → implementation</li><li>AI with approximate ship-position estimation, mobile-responsive</li><li>Refreshed design and bug fixes</li></ul>"
         },
         "GaneshaSudoku": {
             "title": "Ganesha Sudoku",
@@ -327,11 +327,11 @@
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
-            "description": "<p>Tic-tac-toe (OXO) built for quick matches.</p><ul><li>React 19, custom UI</li><li>Mobile-friendly</li></ul>"
+            "description": "<p>Tic-tac-toe (OXO) built for quick matches.</p><ul><li>React 19, Vite, Bootstrap 5, custom UI</li><li>Mobile-friendly, refreshed design and bug fixes</li></ul>"
         },
         "LangCards": {
             "title": "Ganesha - Lang Cards",
-            "description": "<p>Multilingual flashcards focused on vocabulary.</p><ul><li>Dutch (B2.4), Spanish (beginner), English (advanced)</li><li>Playful, responsive approach</li></ul>"
+            "description": "<p>Multilingual flashcards focused on vocabulary.</p><ul><li>Angular 22, Bootstrap 5, ngx-translate</li><li>Dutch (B2.4), Spanish (beginner), English (advanced)</li><li>Refreshed design and bug fixes</li></ul>"
         },
         "Gano": {
             "title": "Gano - Uno Parody",

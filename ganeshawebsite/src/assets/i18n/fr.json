@@ -311,11 +311,11 @@
         "native-banner": "Code natif",
         "GanopolyDeal": {
             "title": "Ganopoly Deal",
-            "description": "<p>Jeu de cartes stratégique inspiré de Monopoly.</p><ul><li>Angular 21, Bootstrap 5, parcours UX/UI Figma → implémentation</li><li>Adversaires IA (difficulté intermédiaire), responsive mobile</li></ul>"
+            "description": "<p>Jeu de cartes stratégique inspiré de Monopoly.</p><ul><li>Angular 22, Bootstrap 5, parcours UX/UI Figma → implémentation</li><li>Adversaires IA (difficulté intermédiaire), responsive mobile</li><li>Design rafraîchi et bugs corrigés</li></ul>"
         },
         "GaneshaBattlefield": {
             "title": "Ganesha Battlefield",
-            "description": "<p>Bataille navale tactique au tour par tour.</p><ul><li>Angular 21, Bootstrap 5, design UX/UI Figma → implémentation</li><li>IA d'estimation approximative des positions, responsive mobile</li></ul>"
+            "description": "<p>Bataille navale tactique au tour par tour.</p><ul><li>Angular 22, design UX/UI Figma → implémentation</li><li>IA d'estimation approximative des positions, responsive mobile</li><li>Design rafraîchi et bugs corrigés</li></ul>"
         },
         "GaneshaSudoku": {
             "title": "Ganesha Sudoku",
@@ -327,11 +327,11 @@
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
-            "description": "<p>Morpion (OXO) pensé pour des parties rapides.</p><ul><li>React 19, UI sur mesure</li><li>Compatible mobile</li></ul>"
+            "description": "<p>Morpion (OXO) pensé pour des parties rapides.</p><ul><li>React 19, Vite, Bootstrap 5, UI sur mesure</li><li>Compatible mobile, design rafraîchi et bugs corrigés</li></ul>"
         },
         "LangCards": {
             "title": "Ganesha - Lang Cards",
-            "description": "<p>Flashcards multilingues orientées vocabulaire.</p><ul><li>Néerlandais (B2.4), espagnol (débutant), anglais (avancé)</li><li>Approche ludique et responsive</li></ul>"
+            "description": "<p>Flashcards multilingues orientées vocabulaire.</p><ul><li>Angular 22, Bootstrap 5, ngx-translate</li><li>Néerlandais (B2.4), espagnol (débutant), anglais (avancé)</li><li>Design rafraîchi et bugs corrigés</li></ul>"
         },
         "Gano": {
             "title": "Gano - Parodie d'Uno",
