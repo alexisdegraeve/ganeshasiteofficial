@@ -39,7 +39,7 @@ export class UxCasesComponent {
       route: '/features/ux-cases/ganesha-fit',
       titleKey: 'UX_CASES.ganeshaFit.title',
       descriptionKey: 'UX_CASES.ganeshaFit.description',
-      image: 'assets/img/ganesha_battleship.jpg',
+      image: 'assets/img/ganesha_fit.jpg',
       imageAltKey: 'UX_CASES.ganeshaFit.imageAlt',
       categoryKey: 'UX_CASES.categories.website',
       tagKeys: ['UX_CASES.tags.userJourney', 'UX_CASES.tags.wireframes'],
