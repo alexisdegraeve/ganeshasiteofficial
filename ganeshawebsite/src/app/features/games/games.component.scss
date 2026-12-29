@@ -20,6 +20,12 @@ img.battlefield.card-img-top {
     background: linear-gradient(180deg, #018fcf, #027bb3);
 }
 
+img.flashcard.card-img-top {
+    object-fit: cover !important;
+    object-position: -1rem !important;
+    background: #3e4b7b;
+}
+
 img.ganopolydeal.card-img-top {
     object-fit: contain !important;
     background: #3e4b7b;
