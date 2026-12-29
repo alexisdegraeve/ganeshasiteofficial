@@ -323,7 +323,7 @@
         },
         "GaneshaFour": {
             "title": "Ganesha Four",
-            "description": "<p>Connect Four reimagined with dedicated animations.</p><ul><li>Angular 19, Bootstrap 5.3.3, custom UI & animations</li><li>Smartphone-responsive</li></ul>"
+            "description": "<p>Connect Four reimagined with dedicated animations.</p><ul><li>Angular 22, Bootstrap 5, custom UI & animations</li><li>Refreshed design and bug fixes (AI / computer mode)</li><li>Smartphone-responsive</li></ul>"
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",

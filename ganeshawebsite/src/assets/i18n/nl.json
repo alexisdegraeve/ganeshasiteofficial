@@ -323,7 +323,7 @@
         },
         "GaneshaFour": {
             "title": "Ganesha Four",
-            "description": "<p>Vier op een rij herwerkt met eigen animaties.</p><ul><li>Angular 19, Bootstrap 5.3.3, eigen UI & animaties</li><li>Responsive op smartphone</li></ul>"
+            "description": "<p>Vier op een rij herwerkt met eigen animaties.</p><ul><li>Angular 22, Bootstrap 5, eigen UI & animaties</li><li>Vernieuwd design en bugfixes (AI / computermodus)</li><li>Responsive op smartphone</li></ul>"
         },
         "GaneshaOxo": {
             "title": "Ganesha Oxo",
