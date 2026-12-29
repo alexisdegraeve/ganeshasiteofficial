@@ -43,7 +43,7 @@ export class GamesComponent {
     {
       title: 'GAMES.GaneshaFour.title',  // Clé de traduction
       description: 'GAMES.GaneshaFour.description',  // Clé de traduction
-      image: 'assets/img/ganesha_four.png',
+      image: 'assets/img/ganesha_four.jpg',
       playUrl: 'https://connectfour.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/ganeshafour',
       imageLoaded: false
