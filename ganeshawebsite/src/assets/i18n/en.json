@@ -335,7 +335,7 @@
         },
         "Gano": {
             "title": "Gano - Uno Parody",
-            "description": "<p>Card game inspired by Uno, with a redesigned interface.</p><ul><li>Angular 19, Bootstrap</li><li>Optimized for tablets & smartphones</li></ul>"
+            "description": "<p>Card game, a parody of Uno, with a revamped interface.</p><ul><li>Angular 22</li><li>Refreshed design, bug fixes, and played-moves history</li><li>Optimized for tablets and smartphones</li></ul>"
         },
         "Champion": {
             "title": "QPUC 4 in a Row",

@@ -335,7 +335,7 @@
         },
         "Gano": {
             "title": "Gano - Uno-parodie",
-            "description": "<p>Kaartspel geïnspireerd op Uno, met vernieuwde interface.</p><ul><li>Angular 19, Bootstrap</li><li>Geoptimaliseerd voor tablets & smartphones</li></ul>"
+            "description": "<p>Kaartspel, een parodie op Uno, met een vernieuwde interface.</p><ul><li>Angular 22</li><li>Vernieuwd design, bugfixes en geschiedenis van gespeelde zetten</li><li>Geoptimaliseerd voor tablets en smartphones</li></ul>"
         },
         "Champion": {
             "title": "QPUC 4 op een rij",

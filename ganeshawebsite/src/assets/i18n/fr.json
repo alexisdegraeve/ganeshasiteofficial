@@ -335,7 +335,7 @@
         },
         "Gano": {
             "title": "Gano - Parodie d'Uno",
-            "description": "<p>Jeu de cartes inspiré d'Uno, interface refondue.</p><ul><li>Angular 19, Bootstrap</li><li>Optimisé tablettes & smartphones</li></ul>"
+            "description": "<p>Jeu de cartes, parodie d'Uno, avec une interface revue.</p><ul><li>Angular 22</li><li>Design rafraîchi, bugs corrigés et historique des coups joués</li><li>Optimisé pour tablettes et smartphones</li></ul>"
         },
         "Champion": {
             "title": "QPUC 4 à la suite",
