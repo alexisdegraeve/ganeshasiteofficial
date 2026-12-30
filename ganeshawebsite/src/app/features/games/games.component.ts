@@ -68,7 +68,8 @@ export class GamesComponent {
     {
       title: 'GAMES.Gano.title',  // Clé de traduction
       description: 'GAMES.Gano.description',  // Clé de traduction
-      image: 'assets/img/uno-ganesha.png',
+      image: 'assets/img/uno-ganesha.jpg',
+      class: 'flashcard',
       playUrl: 'https://www.gano.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/unoganesha',
       imageLoaded: false
