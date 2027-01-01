@@ -35,6 +35,7 @@ export class PortfolioComponent {
       image: 'assets/img/portfolio/preview/ia_builder.jpeg',
       linkInternal: '/ia-builder',
       imageLoaded: false,
+      class:'ia-builder',
       badge: 'ai-builder'
     },
     {

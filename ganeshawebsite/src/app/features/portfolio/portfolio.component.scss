@@ -323,6 +323,10 @@
     margin-bottom: var(--ux-space-5); // au lieu de --ux-space-7
 }
 
+.ia-builder {
+    object-position: -1rem;
+}
+
 @media (max-width: 768px) {
     .card-body {
         padding: var(--ux-space-4);
