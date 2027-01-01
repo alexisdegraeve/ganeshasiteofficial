@@ -77,7 +77,7 @@ export class GamesComponent {
     {
       title: 'GAMES.Champion.title',  // Clé de traduction
       description: 'GAMES.Champion.description',  // Clé de traduction
-      image: 'assets/img/qpuc.png',
+      image: 'assets/img/qpuc.jpeg',
       playUrl: 'https://www.qpuc.ganesha.ovh/',
       githubUrl: 'https://github.com/alexisdegraeve/ganeshquestion',
       imageLoaded: false
