@@ -43,13 +43,13 @@
 }
 
 .empathy-photo {
-    width: 10rem;
-    height: 10rem;
+    width: 20rem;
+    height: 20rem;
     flex-shrink: 0;
     object-fit: cover;
     object-position: center 20%;
     border-radius: 50%;
-    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 22%, transparent);
+    //border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 22%, transparent);
     box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--ux-color-sky-deep) 35%, transparent);
 }
 
@@ -185,8 +185,8 @@
     }
     .empathy-photo,
     .empathy-photo-skeleton {
-        width: 7.5rem;
-        height: 7.5rem;
+        width: 15rem;
+        height: 15rem;
     }
     .empathy-block {
         margin-top: var(--ux-space-7);
