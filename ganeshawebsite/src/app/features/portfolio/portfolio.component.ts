@@ -32,7 +32,7 @@ export class PortfolioComponent {
       // TODO: Remplacer l'image de preview par une vignette dédiée si souhaité.
       title: 'PORTFOLIO.title-ia-builder-lab',
       description: 'PORTFOLIO.desc-ia-builder-lab',
-      image: 'assets/img/portfolio/preview/ia_builder.png',
+      image: 'assets/img/portfolio/preview/ia_builder.jpeg',
       linkInternal: '/ia-builder',
       imageLoaded: false,
       badge: 'ai-builder'
@@ -40,7 +40,7 @@ export class PortfolioComponent {
     {
       title: 'PORTFOLIO.title-games',
       description: 'PORTFOLIO.desc-games',
-      image: 'assets/img/portfolio/preview/games.png',
+      image: 'assets/img/portfolio/preview/games.jpeg',
       linkInternal: '/games',
       imageLoaded: false,
       badge: 'native'

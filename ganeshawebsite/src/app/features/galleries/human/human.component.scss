@@ -22,20 +22,42 @@
 .sky-hero {
     display: flex;
     justify-content: center;
+    align-items: center;
+    gap: var(--ux-space-6);
     padding-top: var(--ux-space-7);
-    pointer-events: none;
+    padding-inline: var(--ux-space-4);
 }
 
 .sky-silhouette {
     position: relative;
-    width: 8.5rem;
-    height: 12rem;
+    width: 4.5rem;
+    height: 6.5rem;
+    flex-shrink: 0;
     overflow: hidden;
     background: linear-gradient( to bottom, color-mix(in srgb, var(--ux-color-sky-deep) 72%, var(--ux-color-sky)) 0%, var(--ux-color-sky) 55%, color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-sky)) 100%);
     mask: url('/assets/manglobe.svg') no-repeat center;
     -webkit-mask: url('/assets/manglobe.svg') no-repeat center;
     mask-size: contain;
     -webkit-mask-size: contain;
+    pointer-events: none;
+}
+
+.empathy-photo {
+    width: 10rem;
+    height: 10rem;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: var(--ux-border-width-thin) solid color-mix(in srgb, var(--ux-color-white) 22%, transparent);
+    box-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--ux-color-sky-deep) 35%, transparent);
+}
+
+.empathy-photo-skeleton {
+    width: 10rem;
+    height: 10rem;
+    border-radius: 50%;
+    flex-shrink: 0;
 }
 
 .sky-drift {
@@ -153,9 +175,18 @@
 }
 
 @media (max-width: 767.98px) {
+    .sky-hero {
+        gap: var(--ux-space-4);
+        padding-top: var(--ux-space-6);
+    }
     .sky-silhouette {
-        width: 7rem;
-        height: 10rem;
+        width: 3.5rem;
+        height: 5rem;
+    }
+    .empathy-photo,
+    .empathy-photo-skeleton {
+        width: 7.5rem;
+        height: 7.5rem;
     }
     .empathy-block {
         margin-top: var(--ux-space-7);

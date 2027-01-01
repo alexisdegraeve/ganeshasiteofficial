@@ -25,12 +25,7 @@
     -webkit-mask: url('/assets/pipe.png') no-repeat center;
     mask-size: 20rem;
     -webkit-mask-size: 20rem;
-    background: linear-gradient(
-        180deg,
-        var(--ux-color-white) 0%,
-        color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-muted)) 65%,
-        color-mix(in srgb, var(--ux-color-white) 62%, var(--ux-color-muted)) 100%
-    );
+    background: linear-gradient( 180deg, var(--ux-color-white) 0%, color-mix(in srgb, var(--ux-color-white) 82%, var(--ux-color-muted)) 65%, color-mix(in srgb, var(--ux-color-white) 62%, var(--ux-color-muted)) 100%);
     transform: scale(-1, 1);
     filter: drop-shadow(0 0 0.75rem color-mix(in srgb, var(--ux-color-white) 25%, transparent));
 }
@@ -92,16 +87,26 @@
     }
 }
 
-.smoke:nth-child(1) { animation-delay: 0s; }
-.smoke:nth-child(2) { animation-delay: 1s; }
-.smoke:nth-child(3) { animation-delay: 2s; }
-.smoke:nth-child(4) { animation-delay: 3s; }
+.smoke:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.smoke:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.smoke:nth-child(3) {
+    animation-delay: 2s;
+}
+
+.smoke:nth-child(4) {
+    animation-delay: 3s;
+}
 
 .quote {
     margin-top: var(--ux-space-5);
     color: var(--ux-color-white);
     text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
-
     cite {
         color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
@@ -114,11 +119,11 @@
 
 .avatar-alexis {
     object-fit: cover;
-    width: calc(var(--ux-space-8) + var(--ux-space-6));
-    height: calc(var(--ux-space-8) + var(--ux-space-6));
+    object-position: center;
+    width: calc(var(--ux-space-8) * 3.5);
+    height: calc(var(--ux-space-8) * 3.5);
     z-index: 100;
     position: relative;
-    filter: grayscale(100%);
 }
 
 .middle-content {
@@ -130,7 +135,6 @@
     flex-direction: column;
     align-items: flex-start;
     gap: var(--ux-space-2);
-
     h3 {
         margin: 0;
         font-size: var(--ux-font-size-h3);
@@ -139,7 +143,6 @@
         color: var(--ux-color-white);
         text-shadow: 0 1px 4px color-mix(in srgb, var(--ux-color-sky-deep) 45%, transparent);
     }
-
     p {
         margin: 0;
         text-align: left;
@@ -147,14 +150,12 @@
         line-height: var(--ux-line-height-relaxed);
         color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
-
     a,
     .text-warning,
     .text-info,
     .text-muted {
         color: color-mix(in srgb, var(--ux-color-white) 82%, transparent);
     }
-
     a:hover {
         color: var(--ux-color-white);
     }
@@ -212,7 +213,6 @@
 
 .unamur {
     background-color: var(--ux-color-white);
-
     img {
         width: min(100%, 13rem);
         height: auto;
@@ -224,7 +224,6 @@
 .chatbot {
     background-color: color-mix(in srgb, var(--ux-color-surface-dark) 70%, var(--ux-color-black));
     padding: 0;
-
     img {
         width: 100%;
         height: 9rem;
@@ -279,28 +278,27 @@
 }
 
 @media (max-width: 768px) {
+    .avatar-alexis {
+        width: calc(var(--ux-space-8) * 3);
+        height: calc(var(--ux-space-8) * 3);
+    }
     .timeline-line {
         width: var(--ux-space-1);
         margin-right: auto;
     }
-
     .middle-content .row {
         justify-content: center;
     }
-
     .info-top {
         align-items: center;
-
         p {
             text-align: center;
         }
     }
-
     .unamur,
     .chatbot {
         min-height: calc(var(--ux-space-8) + var(--ux-space-5));
     }
-
     .card-body {
         padding: var(--ux-space-4);
     }

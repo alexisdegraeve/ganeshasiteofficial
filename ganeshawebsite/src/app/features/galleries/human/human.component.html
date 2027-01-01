@@ -1,13 +1,21 @@
 <!-- Silhouette unique remplie d'un ciel nuageux qui dérive lentement
-     (masque CSS, hommage à Magritte) — seule animation de la page. -->
-<div class="sky-hero" aria-hidden="true">
+     (masque CSS, hommage à Magritte) + photo portrait. -->
+<div class="sky-hero">
   @if (translationsLoaded) {
-    <div class="sky-silhouette">
+    <div class="sky-silhouette" aria-hidden="true">
       <div class="sky-drift"></div>
     </div>
+    <img
+      src="assets/img/alexis/avec_batman.jpeg"
+      alt="Alexis Degraeve"
+      class="empathy-photo"
+      loading="lazy"
+      decoding="async"
+    />
   }
   @if (!translationsLoaded) {
     <div class="skeleton skeleton-circle"></div>
+    <div class="skeleton empathy-photo-skeleton"></div>
   }
 </div>
 
